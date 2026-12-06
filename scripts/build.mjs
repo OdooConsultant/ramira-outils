@@ -1,0 +1,19 @@
+// Construit les outils : un module par outil (ESM, découpé), bibliothèques chargées à la demande.
+// Sortie : dist/ (copiée ensuite dans le site par ramira-site/scripts/importer-outils.mjs).
+import { build } from 'esbuild';
+import { readdirSync, mkdirSync, copyFileSync, rmSync, writeFileSync, readFileSync } from 'node:fs';
+
+rmSync('dist', { recursive: true, force: true });
+mkdirSync('dist/lib', { recursive: true });
+const outils = readdirSync('src/outils').filter((f) => f.endsWith('.js')).map((f) => `src/outils/${f}`);
+await build({
+  entryPoints: outils, outdir: 'dist', bundle: true, splitting: true, format: 'esm', minify: true,
+  target: ['es2020'], chunkNames: 'partage/[name]-[hash]', legalComments: 'linked', logLevel: 'info',
+});
+copyFileSync('src/outils.css', 'dist/outils.css');
+// heic2any (MIT) contient libheif (LGPL-3.0) : servi tel quel, dans un fichier à part, avec sa licence.
+copyFileSync('node_modules/heic2any/dist/heic2any.min.js', 'dist/lib/heic2any.min.js');
+copyFileSync('node_modules/heic2any/LICENSE.md', 'dist/lib/heic2any.LICENSE.txt');
+writeFileSync('dist/lib/libheif.NOTICE.txt', 'heic2any.min.js embarque libheif (https://github.com/strukturag/libheif), LGPL-3.0. Fichier servi tel quel, non modifié. Source de heic2any : https://github.com/alexcorvi/heic2any (MIT).' + String.fromCharCode(10));
+writeFileSync('dist/LICENSE.txt', readFileSync('LICENSE'));
+writeFileSync('dist/version.json', JSON.stringify({ construit: new Date().toISOString(), outils: outils.length }, null, 2));
