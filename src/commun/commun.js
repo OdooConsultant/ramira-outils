@@ -89,6 +89,15 @@ export function mesure(nom, params = {}) {
 /* ------------------------------------------------------------------ Téléchargement */
 
 export function telecharger(blob, nom) {
+  // Appli mobile « Outils Ramira » (WebView) : un lien blob ne s'y télécharge pas, le fichier passe à l'appli,
+  // qui l'enregistre sur le téléphone puis ouvre la feuille de partage. Rien ne quitte l'appareil.
+  const pont = window.flutter_inappwebview;
+  if (pont?.callHandler) {
+    const lecteur = new FileReader();
+    lecteur.onload = () => pont.callHandler('telecharger', nom, blob.type || 'application/octet-stream', String(lecteur.result).split(',')[1] || '');
+    lecteur.readAsDataURL(blob);
+    return;
+  }
   const url = URL.createObjectURL(blob);
   const a = el('a', { href: url, download: nom });
   document.body.append(a); a.click(); a.remove();
