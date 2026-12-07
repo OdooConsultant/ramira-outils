@@ -16,7 +16,14 @@ Ramira outils — Copyright (C) 2026 Ramira (EI Consultant Web), Aiffres, France
 | qrcode-generator | MIT | https://github.com/kazuhikoarase/qrcode-generator |
 | heic2any | MIT | https://github.com/alexcorvi/heic2any |
 | libheif (inside heic2any) | LGPL-3.0 | https://github.com/strukturag/libheif |
+| PDF.js (pdfjs-dist) | Apache-2.0 | https://github.com/mozilla/pdf.js |
+| jsQR | Apache-2.0 | https://github.com/cozmo/jsQR |
+| qpdf (WebAssembly build by @neslinesli93/qpdf-wasm, ISC) | Apache-2.0 | https://github.com/qpdf/qpdf |
 
 heic2any (with libheif) is shipped as a separate, unmodified file (`dist/lib/heic2any.min.js`), so it can be replaced by another build, as the LGPL allows. Its licence is copied in `dist/lib/`.
 
-Test-only dependencies (not shipped): esbuild (MIT), @xmldom/xmldom (MIT), jsqr (Apache-2.0).
+The PDF.js worker (`dist/lib/pdf.worker.min.mjs`) and qpdf (`dist/lib/qpdf.js`, `dist/lib/qpdf.wasm`) are also shipped as separate, unmodified files, with their notices in `dist/lib/`.
+
+The barcode encoder (`src/commun/codebarres.js`) is written for this project from the public GS1 and ISO/IEC 15417 specifications.
+
+Test-only dependencies (not shipped): esbuild (MIT), @xmldom/xmldom (MIT).

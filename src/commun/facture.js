@@ -53,9 +53,11 @@ export async function extraireXml(octets) {
     try { xmp = new TextDecoder().decode(meta.dict.get(PDFName.of('Filter')) ? decodePDFRawStream(meta).decode() : meta.contents); } catch { /* rien */ }
   }
   const choisie = pieces.find((p) => NOMS_XML.includes(p.nom.toLowerCase())) || pieces.find((p) => /\.xml$/i.test(p.nom));
-  if (!choisie) return { xml: null, nom: null, xmp, pieces: pieces.map((p) => p.nom) };
+  // Toutes les pièces jointes, décodées à la demande (outil « Extraire le XML »).
+  const fichiers = pieces.map((p) => ({ nom: p.nom || 'piece-jointe', relation: p.relation, octets: () => (p.flux.dict.get(PDFName.of('Filter')) ? decodePDFRawStream(p.flux).decode() : p.flux.contents) }));
+  if (!choisie) return { xml: null, nom: null, xmp, pieces: pieces.map((p) => p.nom), fichiers };
   const brut = choisie.flux.dict.get(PDFName.of('Filter')) ? decodePDFRawStream(choisie.flux).decode() : choisie.flux.contents;
-  return { xml: new TextDecoder('utf-8').decode(brut), nom: choisie.nom, xmp, relation: choisie.relation, pieces: pieces.map((p) => p.nom) };
+  return { xml: new TextDecoder('utf-8').decode(brut), nom: choisie.nom, xmp, relation: choisie.relation, pieces: pieces.map((p) => p.nom), fichiers };
 }
 
 /* ------------------------------------------------------------------ Outils XML */
@@ -103,7 +105,8 @@ export function luhn(chiffres) {
 export const sirenValide = (s) => /^\d{9}$/.test(s) && luhn(s);
 export function siretValide(s) {
   if (!/^\d{14}$/.test(s)) return false;
-  if (s.startsWith('356000000')) return [...s].reduce((a, c) => a + +c, 0) % 5 === 0; // La Poste
+  // La Poste : ses établissements suivent la somme des chiffres multiple de 5, sauf le siège (00048) qui suit Luhn.
+  if (s.startsWith('356000000') && s !== '35600000000048') return [...s].reduce((a, c) => a + +c, 0) % 5 === 0;
   return luhn(s);
 }
 export function tvaFrValide(v) {
