@@ -283,7 +283,30 @@ export function monterOutilFichiers(racine, cfg) {
   }
 
   etatVide();
+  recevoirFichiersExternes(ajouter);
   return { ajouter };
+}
+
+// Appli installée (PWA) : fichiers ouverts avec « Ouvrir avec » (file_handlers) ou partagés depuis Android (share_target,
+// gardés un instant dans le cache « ramira-partage » par le service worker). Rien ne quitte l'appareil.
+export const CACHE_PARTAGE = 'ramira-partage';
+async function recevoirFichiersExternes(ajouter) {
+  if ('launchQueue' in window) {
+    window.launchQueue.setConsumer(async (p) => { if (p.files?.length) ajouter(await Promise.all(p.files.map((h) => h.getFile()))); });
+  }
+  if (location.hash !== '#partage' || !('caches' in window)) return;
+  try {
+    const cache = await caches.open(CACHE_PARTAGE);
+    const fichiers = [];
+    for (const req of await cache.keys()) {
+      const r = await cache.match(req);
+      const nom = decodeURIComponent(r.headers.get('x-nom') || 'fichier');
+      fichiers.push(new File([await r.blob()], nom, { type: r.headers.get('content-type') || '' }));
+      await cache.delete(req);
+    }
+    history.replaceState(null, '', location.pathname);
+    if (fichiers.length) ajouter(fichiers);
+  } catch { /* pas de fichier partagé */ }
 }
 
 export function erreurVisiteur(message, conseil, code = 'lecture') {

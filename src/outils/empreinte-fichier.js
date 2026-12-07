@@ -1,4 +1,4 @@
-// Empreinte d'un fichier (SHA-256, SHA-1, SHA-512) calculée par le navigateur (Web Crypto). Comparaison avec une empreinte attendue.
+// Empreinte d'un fichier (SHA-256, SHA-384, SHA-512, SHA-1) calculée par le navigateur (Web Crypto). Comparaison avec une empreinte attendue.
 // Copyright (C) 2026 Ramira · SPDX-License-Identifier: AGPL-3.0-only
 import { lireTextes, creerT, monterOutilFichiers, el, puces, taille } from '../commun/commun.js';
 import { boutonCopier } from '../commun/outil-texte.js';
@@ -11,7 +11,7 @@ const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, 
 monterOutilFichiers(document.querySelector('[data-outil]'), {
   cle: 'empreinte-fichier', t, accepte: '', multiple: true,
   reglages(boite) {
-    const algo = puces(boite, { titre: t('outil.algo'), nom: 'algo', valeur: 'SHA-256', choix: [{ valeur: 'SHA-256', libelle: 'SHA-256', aide: t('outil.conseille') }, { valeur: 'SHA-512', libelle: 'SHA-512' }, { valeur: 'SHA-1', libelle: 'SHA-1', aide: t('outil.ancien') }] });
+    const algo = puces(boite, { titre: t('outil.algo'), nom: 'algo', valeur: 'SHA-256', choix: [{ valeur: 'SHA-256', libelle: 'SHA-256', aide: t('outil.conseille') }, { valeur: 'SHA-384', libelle: 'SHA-384' }, { valeur: 'SHA-512', libelle: 'SHA-512' }, { valeur: 'SHA-1', libelle: 'SHA-1', aide: t('outil.ancien') }] });
     const id = 'ro-emp-a';
     const attendu = el('input', { id, class: 'ro-champ', spellcheck: 'false', autocomplete: 'off', placeholder: 'e3b0c44298fc1c149afbf4c8996fb924…' });
     boite.append(el('div', { class: 'ro-champ-bloc' }, el('label', { for: id, class: 'ro-etiquette', texte: t('outil.attendu') }), attendu, el('p', { class: 'ro-aide', texte: t('outil.attendu_aide') })));
