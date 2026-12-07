@@ -32,6 +32,19 @@ export async function heicVersBlob(f, type = 'image/jpeg', qualite = 0.92) {
     return await c.convertToBlob({ type, quality: qualite });
   } catch { /* le navigateur ne lit pas le HEIC : on passe par heic2any */ }
   const heic2any = await chargerHeic2any();
-  const r = await heic2any({ blob: f, toType: type, quality: qualite });
-  return Array.isArray(r) ? r[0] : r;
+  // Une erreur dans le décodeur (page sans le bon en-tête de sécurité, mémoire) n'arrive pas toujours jusqu'ici :
+  // on écoute aussi les erreurs de la page, et on abandonne après 2 minutes, pour ne jamais rester bloqué à 0 %.
+  let ecoute;
+  const echec = new Promise((_, reject) => {
+    ecoute = (e) => reject(new Error(String(e?.message || 'heic2any')));
+    window.addEventListener('error', ecoute);
+    setTimeout(() => reject(new Error('heic2any : délai dépassé')), 120000);
+  });
+  echec.catch(() => {}); // évite une alerte « promesse rejetée » quand la conversion a réussi avant
+  try {
+    const r = await Promise.race([heic2any({ blob: f, toType: type, quality: qualite }), echec]);
+    return Array.isArray(r) ? r[0] : r;
+  } finally {
+    window.removeEventListener('error', ecoute);
+  }
 }

@@ -5,6 +5,7 @@ import { estHeic, heicVersBlob } from '../commun/heic.js';
 
 const t = creerT(lireTextes());
 const A4 = [595.28, 841.89];
+const LETTRE_US = [612, 792]; // 8,5 × 11 pouces
 
 async function versJpegOuPng(f) {
   if (estHeic(f)) return { type: 'jpg', octets: new Uint8Array(await (await heicVersBlob(f)).arrayBuffer()) };
@@ -20,7 +21,7 @@ monterOutilFichiers(document.querySelector('[data-outil]'), {
   cle: 'images-en-pdf', t, accepte: 'image/*,.heic,.heif', multiple: true, reordonnable: true,
   reglages(boite) {
     const format = puces(boite, { titre: t('outil.format_page'), nom: 'format', valeur: 'a4', choix: [
-      { valeur: 'a4', libelle: t('outil.format_a4') }, { valeur: 'image', libelle: t('outil.format_image') }] });
+      { valeur: 'a4', libelle: t('outil.format_a4') }, { valeur: 'letter', libelle: t('outil.format_letter') }, { valeur: 'image', libelle: t('outil.format_image') }] });
     return () => ({ format: format.lire() });
   },
   async executer(fichiers, o, progres) {
@@ -34,7 +35,8 @@ monterOutilFichiers(document.querySelector('[data-outil]'), {
         page.drawImage(image, { x: 0, y: 0, width: page.getWidth(), height: page.getHeight() });
       } else {
         const paysage = image.width > image.height;
-        const [pl, ph] = paysage ? [A4[1], A4[0]] : A4;
+        const papier = o.format === 'letter' ? LETTRE_US : A4;
+        const [pl, ph] = paysage ? [papier[1], papier[0]] : papier;
         const page = doc.addPage([pl, ph]);
         const marge = 28;
         const k = Math.min((pl - 2 * marge) / image.width, (ph - 2 * marge) / image.height, 1);
