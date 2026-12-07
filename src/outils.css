@@ -153,3 +153,71 @@
 .ro-serp-desc { color: #4d5156; font-size: 14px; line-height: 1.58; margin: 0; }
 .ro-tva-sortie { display: flex; flex-direction: column; gap: 8px; }
 .ro-rendu .ro-copie { margin-block: 8px; }
+
+/* ---- Vague 3 : outils texte, calculs, générateurs, Factur-X ---- */
+.ro-deux-colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px 16px; }
+.ro-deux-colonnes .ro-large { grid-column: 1 / -1; }
+.ro-deux-colonnes .ro-champ, .ro-champ-bloc .ro-champ { width: 100%; box-sizing: border-box; }
+.ro-chiffres { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; margin-block: 12px; }
+.ro-chiffre { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border: 1px solid var(--ro-bord); border-radius: 14px; background: #fff; }
+.ro-chiffre strong { font-size: 1.5rem; line-height: 1.2; color: var(--ro-encre); font-variant-numeric: tabular-nums; }
+.ro-chiffre span { font-size: .85rem; color: var(--ro-sauge); }
+.ro-alertes li.ro-ok { color: var(--ro-vert); list-style: none; }
+.ro-alertes li.ro-ko { color: #7f1d1d; }
+.ro-controles { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 6px; }
+.ro-ctrl { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--ro-bord); border-radius: 12px; background: #fff; line-height: 1.45; overflow-wrap: anywhere; }
+.ro-ctrl-pastille { flex: none; width: 12px; height: 12px; margin-top: .35em; border-radius: 99px; background: var(--ro-sauge); }
+.ro-ctrl-ok .ro-ctrl-pastille { background: #16a34a; }
+.ro-ctrl-avert .ro-ctrl-pastille { background: #d97706; }
+.ro-ctrl-erreur .ro-ctrl-pastille { background: #dc2626; }
+.ro-ctrl-erreur { border-color: #fca5a5; background: #fef2f2; }
+.ro-ctrl-info .ro-ctrl-pastille { background: #2563eb; }
+.ro-paires { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 12px; }
+.ro-paire, .ro-rubrique { position: relative; display: grid; gap: 8px; padding: 14px 56px 14px 14px; border: 1px solid var(--ro-bord); border-radius: 14px; background: #fff; }
+.ro-paire > .ro-icone { position: absolute; inset-inline-end: 8px; top: 8px; }
+.ro-rubrique { padding-inline-end: 14px; margin: 0 0 10px; }
+.ro-lien-ligne { display: grid; grid-template-columns: 1.3fr 1fr 1.3fr auto; gap: 6px; }
+@media (max-width: 640px) { .ro-lien-ligne { grid-template-columns: 1fr auto; } .ro-lien-ligne > .ro-champ:not(:first-child) { grid-column: 1; } .ro-lien-ligne > .ro-icone { grid-row: 1; grid-column: 2; } }
+.ro-sortie-code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .85rem; background: var(--ro-papier); white-space: pre; }
+.ro-tableau-cadre { overflow-x: auto; }
+.ro-tableau { width: 100%; border-collapse: collapse; background: #fff; font-size: .92rem; }
+.ro-tableau th, .ro-tableau td { padding: 8px 10px; border-bottom: 1px solid var(--ro-bord); text-align: start; }
+.ro-tableau th { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ro-sauge); }
+.ro-ligne-champ { display: flex; gap: 8px; align-items: center; }
+.ro-ligne-champ .ro-champ { flex: 1; min-width: 0; }
+.ro-jauge { display: flex; gap: 4px; margin: 6px 0; }
+.ro-jauge span { flex: 1; height: 8px; border-radius: 99px; background: #e5ece7; }
+.ro-jauge-0 span.plein, .ro-jauge-1 span.plein { background: #dc2626; }
+.ro-jauge-2 span.plein { background: #d97706; }
+.ro-jauge-3 span.plein, .ro-jauge-4 span.plein { background: #16a34a; }
+.ro-sous-titre { margin: 16px 0 8px; font-size: 1.05rem; font-weight: 800; color: var(--ro-encre); }
+.ro-cases { border: 0; padding: 0; margin: 0; display: grid; gap: 6px; }
+.ro-coches { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.ro-coches li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--ro-bord); border-radius: 12px; background: #fff; }
+.ro-coches label { display: flex; flex-direction: column; gap: 2px; cursor: pointer; }
+.ro-coches li:has(input:checked) { background: #effaf2; border-color: #86c79b; }
+.ro-groupe-champs { border: 1px solid var(--ro-bord); border-radius: 14px; padding: 4px 14px 14px; margin: 0; background: #fff; }
+.ro-lignes-facture { display: grid; gap: 8px; }
+.ro-ligne-facture { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, .8fr) minmax(0, 1.1fr) minmax(0, .9fr) minmax(0, 1fr) auto; gap: 6px; align-items: center; }
+.ro-ligne-total { text-align: end; font-variant-numeric: tabular-nums; font-weight: 700; }
+@media (max-width: 640px) { .ro-ligne-facture { grid-template-columns: 1fr 1fr auto; padding: 10px; border: 1px solid var(--ro-bord); border-radius: 12px; } .ro-ligne-facture > :first-child { grid-column: 1 / -1; } }
+.ro-totaux-fx { display: grid; gap: 4px; margin-block: 12px; padding: 12px 14px; border-radius: 14px; background: var(--ro-papier); }
+.ro-totaux-fx p { display: flex; justify-content: space-between; gap: 12px; margin: 0; }
+.ro-totaux-fx p:last-child strong { font-size: 1.15rem; }
+.ro-utm .ro-code { flex: 1 1 100%; overflow-wrap: anywhere; }
+.ro-formulaire { display: grid; gap: 14px; }
+@media print { .ro-outil .ro-puces, .ro-outil .ro-cases, .ro-outil .ro-ligne-boutons { display: none; } }
+.ro-diff { white-space: pre-wrap; padding: 14px; border: 1px solid var(--ro-bord); border-radius: 14px; background: #fff; line-height: 1.7; min-height: 3em; overflow-wrap: anywhere; }
+.ro-diff ins { background: #dcfce7; color: #14532d; text-decoration: none; border-radius: 3px; }
+.ro-diff del { background: #fee2e2; color: #7f1d1d; border-radius: 3px; }
+.ro-apercu-html { width: 100%; min-height: 260px; border: 1px solid var(--ro-bord); border-radius: 14px; background: #fff; }
+.ro-favicons { display: flex; gap: 16px; align-items: flex-end; flex-wrap: wrap; }
+.ro-favicons figure { margin: 0; display: grid; justify-items: center; gap: 4px; font-size: .8rem; color: var(--ro-sauge); }
+.ro-favicons canvas { border: 1px dashed var(--ro-bord); background: repeating-conic-gradient(#eef3ef 0 25%, #fff 0 50%) 0 0 / 12px 12px; }
+.ro-affiche canvas { box-shadow: 0 4px 18px rgba(0, 0, 0, .12); }
+.ro-chrono { margin: 0; font-size: 2.4rem; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--ro-encre); }
+.ro-niveau { height: 8px; border-radius: 99px; background: #e5ece7; overflow: hidden; }
+.ro-niveau span { display: block; height: 100%; width: 0; background: #16a34a; transition: width .08s linear; }
+.ro-lecteur { width: 100%; max-height: 420px; margin-block: 8px; border-radius: 12px; }
+.ro-onde { width: 100%; height: 120px; border: 1px solid var(--ro-bord); border-radius: 12px; background: #fff; }
+.ro-aide-calcul summary { cursor: pointer; font-weight: 700; color: var(--ro-vert); margin-bottom: 8px; }

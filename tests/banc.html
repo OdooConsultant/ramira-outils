@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Banc d'essai</title>
+<link rel="stylesheet" href="/outils/js/outils.css"></head>
+<body style="max-width:900px;margin:20px auto;font-family:system-ui">
+<!-- Banc d'essai local : monte un outil qui n'a pas encore de page (textes pas écrits). /_essais/banc.html?outil=zip&langue=fr -->
+<div class="ro-app" data-outil></div>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const langue = q.get('langue') || 'fr';
+document.documentElement.lang = langue;
+const I = await (await fetch(`/_essais/interface-${langue}.json`)).json();
+const s = document.createElement('script');
+s.type = 'application/json'; s.id = 'outil-textes';
+s.textContent = JSON.stringify({ langue, zone: I.zone, outil: I.outils[q.get('outil')] || {}, liens: {} });
+document.body.append(s);
+await import(`/outils/js/${q.get('outil')}.js`);
+</script></body></html>

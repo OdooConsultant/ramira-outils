@@ -18,7 +18,7 @@ export async function pagesPdf(bl) {
 }
 export async function donner(noms) {
   const dt = new DataTransfer();
-  for (const n of noms) { const b = await fetch('/_essais/' + n).then((r) => r.blob()); dt.items.add(new File([b], n, { type: b.type || (n.endsWith('.heic') ? 'image/heic' : '') })); }
+  for (const n of noms) { if (n instanceof File) { dt.items.add(n); continue; } const b = await fetch('/_essais/' + n).then((r) => r.blob()); dt.items.add(new File([b], n, { type: b.type || (n.endsWith('.heic') ? 'image/heic' : '') })); }
   const i = document.querySelector('.ro-app input[type=file]'); i.files = dt.files; i.dispatchEvent(new Event('change', { bubbles: true }));
   await pause(900);
 }

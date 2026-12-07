@@ -18,6 +18,12 @@ Ramira outils — Copyright (C) 2026 Ramira (EI Consultant Web), Aiffres, France
 | libheif (inside heic2any) | LGPL-3.0 | https://github.com/strukturag/libheif |
 | PDF.js (pdfjs-dist) | Apache-2.0 | https://github.com/mozilla/pdf.js |
 | jsQR | Apache-2.0 | https://github.com/cozmo/jsQR |
+| jsdiff (diff) | BSD-3-Clause | https://github.com/kpdecker/jsdiff |
+| marked | MIT | https://github.com/markedjs/marked |
+| turndown | MIT | https://github.com/mixmark-io/turndown |
+| jsonrepair | ISC | https://github.com/josdejong/jsonrepair |
+| mammoth.js | BSD-2-Clause | https://github.com/mwilliamson/mammoth.js |
+| Papa Parse | MIT | https://github.com/mholt/PapaParse |
 | qpdf (WebAssembly build by @neslinesli93/qpdf-wasm, ISC) | Apache-2.0 | https://github.com/qpdf/qpdf |
 
 heic2any (with libheif) is shipped as a separate, unmodified file (`dist/lib/heic2any.min.js`), so it can be replaced by another build, as the LGPL allows. Its licence is copied in `dist/lib/`.
