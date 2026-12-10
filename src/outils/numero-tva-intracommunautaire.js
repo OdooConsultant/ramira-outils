@@ -40,3 +40,7 @@ champ.addEventListener('input', () => {
     ligneCopie(t, t('outil.sans_espaces'), numero),
     ligneCopie(t, t('outil.avec_espaces'), `FR ${cleTva(siren)} ${siren.replace(/(\d{3})(?=\d)/g, '$1 ')}`));
 });
+
+// Lien venu de la fiche d'entreprise (#siren=…) : le numéro est repris tel quel, le calcul reste sur l'appareil.
+const venu = /^#siren=(\d{9})$/.exec(location.hash);
+if (venu) { champ.value = venu[1]; champ.dispatchEvent(new Event('input')); }

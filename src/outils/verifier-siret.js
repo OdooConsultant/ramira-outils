@@ -1,10 +1,16 @@
 // Vérifier un SIRET ou un SIREN : clé de Luhn (cas particulier de La Poste). Rien n'est envoyé ni consulté en ligne.
+// Un numéro juste propose un lien vers la fiche de l'entreprise (API de l'État), ouverte seulement si l'on clique.
 // Copyright (C) 2026 Ramira · SPDX-License-Identifier: AGPL-3.0-only
 import { lireTextes, creerT, el, vider } from '../commun/commun.js';
 import { monterOutilSaisie, carteResultat } from '../commun/outil-saisie.js';
 import { sirenValide, siretValide } from '../commun/facture.js';
 
-const t = creerT(lireTextes());
+const textes = lireTextes();
+const t = creerT(textes);
+// Lien vers la fiche officielle de l'entreprise (outil « Recherche d'entreprise »), seulement si sa page existe dans
+// cette langue. Le numéro passe dans le fragment (#) : il ne part pas vers ramira.fr, et rien ne part avant le clic.
+const lienFiche = textes.liens?.['recherche-entreprise-siret'];
+const LIBELLE_FICHE = { fr: 'Voir la fiche officielle de l’entreprise', en: 'See the official company record' };
 const { corps, utilise } = monterOutilSaisie(document.querySelector('[data-outil]'), { cle: 'verifier-siret', t });
 const id = 'ro-siret';
 const champ = el('input', { id, class: 'ro-champ ro-champ-grand', inputmode: 'numeric', autocomplete: 'off', spellcheck: 'false', placeholder: '732 829 320 00074', maxlength: '40' });
@@ -39,4 +45,8 @@ champ.addEventListener('input', () => {
   if (r.etat === 'ok') lignes.push(t('outil.limite'));
   else if (r.cle !== 'longueur' && r.cle !== 'pas_chiffres') lignes.push(t('outil.conseil_ko'));
   sortie.append(carteResultat(r.etat, t(`outil.${r.cle}`, { n: r.n }), lignes));
+  if (r.etat === 'ok' && lienFiche && LIBELLE_FICHE[textes.langue]) {
+    const v = r.nic ? `siret=${r.siren}${r.nic}` : `siren=${r.siren}`;
+    sortie.append(el('p', {}, el('a', { class: 'ro-bouton2 petit', href: `${lienFiche}#${v}` }, `${LIBELLE_FICHE[textes.langue]} →`)));
+  }
 });
