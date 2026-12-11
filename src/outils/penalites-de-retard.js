@@ -5,6 +5,7 @@ import { lireTextes, creerT, el, vider, puces, caseACocher } from '../commun/com
 import { monterOutilTexte, champTexte, boutonCopier } from '../commun/outil-texte.js';
 import { carteResultat } from '../commun/outil-saisie.js';
 import { VERIFIE, MINIMUM, tauxLegal, calculer, UTC, plus, semestre } from '../commun/penalites.js';
+import { encadreSimulation, CONSEILS } from '../commun/simulation.js';
 
 const textes = lireTextes();
 const t = creerT(textes);
@@ -53,7 +54,7 @@ function maj() {
   if (forfait) lignes.push(t('outil.forfait'));
   const total = r.penalites + forfait;
   const texte = [t('outil.titre_total', { montant: euros(total) }), ...lignes.filter((x) => typeof x === 'string')].join('\n');
-  sortie.append(carteResultat('info', t('outil.titre_total', { montant: euros(total) }), lignes));
+  sortie.append(carteResultat('info', t('outil.titre_total', { montant: euros(total) }), lignes), encadreSimulation(CONSEILS.penalites));
   if (choix.lire() === 'libre' && tl < MINIMUM.taux) sortie.append(carteResultat('ko', t('outil.sous_minimum', { taux: pct(MINIMUM.taux) })));
   if (r.tranches.some((x) => !x.connu)) sortie.append(el('p', { class: 'ro-aide', texte: t('outil.taux_estime_aide') }));
   sortie.append(el('div', { class: 'ro-ligne-boutons' }, boutonCopier(t, () => texte)));

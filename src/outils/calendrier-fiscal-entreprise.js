@@ -5,6 +5,7 @@ import { lireTextes, creerT, el, vider, puces, caseACocher, telecharger, mesure 
 import { monterOutilTexte } from '../commun/outil-texte.js';
 import { carteResultat } from '../commun/outil-saisie.js';
 import { imprimer, echapHtml } from '../commun/impression.js';
+import { encadreSimulation, mentionPied, CONSEILS } from '../commun/simulation.js';
 import * as DONNEES from '../commun/echeances-2027.js';
 import { echeancesDe, fichierIcs, lienGoogleAgenda, joursRestants } from '../commun/echeances.js';
 
@@ -85,14 +86,14 @@ function maj() {
         el('a', { href: e.source, rel: 'noopener', target: '_blank', class: 'ro-lien', texte: t('outil.source') }), ' · ',
         el('a', { href: lienGoogleAgenda(e), rel: 'noopener', target: '_blank', class: 'ro-lien', texte: t('outil.google') }))));
   }
-  sortie.append(carteResultat('ok', t('outil.titre_liste', { n: liste.length })),
+  sortie.append(carteResultat('ok', t('outil.titre_liste', { n: liste.length })), encadreSimulation(CONSEILS.calendrier),
     el('div', { class: 'ro-ligne-boutons' },
       el('button', { type: 'button', class: 'ro-bouton', onclick: () => {
-        const ics = fichierIcs(liste, { rappels: rappels.filter((r) => r.c.checked).map((r) => r.j), cle: `${p.forme}-${p.tva}-${p.salaries}` });
+        const ics = fichierIcs(liste, { rappels: rappels.filter((r) => r.c.checked).map((r) => r.j), cle: `${p.forme}-${p.tva}-${p.salaries}`, mention: mentionPied(CONSEILS.calendrier) });
         telecharger(new Blob([ics], { type: 'text/calendar;charset=utf-8' }), `echeances-${p.forme}-${DONNEES.ANNEE}.ics`);
         mesure('outil_telecharge', { outil: 'calendrier-fiscal-entreprise' });
       } }, t('outil.ics')),
-      el('button', { type: 'button', class: 'ro-bouton2', onclick: () => imprimer(`<h1>${echapHtml(t('outil.titre_impression'))}</h1><table style="border-collapse:collapse;font:13px system-ui">${liste.map((e) => `<tr><td style="padding:6px;border-bottom:1px solid #ccc;white-space:nowrap;vertical-align:top"><b>${echapHtml(dateLongue(e.date))}</b></td><td style="padding:6px;border-bottom:1px solid #ccc"><b>${echapHtml(e.titre)}</b><br>${echapHtml(e.detail)}<br><small>${echapHtml(e.source)}</small></td></tr>`).join('')}</table><p style="font:12px system-ui">${echapHtml(t('outil.mention'))}</p>`, { titre: t('outil.titre_impression') }) }, t('outil.imprimer'))),
+      el('button', { type: 'button', class: 'ro-bouton2', onclick: () => imprimer(`<h1>${echapHtml(t('outil.titre_impression'))}</h1><table style="border-collapse:collapse;font:13px system-ui">${liste.map((e) => `<tr><td style="padding:6px;border-bottom:1px solid #ccc;white-space:nowrap;vertical-align:top"><b>${echapHtml(dateLongue(e.date))}</b></td><td style="padding:6px;border-bottom:1px solid #ccc"><b>${echapHtml(e.titre)}</b><br>${echapHtml(e.detail)}<br><small>${echapHtml(e.source)}</small></td></tr>`).join('')}</table><p style="font:12px system-ui">${echapHtml(t('outil.mention'))}</p><p style="font:11px system-ui;color:#555">${echapHtml(mentionPied(CONSEILS.calendrier))}</p>`, { titre: t('outil.titre_impression') }) }, t('outil.imprimer'))),
     el('div', { class: 'ro-tableau-cadre' }, el('table', { class: 'ro-tableau' }, el('thead', {}, el('tr', {}, el('th', { texte: t('outil.col_date') }), el('th', { texte: t('outil.col_quoi') }))), tb)),
     el('p', { class: 'ro-aide', texte: t('outil.mention') }));
 }

@@ -27,7 +27,8 @@ export function couper(texte, police, taille, largeur) {
 }
 
 // blocs : [{ type: 'titre'|'para'|'petit'|'espace'|'tableau'|'qr'|'image'|'deux-colonnes', ... }]
-export async function documentPdf(blocs, { titre = 'Document', auteur = 'Ramira outils', pied = '' } = {}) {
+// mention : texte court en petit en bas de chaque page (mention « simulation », voir simulation.js).
+export async function documentPdf(blocs, { titre = 'Document', auteur = 'Ramira outils', pied = '', mention = '' } = {}) {
   const { PDFDocument, StandardFonts, rgb } = await import('pdf-lib');
   const doc = await PDFDocument.create();
   doc.setTitle(nettoyer(titre)); doc.setAuthor(nettoyer(auteur)); doc.setProducer('ramira.fr/outils (pdf-lib)'); doc.setCreator('ramira.fr/outils');
@@ -97,9 +98,12 @@ export async function documentPdf(blocs, { titre = 'Document', auteur = 'Ramira 
       y -= h + 6;
     }
   }
-  if (pied) {
-    const pages = doc.getPages();
-    pages.forEach((p, i) => p.drawText(nettoyer(`${pied} · ${i + 1}/${pages.length}`), { x: marge, y: 28, size: 7.5, font: normale, color: gris }));
-  }
+  const pages = doc.getPages();
+  const lignesMention = mention ? couper(mention, normale, 7, largeur) : [];
+  pages.forEach((p, i) => {
+    const bas = pied ? 31 : 22; // dernière ligne de la mention, au-dessus de la ligne « pied »
+    lignesMention.forEach((l, k) => p.drawText(l, { x: marge, y: bas + (lignesMention.length - 1 - k) * 9, size: 7, font: normale, color: gris }));
+    if (pied) p.drawText(nettoyer(`${pied} · ${i + 1}/${pages.length}`), { x: marge, y: 22, size: 7.5, font: normale, color: gris });
+  });
   return new Blob([await doc.save()], { type: 'application/pdf' });
 }

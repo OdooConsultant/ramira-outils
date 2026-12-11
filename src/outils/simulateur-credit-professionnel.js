@@ -7,6 +7,7 @@ import { monterOutilTexte, champTexte } from '../commun/outil-texte.js';
 import { carteResultat } from '../commun/outil-saisie.js';
 import { calculerCredit, calculerLeasing, comparer, enCsv, USURE, VERIFIE } from '../commun/credit.js';
 import { documentPdf } from '../commun/pdf-document.js';
+import { encadreSimulation, mentionPied, CONSEILS } from '../commun/simulation.js';
 
 const t = creerT(lireTextes());
 const racine = document.querySelector('[data-outil]');
@@ -93,7 +94,7 @@ function boutonsExport(nom, titre, resume, entete, lignes) {
         { type: 'espace' },
         { type: 'tableau', entete, lignes: lignes.map((l) => l.map((v, i) => (i === 0 ? String(v) : euros(v)))), largeurs: entete.length === 6 ? [40, 85, 85, 85, 85, 103.28] : [50, 105, 105, 105, 118.28] },
         { type: 'petit', texte: t('outil.mention_pdf', { date: new Date().toLocaleDateString('fr-FR') }) },
-      ], { titre, pied: 'ramira.fr/outils' });
+      ], { titre, pied: 'ramira.fr/outils', mention: mentionPied(CONSEILS.credit) });
       telecharger(blob, `${nom}.pdf`); mesure('outil_telecharge', { outil: 'simulateur-credit-professionnel' });
     } finally { pdf.disabled = false; }
   } }, t('outil.pdf'));
@@ -109,7 +110,7 @@ function rendreCredit(r) {
   if (r.differe) lignes.push(t('outil.l_differe', { n: r.differe, montant: euros(r.echeanceDiffere) }));
   lignes.push(t('outil.l_interets', { montant: euros(r.interets) }), t('outil.l_assurance', { montant: euros(r.assurance) }), t('outil.l_frais', { montant: euros(r.frais) }), t('outil.l_decaisse', { montant: euros(r.totalDecaisse) }));
   const resume = [t('outil.titre_credit'), ...lignes, `${t('outil.teg')} : ${r.teg == null ? '—' : pct(r.teg)}`];
-  return [cartes, carteResultat('info', t('outil.resultat_credit', { montant: euros(r.mensualiteAvecAssurance), n: r.duree }), lignes),
+  return [cartes, carteResultat('info', t('outil.resultat_credit', { montant: euros(r.mensualiteAvecAssurance), n: r.duree }), lignes), encadreSimulation(CONSEILS.credit),
     tableauEcran(entetesCredit(), lignesCredit(r)), boutonsExport('tableau-amortissement-credit', t('outil.pdf_titre_credit'), resume, entetesCredit(), lignesCredit(r))];
 }
 
@@ -121,7 +122,7 @@ function rendreLeasing(r) {
   const lignes = [t('outil.l_premier', { montant: euros(r.premierLoyer) }), t('outil.l_loyers', { n: r.duree, montant: euros(r.loyer) }),
     t('outil.l_option', { montant: euros(r.valeurResiduelle) }), t('outil.l_total_option', { montant: euros(r.totalAvecOption) })];
   const resume = [t('outil.titre_leasing'), ...lignes];
-  return [cartes, carteResultat('info', t('outil.resultat_leasing', { montant: euros(r.loyer), n: r.duree }), lignes),
+  return [cartes, carteResultat('info', t('outil.resultat_leasing', { montant: euros(r.loyer), n: r.duree }), lignes), encadreSimulation(CONSEILS.credit),
     el('p', { class: 'ro-aide', texte: t('outil.tva_loyers') }),
     tableauEcran(entetesLeasing(), lignesLeasing(r)), boutonsExport('tableau-leasing', t('outil.pdf_titre_leasing'), resume, entetesLeasing(), lignesLeasing(r))];
 }
@@ -137,7 +138,7 @@ function rendreComparaison(c, l) {
     el('thead', {}, el('tr', {}, el('th', { texte: '' }), el('th', { texte: t('outil.onglet_credit') }), el('th', { texte: t('outil.onglet_leasing') }))), tb));
   const verdict = k.ecart > 0 ? t('outil.cmp_credit_moins', { montant: euros(k.ecart) }) : k.ecart < 0 ? t('outil.cmp_leasing_moins', { montant: euros(-k.ecart) }) : t('outil.cmp_egal');
   const avert = c.duree !== l.duree ? el('p', { class: 'ro-aide', texte: t('outil.cmp_durees') }) : null;
-  return [carteResultat('info', verdict, [t('outil.cmp_rappel')]), tableau, avert, el('p', { class: 'ro-aide', texte: t('outil.tva_loyers') })];
+  return [carteResultat('info', verdict, [t('outil.cmp_rappel')]), encadreSimulation(CONSEILS.credit), tableau, avert, el('p', { class: 'ro-aide', texte: t('outil.tva_loyers') })];
 }
 
 function maj() {

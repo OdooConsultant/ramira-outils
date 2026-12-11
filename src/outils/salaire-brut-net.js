@@ -6,6 +6,7 @@ import { lireTextes, creerT, el, vider, puces } from '../commun/commun.js';
 import { monterOutilTexte, champTexte, boutonCopier } from '../commun/outil-texte.js';
 import { carteResultat } from '../commun/outil-saisie.js';
 import { imprimer, echapHtml } from '../commun/impression.js';
+import { encadreSimulation, mentionPied, CONSEILS } from '../commun/simulation.js';
 import { chargerMoteur, calculerSalaire, horsPeriode, VERIFIE } from '../commun/salaire.js';
 
 const t = creerT(lireTextes());
@@ -102,11 +103,11 @@ async function maj() {
   const lignes = [t('outil.ligne_brut', { montant: euros(r.brutTotal) })];
   if (r.indemnitesCdd) lignes.push(t('outil.ligne_cdd', { montant: euros(r.indemnitesCdd) }));
   if (r.reductionGenerale) lignes.push(t('outil.ligne_reduction', { montant: euros(r.reductionGenerale) }));
-  sortie.append(carteResultat('info', t('outil.titre_resultat', { net: euros(r.netAvantImpot), cout: euros(r.cout) }), lignes));
+  sortie.append(carteResultat('info', t('outil.titre_resultat', { net: euros(r.netAvantImpot), cout: euros(r.cout) }), lignes), encadreSimulation(CONSEILS.salaire));
   const details = el('details', { class: 'ro-details' }, el('summary', { texte: t('outil.voir_detail') }),
     tableau(t('outil.part_salarie'), r.salarie, r.cotisationsSalarie), tableau(t('outil.part_employeur'), r.employeur, r.cotisationsEmployeur));
   sortie.append(details, el('div', { class: 'ro-ligne-boutons' }, boutonCopier(t, () => texteDetail(dernier)),
-    el('button', { type: 'button', class: 'ro-bouton2', onclick: () => imprimer(`<h1>${echapHtml(t('outil.titre_impression'))}</h1><pre style="font:14px/1.5 system-ui;white-space:pre-wrap">${echapHtml(texteDetail(dernier))}</pre>`, { titre: t('outil.titre_impression') }) }, t('outil.imprimer'))));
+    el('button', { type: 'button', class: 'ro-bouton2', onclick: () => imprimer(`<h1>${echapHtml(t('outil.titre_impression'))}</h1><pre style="font:14px/1.5 system-ui;white-space:pre-wrap">${echapHtml(texteDetail(dernier))}</pre><p style="font:11px system-ui;color:#555;margin-top:24px">${echapHtml(mentionPied(CONSEILS.salaire))}</p>`, { titre: t('outil.titre_impression') }) }, t('outil.imprimer'))));
 }
 
 let minuteur = 0;

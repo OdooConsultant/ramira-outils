@@ -11,6 +11,7 @@ import { texteSepa } from '../commun/donnees-qr.js';
 import { matrice } from '../commun/qr.js';
 import { construireLettre, enTexte, fichiersDocx, enteteFactures, ligneFacture, centimes, dateFr, euros, SOURCES, VERIFIE } from '../commun/lettres-relance.js';
 import { MINIMUM } from '../commun/penalites.js';
+import { encadreSimulation, mentionPied, CONSEILS } from '../commun/simulation.js';
 
 const textes = lireTextes();
 const t = creerT(textes);
@@ -157,12 +158,12 @@ async function pdfLettre(d, l) {
   if (m) blocs.push({ type: 'qr', matrice: m, cote: 90, legende: t('outil.qr_legende') });
   if (imageSignature) blocs.push({ type: 'image', octets: imageSignature.octets, png: imageSignature.png, largeur: 140, droite: true });
   blocs.push({ type: 'para', texte: d.creancier.nom || '…', droite: true });
-  return documentPdf(blocs, { titre: l.objet, auteur: d.creancier.nom || 'Ramira outils' });
+  return documentPdf(blocs, { titre: l.objet, auteur: d.creancier.nom || 'Ramira outils', mention: mentionPied(CONSEILS.lettres) });
 }
 
 async function docx(d, l) {
   const { zipSync, strToU8 } = await import('fflate');
-  const f = fichiersDocx(d, l);
+  const f = fichiersDocx(d, l, mentionPied(CONSEILS.lettres));
   return new Blob([zipSync(Object.fromEntries(Object.entries(f).map(([k, v]) => [k, strToU8(v)])), { level: 6 })], { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
 }
 
@@ -188,7 +189,7 @@ function maj() {
   if (d.debiteur === 'pro') lignes.push(t('outil.r_penalites', { montant: euros(m.penalites) }), t('outil.r_indemnites', { montant: euros(m.indemnites) }));
   if (!m.reclame && d.debiteur === 'pro') lignes.push(t('outil.r_non_reclame'));
   if (d.debiteur === 'particulier') lignes.push(t('outil.r_particulier'));
-  sortie.append(carteResultat('info', t('outil.r_total', { montant: euros(m.total), date: dateFr(m.dateLimite) }), lignes));
+  sortie.append(carteResultat('info', t('outil.r_total', { montant: euros(m.total), date: dateFr(m.dateLimite) }), lignes), encadreSimulation(CONSEILS.lettres));
   const apercu = el('div', { class: 'ro-lettre', style: 'background:#fff;border:1px solid var(--ro-bord);border-radius:8px;padding:clamp(16px,5vw,48px);font:15px/1.5 Georgia,serif;max-width:794px;margin:12px auto;box-shadow:0 1px 6px rgba(0,0,0,.08)' });
   apercu.innerHTML = htmlLettre(d, l); // tout le texte saisi passe par echapHtml
   const bPdf = el('button', { type: 'button', class: 'ro-bouton', onclick: async () => {
@@ -199,7 +200,7 @@ function maj() {
     telecharger(await docx(donnees(), construireLettre(donnees())), `${nomFichier(d)}.docx`); mesure('outil_telecharge', { outil: 'lettre-relance-facture-impayee', format: 'docx' });
   } }, t('outil.word'));
   sortie.append(el('div', { class: 'ro-ligne-boutons' }, bPdf, bWord, boutonCopier(t, () => enTexte(donnees(), construireLettre(donnees()))),
-    el('button', { type: 'button', class: 'ro-bouton2', onclick: () => imprimer(`<div style="font:14px/1.5 Georgia,serif;max-width:700px;margin:auto">${htmlLettre(donnees(), construireLettre(donnees()))}</div>`, { titre: l.objet }) }, t('outil.imprimer'))), apercu);
+    el('button', { type: 'button', class: 'ro-bouton2', onclick: () => imprimer(`<div style="font:14px/1.5 Georgia,serif;max-width:700px;margin:auto">${htmlLettre(donnees(), construireLettre(donnees()))}<p style="font:10px system-ui;color:#555;margin-top:32px">${echapHtml(mentionPied(CONSEILS.lettres))}</p></div>`, { titre: l.objet }) }, t('outil.imprimer'))), apercu);
   if (d.niveau === 'demeure') {
     sortie.append(carteResultat('info', t('outil.suites_titre'), [t('outil.suites_recommande'), t('outil.suites_injonction'),
       el('p', {}, el('a', { href: SOURCES.injonction, rel: 'noopener', target: '_blank', texte: t('outil.suites_lien') }))]));

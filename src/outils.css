@@ -226,3 +226,8 @@
 .ro-source a { color: var(--ro-vert); font-weight: 700; }
 h2.ro-facture-num { font-size: 1.25rem; line-height: 1.25; overflow-wrap: anywhere; }
 .ro-facture .ro-regle { font-weight: 400; }
+/* Mention « simulation » des simulateurs (src/commun/simulation.js) */
+.ro-simulation { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 12px; border: 1.5px dashed #b45a00; background: #fff7e8; color: #5c2d00; }
+.ro-simulation svg { flex: none; color: #b45a00; margin-top: 1px; }
+.ro-simulation p { margin: 0; font-size: .92rem; line-height: 1.45; }
+@media print { .ro-simulation { border-color: #999; background: none; color: #000; } }
