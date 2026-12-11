@@ -1,0 +1,929 @@
+{
+ "573": [
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Agents de maîtrise, techniciens et assimilés"
+    },
+    {
+     "question": "Le motif du licenciement est-il économique ?",
+     "reponse": "Oui"
+    }
+   ],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Agents de maîtrise, techniciens et assimilés"
+    },
+    {
+     "question": "Le motif du licenciement est-il économique ?",
+     "reponse": "Non"
+    }
+   ],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Cadres"
+    },
+    {
+     "question": "Le salarié a-t-il été cadre durant au moins 15 ans ?",
+     "reponse": "Oui"
+    }
+   ],
+   "montant": 7750,
+   "legal": 6250,
+   "choisi": "AGREEMENT",
+   "references": [
+    {
+     "titre": "Article 37",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000026802009?idConteneur=KALICONT000005635373"
+    },
+    {
+     "titre": "Article 4 de l’Avenant I relatif aux cadres",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000026802057?idConteneur=KALICONT000005635373"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Cadres"
+    },
+    {
+     "question": "Le salarié a-t-il été cadre durant au moins 15 ans ?",
+     "reponse": "Non"
+    }
+   ],
+   "montant": 7750,
+   "legal": 6250,
+   "choisi": "AGREEMENT",
+   "references": [
+    {
+     "titre": "Article 37",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000026802009?idConteneur=KALICONT000005635373"
+    },
+    {
+     "titre": "Article 4 de l’Avenant I relatif aux cadres",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000026802057?idConteneur=KALICONT000005635373"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Autres salariés"
+    }
+   ],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  }
+ ],
+ "1090": [
+  {
+   "chemin": [],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "SAME",
+   "references": [
+    {
+     "titre": "Article 1.13",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000037958848#KALIARTI000037958848"
+    },
+    {
+     "titre": "Article 2.13",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000037964084?idConteneur=KALICONT000005635191&origin=list#KALIARTI000037964084"
+    }
+   ]
+  }
+ ],
+ "1486": [
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Chargés d'enquête intermittents"
+    }
+   ],
+   "montant": 10000,
+   "legal": 6250,
+   "choisi": "AGREEMENT",
+   "references": [
+    {
+     "titre": "Article 23 de l’Annexe IV. Enquêteurs. Accord du 16 décembre 1991",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000047651985#KALIARTI000047651985"
+    },
+    {
+     "titre": "Article 24 de l’Annexe IV. Enquêteurs. Accord du 16 décembre 1991",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000005851322?idConteneur=KALICONT000005635173"
+    },
+    {
+     "titre": "Article 3.5",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000047513827?idConteneur=KALICONT000005635173#KALIARTI000047513827"
+    },
+    {
+     "titre": "Article 11.6",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000047513898#KALIARTI000047513898"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "ETAM"
+    }
+   ],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "SAME",
+   "references": [
+    {
+     "titre": "Article 4.5 Avenant n°46",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000047513839?idConteneur=KALICONT000005635173#KALIARTI000047513839"
+    },
+    {
+     "titre": "Article 3.5",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000047513827?idConteneur=KALICONT000005635173#KALIARTI000047513827"
+    },
+    {
+     "titre": "Article 11.6",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000047513898#KALIARTI000047513898"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Ingénieurs et cadres"
+    }
+   ],
+   "montant": 8333.33,
+   "legal": 6250,
+   "choisi": "AGREEMENT",
+   "references": [
+    {
+     "titre": "Article 4.5 Avenant n°46",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000047513839?idConteneur=KALICONT000005635173#KALIARTI000047513839"
+    },
+    {
+     "titre": "Article 3.5",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000047513827?idConteneur=KALICONT000005635173#KALIARTI000047513827"
+    },
+    {
+     "titre": "Article 11.6",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000047513898#KALIARTI000047513898"
+    }
+   ]
+  }
+ ],
+ "1501": [
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Non-Cadres"
+    },
+    {
+     "question": "Le motif du licenciement est-il économique ?",
+     "reponse": "Oui"
+    }
+   ],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Non-Cadres"
+    },
+    {
+     "question": "Le motif du licenciement est-il économique ?",
+     "reponse": "Non"
+    }
+   ],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Cadres"
+    },
+    {
+     "question": "Le motif du licenciement est-il économique ?",
+     "reponse": "Oui"
+    }
+   ],
+   "montant": 7500,
+   "legal": 6250,
+   "choisi": "AGREEMENT",
+   "references": [
+    {
+     "titre": "Article 13",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000005833468?idConteneur=KALICONT000005635596"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "Cadres"
+    },
+    {
+     "question": "Le motif du licenciement est-il économique ?",
+     "reponse": "Non"
+    }
+   ],
+   "montant": 7500,
+   "legal": 6250,
+   "choisi": "AGREEMENT",
+   "references": [
+    {
+     "titre": "Article 13",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000005833468?idConteneur=KALICONT000005635596"
+    }
+   ]
+  }
+ ],
+ "1518": [
+  {
+   "chemin": [],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "SAME",
+   "references": [
+    {
+     "titre": "Article 4.4.3",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000044530995#KALIARTI000044530995"
+    },
+    {
+     "titre": "Article 6.3.4",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000027717742?idConteneur=KALICONT000005635177&origin=list#KALIARTI000027717742"
+    }
+   ]
+  }
+ ],
+ "1979": [
+  {
+   "chemin": [],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  }
+ ],
+ "3239": [
+  {
+   "chemin": [],
+   "montant": 0,
+   "legal": null,
+   "choisi": "HAS_NO_LEGAL",
+   "references": [
+    {
+     "titre": "Article 47-1",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942116?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942116"
+    },
+    {
+     "titre": "Article 47-2",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942117?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942117"
+    },
+    {
+     "titre": "Article 48-1-3-1-1",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942139?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942139"
+    },
+    {
+     "titre": "Article 48-1-3-4",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942144?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942144"
+    },
+    {
+     "titre": "Article 49",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942151?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942151"
+    },
+    {
+     "titre": "Article 60",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942169?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942169"
+    },
+    {
+     "titre": "Article 90-1",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942236?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942236"
+    },
+    {
+     "titre": "Article 121-1",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942321?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942321"
+    },
+    {
+     "titre": "Article 47-1",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942116?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942116"
+    },
+    {
+     "titre": "Article 47-2",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942117?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942117"
+    },
+    {
+     "titre": "Article 48-1-3-1-1",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942139?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942139"
+    },
+    {
+     "titre": "Article 48-1-3-4",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942144?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942144"
+    },
+    {
+     "titre": "Article 49",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942151?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942151"
+    },
+    {
+     "titre": "Article 60",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942169?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942169"
+    },
+    {
+     "titre": "Article 142",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942377?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942377"
+    },
+    {
+     "titre": "Article 163-1",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043942458?idConteneur=KALICONT000044594539&origin=list#KALIARTI000043942458"
+    }
+   ]
+  }
+ ],
+ "3248": [
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "A, B, C, D ou E"
+    },
+    {
+     "question": "Le salarié est-il licencié pour le motif suivant : \"absence prolongée ou absences répétées justifiées perturbant le fonctionnement de l'entreprise\" ?",
+     "reponse": "Oui"
+    },
+    {
+     "question": "Le salarié est-il au forfait jour ?",
+     "reponse": "Oui"
+    }
+   ],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "A, B, C, D ou E"
+    },
+    {
+     "question": "Le salarié est-il licencié pour le motif suivant : \"absence prolongée ou absences répétées justifiées perturbant le fonctionnement de l'entreprise\" ?",
+     "reponse": "Oui"
+    },
+    {
+     "question": "Le salarié est-il au forfait jour ?",
+     "reponse": "Non"
+    }
+   ],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "A, B, C, D ou E"
+    },
+    {
+     "question": "Le salarié est-il licencié pour le motif suivant : \"absence prolongée ou absences répétées justifiées perturbant le fonctionnement de l'entreprise\" ?",
+     "reponse": "Non"
+    },
+    {
+     "question": "Le salarié est-il au forfait jour ?",
+     "reponse": "Oui"
+    }
+   ],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "A, B, C, D ou E"
+    },
+    {
+     "question": "Le salarié est-il licencié pour le motif suivant : \"absence prolongée ou absences répétées justifiées perturbant le fonctionnement de l'entreprise\" ?",
+     "reponse": "Non"
+    },
+    {
+     "question": "Le salarié est-il au forfait jour ?",
+     "reponse": "Non"
+    }
+   ],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "F, G, H ou I"
+    },
+    {
+     "question": "Quel est l'âge du salarié à la fin de son préavis (exécuté ou non) ?",
+     "reponse": "45 ans"
+    },
+    {
+     "question": "Le salarié est-il licencié pour le motif suivant : \"absence prolongée ou absences répétées justifiées perturbant le fonctionnement de l'entreprise\" ?",
+     "reponse": "Oui"
+    }
+   ],
+   "montant": 8000,
+   "legal": 6250,
+   "choisi": "AGREEMENT",
+   "references": [
+    {
+     "titre": "Article 75.3.1.2",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000046314538?idConteneur=KALICONT000046993250&origin=list#KALIARTI000046314538"
+    }
+   ]
+  },
+  {
+   "chemin": [
+    {
+     "question": "Quelle est la catégorie professionnelle du salarié ?",
+     "reponse": "F, G, H ou I"
+    },
+    {
+     "question": "Quel est l'âge du salarié à la fin de son préavis (exécuté ou non) ?",
+     "reponse": "45 ans"
+    },
+    {
+     "question": "Le salarié est-il licencié pour le motif suivant : \"absence prolongée ou absences répétées justifiées perturbant le fonctionnement de l'entreprise\" ?",
+     "reponse": "Non"
+    }
+   ],
+   "montant": 8000,
+   "legal": 6250,
+   "choisi": "AGREEMENT",
+   "references": [
+    {
+     "titre": "Article 75.3.1.2",
+     "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000046314538?idConteneur=KALICONT000046993250&origin=list#KALIARTI000046314538"
+    }
+   ]
+  }
+ ],
+ "cas": {
+  "entree": "2016-01-04",
+  "sortie": "2026-01-05",
+  "notification": "2025-11-05",
+  "m12": 2500,
+  "m3": 2500
+ },
+ "loi": [
+  {
+   "chemin": [],
+   "montant": 6250,
+   "legal": 6250,
+   "choisi": "LEGAL",
+   "references": [
+    {
+     "titre": "Article L1234-9",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
+    },
+    {
+     "titre": "Article L1234-10",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901123"
+    },
+    {
+     "titre": "Article L1234-11",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901124"
+    },
+    {
+     "titre": "Article R1234-1",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687"
+    },
+    {
+     "titre": "Article R1234-2",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
+    },
+    {
+     "titre": "Article R1234-4",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
+    },
+    {
+     "titre": "Article L1226-7",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023272293"
+    },
+    {
+     "titre": "Article L1225-54",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764621"
+    },
+    {
+     "titre": "Article L1225-65",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038219280"
+    }
+   ]
+  }
+ ]
+}

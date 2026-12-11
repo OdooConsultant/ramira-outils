@@ -26,7 +26,7 @@ writeFileSync('dist/LICENSE.txt', readFileSync('LICENSE'));
 // « Ma convention collective en clair » : une fiche JSON par convention (préparée par scripts/conventions/preparer.mjs),
 // lue par l'outil quand la personne change de convention, et par ramira-site pour ses pages.
 mkdirSync('dist/conventions', { recursive: true });
-for (const f of readdirSync('donnees/conventions/generees').filter((x) => /^(\d+|loi)\.json$/.test(x))) copyFileSync(`donnees/conventions/generees/${f}`, `dist/conventions/${f}`);
+for (const f of readdirSync('donnees/conventions/generees').filter((x) => /^(\d+|loi|exemples)\.json$/.test(x))) copyFileSync(`donnees/conventions/generees/${f}`, `dist/conventions/${f}`);
 const { CONVENTIONS } = await import('./conventions/liste.mjs');
 writeFileSync('dist/conventions/liste.json', JSON.stringify(CONVENTIONS.map(({ idcc, slug, nom, secteur }) => ({ idcc, slug, nom, secteur }))));
 writeFileSync('dist/conventions/LISEZMOI.txt', 'Données : règles des simulateurs du Code du travail numérique (@socialgouv/modeles-social, Apache-2.0) et réponses du ministère du Travail (code.travail.gouv.fr, Licence Ouverte 2.0 / etalab-2.0). Préparées par ramira-outils/scripts/conventions.' + String.fromCharCode(10));

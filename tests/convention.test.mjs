@@ -184,3 +184,12 @@ test('données : préavis de démission relus à la main sur les réponses du mi
   assert.equal(duree('1501', 'Employés', '6 mois à 2 ans'), '15 jours'); // article 12
   assert.equal(duree('1090', 'Ouvriers, Employés', '1 et 2'), '2 semaines'); // article 2.12
 });
+
+test('listeIdcc : conventions déclarées, sans zéros ni « 9999 »', async () => {
+  const { listeIdcc, lireEntreprise } = await import('../src/commun/entreprise.js');
+  assert.deepEqual(listeIdcc(['1486', '0573', '9999', '1486']), ['1486', '573']);
+  assert.deepEqual(listeIdcc(undefined), []);
+  const e = lireEntreprise({ siren: '123456789', siege: { siret: '12345678900012', liste_idcc: ['1979'] }, complements: { liste_idcc: ['1979', '1501'] } });
+  assert.deepEqual(e.conventions, ['1979', '1501']);
+  assert.deepEqual(e.siege.conventions, ['1979']);
+});

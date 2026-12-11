@@ -85,7 +85,13 @@ function lireEtablissement(e) {
     activite: propre(e.activite_principale), activite2025: propre(e.activite_principale_naf25), nomCommercial: propre(e.nom_commercial),
     creation: propre(e.date_creation), fermeture: propre(e.date_fermeture),
     enseignes: Array.isArray(e.liste_enseignes) ? e.liste_enseignes.filter(Boolean) : [],
+    conventions: listeIdcc(e.liste_idcc),
   };
+}
+
+// Conventions collectives déclarées (IDCC, sans zéros devant). 9999 = « sans convention » dans les déclarations sociales.
+export function listeIdcc(l) {
+  return Array.isArray(l) ? [...new Set(l.map((x) => String(Number(x))).filter((x) => x !== 'NaN' && x !== '0' && x !== '9999'))] : [];
 }
 
 // Numéro de TVA : celui que publie l'API quand elle l'a (champ « tva »), sinon le calcul à partir du SIREN.
@@ -136,6 +142,8 @@ export function lireEntreprise(r, siretCherche = '') {
     // Établissement demandé par son SIRET (null si la recherche était un nom ou un SIREN).
     cherche: trouve ? { ...trouve, actif: trouve.actif && actif } : null,
     miseAJour: propre(r.date_mise_a_jour_insee || r.date_mise_a_jour),
+    // Conventions collectives déclarées par l'entreprise (tous établissements) : liste_idcc des compléments.
+    conventions: listeIdcc(r.complements?.liste_idcc),
   };
 }
 
