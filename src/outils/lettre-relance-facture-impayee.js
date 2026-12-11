@@ -11,7 +11,7 @@ import { texteSepa } from '../commun/donnees-qr.js';
 import { matrice } from '../commun/qr.js';
 import { construireLettre, enTexte, fichiersDocx, enteteFactures, ligneFacture, centimes, dateFr, euros, SOURCES, VERIFIE } from '../commun/lettres-relance.js';
 import { MINIMUM } from '../commun/penalites.js';
-import { encadreSimulation, mentionPied, CONSEILS } from '../commun/simulation.js';
+import { encadreSimulation, CONSEILS } from '../commun/simulation.js';
 
 const textes = lireTextes();
 const t = creerT(textes);
@@ -158,12 +158,12 @@ async function pdfLettre(d, l) {
   if (m) blocs.push({ type: 'qr', matrice: m, cote: 90, legende: t('outil.qr_legende') });
   if (imageSignature) blocs.push({ type: 'image', octets: imageSignature.octets, png: imageSignature.png, largeur: 140, droite: true });
   blocs.push({ type: 'para', texte: d.creancier.nom || '…', droite: true });
-  return documentPdf(blocs, { titre: l.objet, auteur: d.creancier.nom || 'Ramira outils', mention: mentionPied(CONSEILS.lettres) });
+  return documentPdf(blocs, { titre: l.objet, auteur: d.creancier.nom || 'Ramira outils' });
 }
 
 async function docx(d, l) {
   const { zipSync, strToU8 } = await import('fflate');
-  const f = fichiersDocx(d, l, mentionPied(CONSEILS.lettres));
+  const f = fichiersDocx(d, l);
   return new Blob([zipSync(Object.fromEntries(Object.entries(f).map(([k, v]) => [k, strToU8(v)])), { level: 6 })], { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
 }
 
@@ -200,7 +200,7 @@ function maj() {
     telecharger(await docx(donnees(), construireLettre(donnees())), `${nomFichier(d)}.docx`); mesure('outil_telecharge', { outil: 'lettre-relance-facture-impayee', format: 'docx' });
   } }, t('outil.word'));
   sortie.append(el('div', { class: 'ro-ligne-boutons' }, bPdf, bWord, boutonCopier(t, () => enTexte(donnees(), construireLettre(donnees()))),
-    el('button', { type: 'button', class: 'ro-bouton2', onclick: () => imprimer(`<div style="font:14px/1.5 Georgia,serif;max-width:700px;margin:auto">${htmlLettre(donnees(), construireLettre(donnees()))}<p style="font:10px system-ui;color:#555;margin-top:32px">${echapHtml(mentionPied(CONSEILS.lettres))}</p></div>`, { titre: l.objet }) }, t('outil.imprimer'))), apercu);
+    el('button', { type: 'button', class: 'ro-bouton2', onclick: () => imprimer(`<div style="font:14px/1.5 Georgia,serif;max-width:700px;margin:auto">${htmlLettre(donnees(), construireLettre(donnees()))}</div>`, { titre: l.objet }) }, t('outil.imprimer'))), apercu);
   if (d.niveau === 'demeure') {
     sortie.append(carteResultat('info', t('outil.suites_titre'), [t('outil.suites_recommande'), t('outil.suites_injonction'),
       el('p', {}, el('a', { href: SOURCES.injonction, rel: 'noopener', target: '_blank', texte: t('outil.suites_lien') }))]));
