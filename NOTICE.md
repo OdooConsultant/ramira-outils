@@ -25,6 +25,8 @@ Ramira outils — Copyright (C) 2026 Ramira (EI Consultant Web), Aiffres, France
 | mammoth.js | BSD-2-Clause | https://github.com/mwilliamson/mammoth.js |
 | Papa Parse | MIT | https://github.com/mholt/PapaParse |
 | qpdf (WebAssembly build by @neslinesli93/qpdf-wasm, ISC) | Apache-2.0 | https://github.com/qpdf/qpdf |
+| publicodes | MIT | https://github.com/publicodes/publicodes |
+| URSSAF rules « modele-social » (beta.gouv.fr, compiled into `src/commun/regles-urssaf.js`) | MIT | https://github.com/betagouv/mon-entreprise |
 
 heic2any (with libheif) is shipped as a separate, unmodified file (`dist/lib/heic2any.min.js`), so it can be replaced by another build, as the LGPL allows. Its licence is copied in `dist/lib/`.
 
@@ -32,4 +34,6 @@ The PDF.js worker (`dist/lib/pdf.worker.min.mjs`) and qpdf (`dist/lib/qpdf.js`, 
 
 The barcode encoder (`src/commun/codebarres.js`) is written for this project from the public GS1 and ISO/IEC 15417 specifications.
 
-Test-only dependencies (not shipped): esbuild (MIT), @xmldom/xmldom (MIT).
+The URSSAF rules are compiled from the official repository by `scripts/maj-regles-urssaf.mjs` (source commit written in the file header).
+
+Test-only dependencies (not shipped): esbuild (MIT), @xmldom/xmldom (MIT), @publicodes/tools (MIT).

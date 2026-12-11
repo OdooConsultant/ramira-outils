@@ -11,6 +11,10 @@ Outils gratuits qui tournent entièrement dans le navigateur : aucun envoi de fi
 | --- | --- |
 | `verifier-factur-x` | Finds the XML inside a Factur-X / ZUGFeRD PDF, reads its profile and runs EN 16931 checks (totals, VAT, SIREN, IBAN…). Not a replacement for the official Schematron. |
 | `lire-facture-xml` | Shows a CII or UBL e-invoice as a readable invoice, ready to print. |
+| `salaire-brut-net` | Gross to net salary and employer cost, with the official URSSAF rules (publicodes). French only. |
+| `simulateur-credit-professionnel` | Business loan or leasing payment, comparison, amortization table in PDF or CSV. French only. |
+| `calendrier-fiscal-entreprise` | Tax and social deadlines by legal status, with official sources, as an .ics file. French only. |
+| `lettre-relance-facture-impayee` | Payment reminders and formal notice, with late fees, in PDF or Word. French only. |
 | `fusionner-pdf` | Merges several PDFs in the chosen order. |
 | `diviser-pdf` | Extracts pages, splits every page, or every N pages. |
 | `compresser-pdf` | Re-encodes the images of a PDF (JPEG and 8-bit RGB/Gray). Keeps the original when no gain. |

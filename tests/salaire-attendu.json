@@ -1,0 +1,66 @@
+{
+  "releve": "2026-12-11",
+  "source": "https://mon-entreprise.urssaf.fr/api/v1/evaluate",
+  "cas": {
+    "SMIC temps plein": {
+      "netAvantImpot": 1480,
+      "netApresImpot": 1480,
+      "cout": 2048,
+      "brut": 1897.35
+    },
+    "2000 brut non-cadre": {
+      "netAvantImpot": 1561.26,
+      "netApresImpot": 1553.09,
+      "cout": 2248.52,
+      "brut": 2000
+    },
+    "2500 brut non-cadre": {
+      "netAvantImpot": 1957.05,
+      "netApresImpot": 1897.64,
+      "cout": 3162.65,
+      "brut": 2500
+    },
+    "3500 brut cadre": {
+      "netAvantImpot": 2742.72,
+      "netApresImpot": 2523.97,
+      "cout": 4861.27,
+      "brut": 3500
+    },
+    "5000 brut cadre": {
+      "netAvantImpot": 3933.86,
+      "netApresImpot": 3359.94,
+      "cout": 7127.28,
+      "brut": 5000
+    },
+    "2500 brut non-cadre effectif 50+": {
+      "netAvantImpot": 1957.05,
+      "netApresImpot": 1897.64,
+      "cout": 3192.75,
+      "brut": 2500
+    },
+    "temps partiel 24 h 1300 brut": {
+      "netAvantImpot": 1007.14,
+      "netApresImpot": 1007.14,
+      "cout": 1408.61,
+      "brut": 1300
+    },
+    "CDD 6 mois 2200 brut": {
+      "netAvantImpot": 1893.73,
+      "netApresImpot": 1836.23,
+      "cout": 3046.36,
+      "brut": 2200
+    },
+    "net 2000 vers brut": {
+      "netAvantImpot": 2000,
+      "netApresImpot": 1926.75,
+      "cout": 3257.16,
+      "brut": 2554.25
+    },
+    "coût 4000 cadre taux 7,5 %": {
+      "netAvantImpot": 2313.62,
+      "netApresImpot": 2128.79,
+      "cout": 4000,
+      "brut": 2956.78
+    }
+  }
+}
