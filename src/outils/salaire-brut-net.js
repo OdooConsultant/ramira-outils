@@ -104,7 +104,7 @@ async function maj() {
   if (r.indemnitesCdd) lignes.push(t('outil.ligne_cdd', { montant: euros(r.indemnitesCdd) }));
   if (r.reductionGenerale) lignes.push(t('outil.ligne_reduction', { montant: euros(r.reductionGenerale) }));
   sortie.append(carteResultat('info', t('outil.titre_resultat', { net: euros(r.netAvantImpot), cout: euros(r.cout) }), lignes), encadreSimulation(CONSEILS.salaire));
-  const details = el('details', { class: 'ro-details' }, el('summary', { texte: t('outil.voir_detail') }),
+  const details = el('details', { class: 'ro-details', open: true }, el('summary', { texte: t('outil.voir_detail') }),
     tableau(t('outil.part_salarie'), r.salarie, r.cotisationsSalarie), tableau(t('outil.part_employeur'), r.employeur, r.cotisationsEmployeur));
   sortie.append(details, el('div', { class: 'ro-ligne-boutons' }, boutonCopier(t, () => texteDetail(dernier)),
     el('button', { type: 'button', class: 'ro-bouton2', onclick: () => imprimer(`<h1>${echapHtml(t('outil.titre_impression'))}</h1><pre style="font:14px/1.5 system-ui;white-space:pre-wrap">${echapHtml(texteDetail(dernier))}</pre><p style="font:11px system-ui;color:#555;margin-top:24px">${echapHtml(mentionPied(CONSEILS.salaire))}</p>`, { titre: t('outil.titre_impression') }) }, t('outil.imprimer'))));
