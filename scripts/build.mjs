@@ -6,8 +6,22 @@ import { readdirSync, mkdirSync, copyFileSync, rmSync, writeFileSync, readFileSy
 rmSync('dist', { recursive: true, force: true });
 mkdirSync('dist/lib', { recursive: true });
 const outils = readdirSync('src/outils').filter((f) => f.endsWith('.js')).map((f) => `src/outils/${f}`);
+// Modèles de documents : un fichier de données par modèle (src/modeles/<slug>.js). Chaque page charge /outils/js/<slug>.js,
+// un petit point d'entrée fabriqué ici qui monte l'écran commun (src/commun/outil-modele.js) avec ses données.
+const modeles = readdirSync('src/modeles').filter((f) => /^modele-[a-z0-9-]+\.js$/.test(f)).map((f) => f.slice(0, -3));
+const pointsModeles = {
+  name: 'points-modeles',
+  setup(b) {
+    b.onResolve({ filter: /^point-modele:/ }, (a) => ({ path: a.path.slice('point-modele:'.length), namespace: 'point-modele' }));
+    b.onLoad({ filter: /.*/, namespace: 'point-modele' }, (a) => ({
+      contents: `import modele from './${a.path}.js';\nimport { monterModele } from '../commun/outil-modele.js';\nmonterModele(modele);\n`,
+      resolveDir: 'src/modeles', loader: 'js',
+    }));
+  },
+};
 await build({
-  entryPoints: outils, outdir: 'dist', bundle: true, splitting: true, format: 'esm', minify: true,
+  entryPoints: [...outils.map((f) => ({ in: f, out: f.slice('src/outils/'.length, -3) })), ...modeles.map((m) => ({ in: `point-modele:${m}`, out: m }))],
+  plugins: [pointsModeles], outdir: 'dist', bundle: true, splitting: true, format: 'esm', minify: true,
   target: ['es2022'], chunkNames: 'partage/[name]-[hash]', legalComments: 'linked', logLevel: 'info',
 });
 copyFileSync('src/outils.css', 'dist/outils.css');
@@ -23,4 +37,4 @@ copyFileSync('node_modules/@neslinesli93/qpdf-wasm/dist/qpdf.js', 'dist/lib/qpdf
 copyFileSync('node_modules/@neslinesli93/qpdf-wasm/dist/qpdf.wasm', 'dist/lib/qpdf.wasm');
 writeFileSync('dist/lib/qpdf.NOTICE.txt', 'qpdf.js et qpdf.wasm : qpdf (https://github.com/qpdf/qpdf, Apache-2.0) compilé en WebAssembly par @neslinesli93/qpdf-wasm (https://github.com/neslinesli93/qpdf-wasm, ISC). Fichiers servis tels quels.' + String.fromCharCode(10));
 writeFileSync('dist/LICENSE.txt', readFileSync('LICENSE'));
-writeFileSync('dist/version.json', JSON.stringify({ construit: new Date().toISOString(), outils: outils.length }, null, 2));
+writeFileSync('dist/version.json', JSON.stringify({ construit: new Date().toISOString(), outils: outils.length, modeles: modeles.length }, null, 2));
