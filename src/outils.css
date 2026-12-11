@@ -226,3 +226,52 @@
 .ro-source a { color: var(--ro-vert); font-weight: 700; }
 h2.ro-facture-num { font-size: 1.25rem; line-height: 1.25; overflow-wrap: anywhere; }
 .ro-facture .ro-regle { font-weight: 400; }
+
+/* ---------------------------------------------------------------- Modèles de documents (outil-modele.js) */
+.ro-modele { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 28px; align-items: start; }
+.ro-modele-form { display: flex; flex-direction: column; gap: 18px; }
+.ro-modele-regles { padding: 14px 16px; border-radius: 14px; background: #fff8e6; border: 1px solid #f1d58a; }
+.ro-modele-regles ul { margin: 0; padding-inline-start: 1.1em; font-size: .92rem; line-height: 1.55; color: var(--ro-encre); }
+.ro-modele-regles li + li { margin-top: 6px; }
+.ro-modele-regles a { font-weight: 700; color: var(--ro-vert); }
+.ro-modele-etape { margin: 0; padding: 16px; border: 1px solid var(--ro-bord); border-radius: 16px; background: #fff; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.ro-modele-etape legend { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.05rem; padding: 0 6px; }
+.ro-modele-num { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 999px; background: var(--ro-vert); color: #fff; font-size: .9rem; }
+.ro-modele-champ { display: flex; flex-direction: column; gap: 5px; }
+.ro-modele-champ[hidden] { display: none; }
+.ro-modele-label { margin: 0; font-weight: 700; font-size: .95rem; color: var(--ro-encre); }
+.ro-modele-facultatif { font-weight: 400; color: var(--ro-sauge); }
+.ro-modele-champ .ro-champ { width: 100%; }
+.ro-modele-champ textarea.ro-champ { resize: vertical; min-height: 96px; }
+.ro-modele-choix { display: flex; flex-wrap: wrap; gap: 8px; }
+.ro-modele-option { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1.5px solid var(--ro-bord); border-radius: 12px; background: #fff; cursor: pointer; min-height: 44px; font-size: .95rem; }
+.ro-modele-option:has(input:checked) { border-color: var(--ro-vert); background: #effaf2; }
+.ro-modele-radio { accent-color: var(--ro-vert); width: 18px; height: 18px; margin: 0; }
+.ro-modele-lettres { color: var(--ro-vert); font-weight: 700; }
+.ro-modele-droite { position: sticky; top: 84px; display: flex; flex-direction: column; gap: 12px; }
+.ro-feuille { background: #fff; border: 1px solid #d9dfdb; box-shadow: 0 6px 24px rgba(16, 35, 26, .10); border-radius: 4px; padding: 7% 8%; aspect-ratio: 210 / 297; overflow: auto; font-family: Arial, Helvetica, sans-serif; font-size: clamp(.62rem, 1.05vw, .8rem); line-height: 1.45; color: #111; }
+.ro-bloc { margin: 0 0 1em; }
+.ro-bloc-ligne { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ro-bloc-destinataire, .ro-bloc-lieu-date, .ro-bloc-signature { margin-inline-start: 48%; }
+.ro-bloc-signature { margin-top: 2.2em; }
+.ro-bloc-titre { text-align: center; font-weight: 800; text-transform: uppercase; font-size: 1.15em; margin: 1em 0 1.5em; }
+.ro-bloc-p { text-align: justify; }
+.ro-manque { background: #fff1b8; color: #7a5a00; border-radius: 3px; padding: 0 2px; }
+.ro-modele-etat { margin: 0; font-size: .92rem; font-weight: 700; }
+.ro-modele-etat-manque { color: #8a5a00; }
+.ro-modele-etat-ok { color: var(--ro-vert); }
+.ro-modele-avertissement { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 12px; background: #f3f5f8; border: 1.5px solid #c9d2de; color: #1f2b3a; }
+.ro-modele-avertissement p { margin: 0; font-size: .92rem; line-height: 1.45; font-weight: 600; }
+.ro-modele-avertissement svg { flex: none; margin-top: 2px; }
+.ro-modele-boutons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.ro-modele-gros { display: inline-flex; justify-content: center; align-items: center; gap: 10px; min-height: 56px; font-size: 1.05rem; font-weight: 800; border-radius: 14px; padding: 12px 16px; cursor: pointer; font-family: inherit; }
+.ro-modele-gros:disabled { opacity: .6; cursor: wait; }
+.ro-modele-source { font-size: .82rem; color: var(--ro-sauge); line-height: 1.5; }
+.ro-modele-source p { margin: 0 0 4px; }
+.ro-modele-source a { color: var(--ro-vert); font-weight: 700; }
+@media (max-width: 900px) {
+  .ro-modele { grid-template-columns: 1fr; }
+  .ro-modele-droite { position: static; }
+  .ro-feuille { aspect-ratio: auto; min-height: 420px; font-size: .78rem; }
+}
+@media (max-width: 420px) { .ro-modele-boutons { grid-template-columns: 1fr; } }
