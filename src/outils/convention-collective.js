@@ -55,6 +55,8 @@ const aujourdhui = () => new Date().toISOString().slice(0, 10);
 const lien = (href, texte) => el('a', { href, rel: 'noopener', target: '_blank', texte });
 // Element.append(null) écrirait « null » : on retire les blocs absents.
 const ajoute = (zone, ...x) => zone.append(...x.flat().filter(Boolean));
+// « Convention 66 » : pas de « la convention Convention 66 ».
+const sansConvention = (n) => String(n).replace(/^Convention /, '');
 const mot = (texte, explication) => el('span', { class: 'cc-mot', title: explication, tabindex: '0', texte });
 
 async function chargerConvention(idcc) {
@@ -256,7 +258,7 @@ function reponseMinistere(cle) {
   corps.innerHTML = r.html; // HTML nettoyé à la construction (scripts/conventions/nettoyer-html.mjs)
   const msg = el('div', { class: 'cc-note' });
   msg.innerHTML = r.message || '';
-  return el('details', { class: 'cc-carte cc-details' }, el('summary', {}, `Ce que prévoit la convention ${c.nom} (réponse du ministère du Travail)`),
+  return el('details', { class: 'cc-carte cc-details' }, el('summary', {}, `Ce que prévoit la convention ${sansConvention(c.nom)} (réponse du ministère du Travail)`),
     r.message ? msg : null, corps, sources(r.references.filter((x) => /legifrance/.test(x.url))),
     el('p', { class: 'ro-aide' }, 'Source : ', lien(r.url, 'Code du travail numérique'), `, ministère du Travail, mis à jour le ${r.maj}. Licence Ouverte 2.0.`));
 }
@@ -307,7 +309,7 @@ function situationDemission(q, r) {
       ['💶', 'Pendant le préavis, vous êtes payé normalement.'],
       ['🏖️', 'Les congés non pris vous sont payés à la fin (article L. 3141-28).'],
       ['📄', 'À votre départ : certificat de travail, reçu pour solde de tout compte et attestation France Travail.']])),
-    el('section', { class: 'cc-carte' }, el('h3', { texte: 'Un exemple' }), exemple(el('b', { texte: 'Sarah' }), ` relève de la convention ${c.nom}. Elle donne sa lettre le `, el('b', { texte: dateLongue(debut) }), `. Avec un préavis de ${duree}, son contrat se termine le `, el('b', { texte: dateLongue(fin) }), ', sauf si son employeur accepte qu’elle parte plus tôt.')),
+    el('section', { class: 'cc-carte' }, el('h3', { texte: 'Un exemple' }), exemple(el('b', { texte: 'Sarah' }), ` relève de la convention ${sansConvention(c.nom)}. Elle donne sa lettre le `, el('b', { texte: dateLongue(debut) }), `. Avec un préavis de ${duree}, son contrat se termine le `, el('b', { texte: dateLongue(fin) }), ', sauf si son employeur accepte qu’elle parte plus tôt.')),
     sources(f.references), encadreSimulation(CONSEIL),
     actions({
       lecture: () => `Votre préavis est de ${duree}. Vous donnez votre lettre le ${dateLongue(debut)}. Votre contrat se termine le ${dateLongue(fin)}. Si votre employeur est d'accord, vous pouvez partir plus tôt.`,
@@ -367,7 +369,7 @@ function blocIndemnite(type, q, r, avant = () => []) {
     ajoute(r, el('section', { class: 'cc-carte' },
       grosResultat({ sous: type === 'rupture' ? ['Indemnité de rupture conventionnelle ', el('b', { texte: 'minimum' })] : ['Votre ', mot('indemnité de licenciement', 'Somme versée par l’employeur au départ, si vous avez au moins 8 mois d’ancienneté et sans faute grave.'), ' minimum'],
         chiffre: euros(res.montant), legende: `Pour ${texteAnciennete(a)} d’ancienneté. Montant brut, avant d’éventuelles cotisations.`,
-        badge: plus ? `La convention ${etat.convention.nom} donne plus que la loi (${euros(res.legal)} avec la loi seule).` : null,
+        badge: plus ? `La convention ${sansConvention(etat.convention.nom)} donne plus que la loi (${euros(res.legal)} avec la loi seule).` : null,
         badgeNeutre: !plus && res.convention != null ? 'Ici, la convention ne donne pas plus que la loi : c’est le montant légal.' : null }),
       res.formule ? el('p', { class: 'ro-aide cc-centre' }, 'Formule : ', el('b', { texte: res.formule.texte.replace(/\*/g, '×') }), ` (${res.formule.details.join(' ; ')})`) : null,
       res.notes.length ? el('div', { class: 'cc-note' }, res.notes.map((n) => el('p', { texte: n.replace(/<[^>]+>/g, '') }))) : null),
@@ -392,7 +394,7 @@ function situationLicenciement(q, r) {
     const s = suivre(arbre, reponsesArbre);
     if (s.fini && s.noeud.resultat) {
       const f = s.noeud;
-      ajoute(rPreavis, el('section', { class: 'cc-carte' }, grosResultat({ sous: 'Votre préavis de licenciement', chiffre: f.resultat.valeur > 0 ? texteDuree(f.resultat) : 'Pas de préavis prévu', badge: conventionPlus(f) ? `La convention ${c.nom} donne plus que la loi${f.legal?.valeur ? ` (${texteDuree(f.legal)} avec la loi)` : ''}.` : null }), sources(f.references.length ? f.references : [loi('l1234-1')])));
+      ajoute(rPreavis, el('section', { class: 'cc-carte' }, grosResultat({ sous: 'Votre préavis de licenciement', chiffre: f.resultat.valeur > 0 ? texteDuree(f.resultat) : 'Pas de préavis prévu', badge: conventionPlus(f) ? `La convention ${sansConvention(c.nom)} donne plus que la loi${f.legal?.valeur ? ` (${texteDuree(f.legal)} avec la loi)` : ''}.` : null }), sources(f.references.length ? f.references : [loi('l1234-1')])));
     }
     return [rPreavis];
   };
