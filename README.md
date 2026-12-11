@@ -15,6 +15,7 @@ Outils gratuits qui tournent entièrement dans le navigateur : aucun envoi de fi
 | `simulateur-credit-professionnel` | Business loan or leasing payment, comparison, amortization table in PDF or CSV. French only. |
 | `calendrier-fiscal-entreprise` | Tax and social deadlines by legal status, with official sources, as an .ics file. French only. |
 | `lettre-relance-facture-impayee` | Payment reminders and formal notice, with late fees, in PDF or Word. French only. |
+| `convention-collective` | « Ma convention collective en clair »: notice, severance pay (official Code du travail numérique engine), seniority, paid leave, sick leave, overtime, trial period, letters. 10 collective agreements in wave 1. French only. Data: `node scripts/conventions/recuperer-cdtn.mjs` (network) then `node scripts/conventions/preparer.mjs`. |
 | `fusionner-pdf` | Merges several PDFs in the chosen order. |
 | `diviser-pdf` | Extracts pages, splits every page, or every N pages. |
 | `compresser-pdf` | Re-encodes the images of a PDF (JPEG and 8-bit RGB/Gray). Keeps the original when no gain. |

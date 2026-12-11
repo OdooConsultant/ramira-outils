@@ -1,0 +1,44 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/3239-quelle-est-la-duree-maximale-de-la-periode-dessai-sans-et-avec-renouvellement",
+ "recupere": "2026-12-11",
+ "date": "14/02/2024",
+ "idcc": "3239",
+ "type": "content",
+ "html": "<details class=\"details\"><summary><strong>1. Durées de la période d'essai</strong></summary><div data-type=\"detailsContent\"><p>Les parties peuvent décider de la mise en place d'une période d'essai, qui doit être prévue dans le contrat de travail. Sa durée varie en fonction du type de contrat de travail.</p><details class=\"details\"><summary><strong>CDI</strong></summary><div data-type=\"detailsContent\"><details class=\"details\"><summary><strong>Assistants maternels du particulier employeur</strong></summary><div data-type=\"detailsContent\"><p>Pour les assistants maternels du particulier employeur en CDI, la période d'essai est égale à :</p><ul><li><p><strong>3 mois</strong> lorsque le contrat de travail prévoit entre 1 à 3 jours de travail par semaine ;</p></li><li><p><strong>2 mois</strong> lorsque le contrat de travail prévoit 4 jours ou plus de travail par semaine ;</p></li><li><p><strong>30 jours</strong> calendaires pour l’accueil d’un nouvel enfant de la même famille.</p></li></ul><p>Il n'est pas possible de renouveler la période d'essai.</p><p><strong>À noter : </strong>Une période d'adaptation de 30 jours maximum peut être conclue entre l'assistant maternel et l'employeur. Cette période d'adaptation est comprise dans la période d'essai prévue dans le contrat de travail.</p></div></details><details class=\"details\"><summary><strong>Autres salariés du particulier employeur</strong></summary><div data-type=\"detailsContent\"><p>Pour les autres salariés du particulier employeur en CDI, la période d'essai est égale à :</p><ul><li><p><strong>1 mois</strong> pour la période d'essai initiale ;</p></li><li><p><strong>1 mois</strong> pour la période d'essai renouvelée (soit 2 mois au total).</p></li></ul></div></details></div></details><details class=\"details\"><summary><strong>CDD</strong></summary><div data-type=\"detailsContent\"><p>La durée de la période d’essai des CDD varie en fonction de la nature du contrat. </p><p>Si le contrat a un terme précis :&nbsp;</p><ul><li><p>CDD de 6 mois maximum : 1 jour par&nbsp;semaine&nbsp;de travail, sans dépasser 2&nbsp;semaines de période d’essai ;</p></li><li><p>CDD de plus de 6 mois : 1 mois maximum.</p></li></ul><p>Si le contrat n’a pas de&nbsp;terme précis, la durée de la période d’essai est fixée par rapport à la durée minimale du CDD, librement établie et précisée dans le contrat de travail.&nbsp;</p><p><em>Exemple&nbsp;:&nbsp;</em></p><table><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Durée minimale prévue dans le CDD</p></td><td colspan=\"1\" rowspan=\"1\"><p>Durée de la période d’essai</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>1 semaine</p></td><td colspan=\"1\" rowspan=\"1\"><p>1 jour</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>4 semaines (1 mois)</p></td><td colspan=\"1\" rowspan=\"1\"><p>4 jours</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>8 semaines (2 mois)&nbsp;</p></td><td colspan=\"1\" rowspan=\"1\"><p>8 jours</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>12 semaines (3 mois)</p></td><td colspan=\"1\" rowspan=\"1\"><p>12 jours</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>16 semaines (4 mois)</p></td><td colspan=\"1\" rowspan=\"1\"><p>2 semaines&nbsp;</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>20 semaines (5 mois)</p></td><td colspan=\"1\" rowspan=\"1\"><p>2 semaines</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>24 semaines (6 mois)</p></td><td colspan=\"1\" rowspan=\"1\"><p>1 mois</p></td></tr></tbody></table></div></details></div></details><details class=\"details\"><summary><strong>2. Réduction ou suppression de la période d'essai</strong></summary><div data-type=\"detailsContent\"><p>En cas de poursuite du contrat de travail en CDI après la fin d’un CDD, la durée du CDD est déduite de la période d’essai du CDI.</p><p></p></div></details>",
+ "references": [
+  {
+   "titre": "Socle commun Article 41 de la convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942093/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": " Socle commun Article 44 de la convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942104/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "  Socle commun Article 69 de la convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942194/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": " Socle assistant maternel Article 94 de la convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942246/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Socle assistant maternel Article 95 de la convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942247/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Socle salarié du particulier employeur Article 131 de la convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942347/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Article L1242-10 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1242-10"
+  }
+ ],
+ "titre": "Période d'essai en CDI ou CDD : quelle durée maximale ?",
+ "convention": "Particuliers employeurs et emploi à domicile",
+ "message": "<p>Ces informations sont issues de l’analyse des règles prévues par votre convention collective de branche étendue et par le Code du travail. Dans tous les cas, reportez vous à votre contrat de travail car s’il contient des règles plus favorables, ce sont ces dernières qui s’appliqueront.</p>",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}

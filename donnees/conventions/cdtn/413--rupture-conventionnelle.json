@@ -1,0 +1,36 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/413-quest-ce-quune-rupture-conventionnelle",
+ "recupere": "2026-12-11",
+ "date": "25/04/2024",
+ "idcc": "0413",
+ "type": "cdt",
+ "html": "<p>La rupture conventionnelle individuelle est un mode de rupture spécifique du contrat de travail qui repose sur une volonté commune du salarié et de l’employeur de mettre fin au contrat (rupture « à l’amiable »).</p><p>Elle nécessite donc le consentement des parties, aucune ne pouvant imposer ce mode de rupture à l’autre. Aucune motivation n’est nécessaire.</p><p>La mise en œuvre de la rupture conventionnelle repose sur une procédure spécifique et différentes étapes à respecter :</p><ul><li><p>un entretien au minimum entre les deux parties qui leur permet de se mettre d’accord sur le principe de cette rupture ;</p></li></ul><ul><li><p>l’élaboration et la signature d’une convention de rupture entre le salarié et l’employeur : cette convention permet de définir les conditions de cette rupture, en particulier la date de la rupture et le montant de l’indemnité que percevra le salarié (elle doit être établie en 3 exemplaires destinés au salarié, à l’employeur et à la DREETS) ;</p></li></ul><p><strong>À noter :</strong></p><p>Le montant de cette indemnité spécifique ne peut être inférieur au montant de l’indemnité légale de <webcomponent-tooltip content=\"rupture%20d%E2%80%99un%20contrat%20de%20travail%20%C3%A0%20dur%C3%A9e%20ind%C3%A9termin%C3%A9e%20%C3%A0%20l%E2%80%99initiative%20de%20l%E2%80%99employeur.\">licenciement</webcomponent-tooltip> ou à l’indemnité de <webcomponent-tooltip content=\"rupture%20d%E2%80%99un%20contrat%20de%20travail%20%C3%A0%20dur%C3%A9e%20ind%C3%A9termin%C3%A9e%20%C3%A0%20l%E2%80%99initiative%20de%20l%E2%80%99employeur.\">licenciement</webcomponent-tooltip> prévue par la <webcomponent-tooltip-cc>convention collective</webcomponent-tooltip-cc> , si cette dernière est plus favorable, pour le salarié, que l’indemnité légale.</p><ul><li><p>le respect d’un délai de rétractation ouvert aux deux parties (15 <webcomponent-tooltip content=\"jour%20du%20calendrier%20de%20l%E2%80%99ann%C3%A9e%20civile%2C%20y%20compris%20les%20dimanches%20et%20jours%20f%C3%A9ri%C3%A9s.\">jours calendaires</webcomponent-tooltip> à partir du lendemain du jour de la signature de la convention) ;</p></li><li><p>l’homologation administrative de la convention de rupture, autrement dit sa validation par la DREETS (elle dispose pour cela de 15 <webcomponent-tooltip content=\"jour%20de%20la%20semaine%2C%20%C3%A0%20l%E2%80%99exception%20du%20jour%20de%20repos%20hebdomadaire%20et%20des%20jours%20f%C3%A9ri%C3%A9s%20habituellement%20non%20travaill%C3%A9s%20dans%20l%E2%80%99entreprise.\">jours ouvrables</webcomponent-tooltip> à compter du lendemain de la réception de la demande) – Un téléservice prévu pour cette demande doit obligatoirement être utilisé : <a target=\"_blank\" href=\"https://www.telerc.travail.gouv.fr/accueil\"><strong>TéléRC - Service de saisie</strong></a><strong> d'une demande d'<webcomponent-tooltip content=\"Validation%20de%20la%20conformit%C3%A9%20d%E2%80%99un%20acte.\">homologation</webcomponent-tooltip> </strong>de rupture conventionnelle individuelle.</p></li></ul><p>La rupture conventionnelle concerne également les salariés protégés (représentants élus du personnel, délégués syndicaux par exemple) mais elle est dans ce cas conditionnée par l’autorisation de l’inspecteur du travail (et non à son <webcomponent-tooltip content=\"Validation%20de%20la%20conformit%C3%A9%20d%E2%80%99un%20acte.\">homologation</webcomponent-tooltip>).</p><p><strong>À noter :</strong></p><ul><li><p>Si le dernier jour de ces délais tombe un samedi, un dimanche ou un <webcomponent-tooltip content=\"jour%20de%20f%C3%AAte%20pr%C3%A9vu%20par%20la%20loi%2C%20qui%20peut%20%C3%AAtre%20travaill%C3%A9%20ou%20non%20selon%20les%20r%C3%A8gles%20applicables\">jour férié</webcomponent-tooltip> ou chômé, il est prolongé jusqu'au 1er <webcomponent-tooltip content=\"jour%20de%20la%20semaine%2C%20%C3%A0%20l%E2%80%99exception%20du%20jour%20de%20repos%20hebdomadaire%20et%20des%20jours%20f%C3%A9ri%C3%A9s%20habituellement%20non%20travaill%C3%A9s%20dans%20l%E2%80%99entreprise.\">jour ouvrable</webcomponent-tooltip> suivant.</p></li><li><p>Si la DREETS ne s’est pas manifestée au cours de ce délai de 15 <webcomponent-tooltip content=\"jour%20de%20la%20semaine%2C%20%C3%A0%20l%E2%80%99exception%20du%20jour%20de%20repos%20hebdomadaire%20et%20des%20jours%20f%C3%A9ri%C3%A9s%20habituellement%20non%20travaill%C3%A9s%20dans%20l%E2%80%99entreprise.\">jours ouvrables</webcomponent-tooltip> (pour accepter ou rejeter la demande d’homologation), on peut considérer que l’homologation est acquise (de façon implicite).</p></li></ul><p>Le contrat de travail peut être rompu, au plus tôt, le lendemain du jour de l'<webcomponent-tooltip content=\"Validation%20de%20la%20conformit%C3%A9%20d%E2%80%99un%20acte.\">homologation</webcomponent-tooltip>, celle-ci pouvant être soit expresse, si celle-ci a fait l’objet d’une acceptation, soit tacite, dans le silence de la DREETS.</p><p>Il se poursuit donc normalement pendant tout le temps que dure la procédure et jusqu’à la date fixée pour sa rupture.</p><p>Le salarié peut bénéficier, s’il en remplit les conditions (activité préalable suffisante, recherche active d’emploi…), de l’allocation d’assurance chômage.</p><p>Ce mode de rupture ne s'applique pas aux salariés en CDD ou en contrat temporaire mais seulement aux salariés titulaires d'un contrat à durée indéterminée.</p>",
+ "references": [
+  {
+   "titre": "Article L1237-14 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1237-14"
+  },
+  {
+   "titre": "Article L1237-13 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1237-13"
+  },
+  {
+   "titre": "Article L1237-12 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1237-12"
+  },
+  {
+   "titre": "Article L1237-11 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1237-11"
+  },
+  {
+   "titre": "Article L1237-15 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1237-15"
+  }
+ ],
+ "titre": "Rupture conventionnelle (particulier employeur) : quelle indemnité ? Quel délai ?",
+ "convention": "Handicapés : établissements et services pour les personnes inadaptées et handicapées",
+ "message": "<p>Ces informations sont issues du Code du travail car les dispositions de votre convention collective n’ont pas été étendues. Ces dernières ne s'appliquent qu'aux entreprises adhérentes à l’une des organisations signataires de l'accord. Dans ce contexte, nous ne sommes pas en mesure d'identifier si elles s'appliquent ou non au sein de votre entreprise. Vous pouvez toutefois consulter votre convention collective <a href=\"https://www.legifrance.gouv.fr/affichIDCC.do?idConvention=KALICONT000005635407\" target=\"_blank\">ici</a> dans le cas où elles s'appliquent à votre situation.</p>",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}

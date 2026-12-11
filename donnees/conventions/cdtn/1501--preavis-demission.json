@@ -1,0 +1,20 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/1501-quelle-est-la-duree-du-preavis-en-cas-de-demission",
+ "recupere": "2026-12-11",
+ "date": "31/01/2024",
+ "idcc": "1501",
+ "type": "content",
+ "html": "<p>En cas de démission, la <strong>durée du <webcomponent-tooltip content=\"d%C3%A9lai%20qui%20s%E2%80%99%C3%A9coule%20entre%20la%20notification%20de%20la%20rupture%20du%20contrat%20de%20travail%20et%20sa%20date%20de%20fin.\">préavis</webcomponent-tooltip> </strong>est égale à :</p><ul><li><p>Pour les <strong>ouvriers</strong> :</p><ul><li><p>8 jours, pour une ancienneté inférieure à 6 mois</p></li><li><p>1 mois, pour une ancienneté égale ou supérieure à 6 mois</p><p></p></li></ul></li><li><p>Pour les <strong>employés</strong> :</p><ul><li><p>8 jours, pour une ancienneté inférieure à 6 mois</p></li><li><p>15 jours, pour une ancienneté de 6 mois à 2 ans</p></li><li><p>1 mois, pour une ancienneté supérieure à 2 ans</p><p></p></li></ul></li><li><p>Pour les <strong>agents de maîtrise</strong> :</p><ul><li><p>1 mois, pour une ancienneté inférieure ou égale à 2 ans</p></li><li><p>2 mois, pour une ancienneté supérieure à 2 ans</p><p></p></li></ul></li><li><p>Pour les <strong>cadres</strong> :</p><ul><li><p>3 mois, quelle que soit l'ancienneté du salarié</p></li></ul></li></ul>",
+ "references": [
+  {
+   "titre": "Article 12 de la Convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000005833465/?idConteneur=KALICONT000005635596"
+  }
+ ],
+ "titre": "Préavis de démission : quelle est sa durée ?",
+ "convention": "Restauration rapide",
+ "message": "<p>Ces informations sont issues de l’analyse des règles prévues par votre convention collective de branche étendue et par le Code du travail. Elles s’appliqueront sauf si une convention ou un accord d’entreprise (ou de groupe, ou d’établissement) existant dans votre entreprise prévoit également des règles sur le même sujet. En effet, dans ce cas, cette convention ou accord s’appliquera, qu’il soit plus ou moins favorable que la convention de branche, sous réserve d’être au moins aussi favorable que le Code du travail. Dans tous les cas, reportez-vous à votre contrat de travail car s’il contient des règles plus favorables, ce sont ces dernières qui s’appliqueront. </p><p>Attention, d’autres règles non étendues peuvent potentiellement vous être applicables.</p>",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}

@@ -1,0 +1,28 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/3239-quelle-est-la-duree-du-preavis-en-cas-de-demission",
+ "recupere": "2026-12-11",
+ "date": "18/11/2026",
+ "idcc": "3239",
+ "type": "content",
+ "html": "<span class=\"title\">Pour les assistants maternels du particulier employeur</span><p>La durée du <webcomponent-tooltip content=\"d%C3%A9lai%20qui%20s%E2%80%99%C3%A9coule%20entre%20la%20notification%20de%20la%20rupture%20du%20contrat%20de%20travail%20et%20sa%20date%20de%20fin.\">préavis</webcomponent-tooltip> dépend de la durée d'accueil de l'enfant :</p><ul><li><p><strong>8 <webcomponent-tooltip content=\"jour%20du%20calendrier%20de%20l%E2%80%99ann%C3%A9e%20civile%2C%20y%20compris%20les%20dimanches%20et%20jours%20f%C3%A9ri%C3%A9s.\">jours calendaires</webcomponent-tooltip> </strong>lorsque l'enfant est accueilli depuis moins de 3 mois ;</p></li><li><p><strong>15 <webcomponent-tooltip content=\"jour%20du%20calendrier%20de%20l%E2%80%99ann%C3%A9e%20civile%2C%20y%20compris%20les%20dimanches%20et%20jours%20f%C3%A9ri%C3%A9s.\">jours calendaires</webcomponent-tooltip></strong> si l’enfant est accueilli depuis <strong>au moins 3 mois et moins d’1 an</strong> ;</p></li><li><p><strong>1 mois</strong> si l’enfant est accueilli depuis <strong>au moins 1 an</strong>.</p></li></ul><p>La <webcomponent-tooltip-cc>convention collective</webcomponent-tooltip-cc> distingue selon la durée d'accueil de l'enfant. Cependant, les dispositions plus favorables au salarié du Code de l'action sociale et des familles s'appliquent.</p><p>La date de première présentation de la lettre recommandée ou la date de remise de la lettre en main propre contre décharge fixe le <strong>point de départ du <webcomponent-tooltip content=\"d%C3%A9lai%20qui%20s%E2%80%99%C3%A9coule%20entre%20la%20notification%20de%20la%20rupture%20du%20contrat%20de%20travail%20et%20sa%20date%20de%20fin.\">préavis</webcomponent-tooltip></strong>. L’ancienneté nécessaire pour déterminer la durée du <webcomponent-tooltip content=\"d%C3%A9lai%20qui%20s%E2%80%99%C3%A9coule%20entre%20la%20notification%20de%20la%20rupture%20du%20contrat%20de%20travail%20et%20sa%20date%20de%20fin.\">préavis</webcomponent-tooltip> est fixée <strong>au jour</strong> <strong>de la date d’envoi</strong> de la lettre recommandée ou de sa date <strong>de remise en main propre</strong> contre décharge.</p><span class=\"title\">Pour les salariés du particulier employeur</span><p>La durée du <webcomponent-tooltip content=\"d%C3%A9lai%20qui%20s%E2%80%99%C3%A9coule%20entre%20la%20notification%20de%20la%20rupture%20du%20contrat%20de%20travail%20et%20sa%20date%20de%20fin.\">préavis</webcomponent-tooltip> est fixée à :</p><ul><li><p><strong>1 semaine</strong> lorsque le salarié a une ancienneté de moins de 6 mois avec le même contrat de travail chez le particulier employeur ;</p></li><li><p><strong>2 semaines</strong> pour une ancienneté de 6 mois à moins de 2 ans avec le même contrat de travail chez le particulier employeur ;</p></li><li><p><strong>1 mois</strong> pour une ancienneté à partir de 2 ans avec le même contrat de travail chez le particulier employeur.</p></li></ul><p>Le point de départ du <webcomponent-tooltip content=\"d%C3%A9lai%20qui%20s%E2%80%99%C3%A9coule%20entre%20la%20notification%20de%20la%20rupture%20du%20contrat%20de%20travail%20et%20sa%20date%20de%20fin.\">préavis</webcomponent-tooltip> est la date de première présentation de la lettre notifiant la <webcomponent-tooltip content=\"rupture%20du%20contrat%20de%20travail%20%C3%A0%20l%E2%80%99initiative%20du%20salari%C3%A9%20r%C3%A9sultant%20d%E2%80%99une%20volont%C3%A9%20claire%20et%20non%20%C3%A9quivoque.\">démission</webcomponent-tooltip>, adressée par courrier recommandé avec accusé de réception, ou sa date de remise en main propre.</p>",
+ "references": [
+  {
+   "titre": "[Article 64] Texte de base » Socle commun » Partie IV Dispositions relatives au contrat de travail » Titre II Rupture du contrat de travail » Chapitre II Ruptures du contrat de travail à durée indéterminée » Article 64",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942183/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "[Article 120] Texte de base » Socle assistant maternel » Partie IV Dispositions relatives au contrat de travail » Titre II Rupture du contrat de travail » Chapitre II Ruptures du contrat de travail à durée indéterminée » Article 120",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942318/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "[Article 162.6] Texte de base » Socle salarié du particulier employeur » Partie IV Dispositions relatives au contrat de travail » Titre II Rupture du contrat de travail » Chapitre II Ruptures du contrat de travail à durée indéterminée » Article 162.6",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942455/?idConteneur=KALICONT000044594539"
+  }
+ ],
+ "titre": "Préavis de démission : quelle est sa durée ?",
+ "convention": "Particuliers employeurs et emploi à domicile",
+ "message": "<p>Ces informations sont issues de l’analyse des règles prévues par votre convention collective de branche étendue et par le Code du travail. Dans tous les cas, reportez vous à votre contrat de travail car s’il contient des règles plus favorables, ce sont ces dernières qui s’appliqueront.</p>",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}

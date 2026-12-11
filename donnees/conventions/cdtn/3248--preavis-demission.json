@@ -1,0 +1,24 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/3248-quelle-est-la-duree-du-preavis-en-cas-de-demission",
+ "recupere": "2026-12-11",
+ "date": "05/02/2024",
+ "idcc": "3248",
+ "type": "content",
+ "html": "<p>En cas de démission, la durée du <webcomponent-tooltip content=\"d%C3%A9lai%20qui%20s%E2%80%99%C3%A9coule%20entre%20la%20notification%20de%20la%20rupture%20du%20contrat%20de%20travail%20et%20sa%20date%20de%20fin.\">préavis</webcomponent-tooltip> est égale à :</p><ul><li><p>Salariés des <strong>groupes d’emploi A et B (non cadres)</strong> : 2 semaines calendaires ;</p></li><li><p>Salariés du <strong>groupe d’emploi C (non cadres)&nbsp;</strong> : 1 mois calendaire ;</p></li><li><p>Salariés des<strong> groupes d’emploi D et E (non cadres)</strong> : 2 mois calendaires ;</p></li><li><p>Salariés du <strong>groupe d’emploi F, G, H, I (cadres) </strong>: 3 mois calendaires.</p></li></ul><p><strong>À noter : </strong>La date de <webcomponent-tooltip content=\"formalit%C3%A9%20par%20laquelle%20un%20acte%20de%20proc%C3%A9dure%20ou%20une%20d%C3%A9cision%20est%20port%C3%A9%20%C3%A0%20la%20connaissance%20d%E2%80%99une%20personne.\">notification</webcomponent-tooltip> à l'employeur de la démission fixe le point de départ du <webcomponent-tooltip content=\"d%C3%A9lai%20qui%20s%E2%80%99%C3%A9coule%20entre%20la%20notification%20de%20la%20rupture%20du%20contrat%20de%20travail%20et%20sa%20date%20de%20fin.\">préavis</webcomponent-tooltip>.</p>",
+ "references": [
+  {
+   "titre": "Article 74.2.1 de la Convention collective.",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000046314525/?idConteneur=KALICONT000046993250"
+  },
+  {
+   "titre": "Article 68 de la Convention collective.",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000046315224/?idConteneur=KALICONT000046993250"
+  }
+ ],
+ "titre": "Préavis de démission : quelle est sa durée ?",
+ "convention": "Métallurgie",
+ "message": "<p>Ces informations sont issues de l’analyse des règles prévues par votre convention collective de branche étendue et par le Code du travail. Elles s’appliqueront sauf si une convention ou un accord d’entreprise (ou de groupe, ou d’établissement) existant dans votre entreprise prévoit également des règles sur le même sujet. En effet, dans ce cas, cette convention ou accord s’appliquera, qu’il soit plus ou moins favorable que la convention de branche, sous réserve d’être au moins aussi favorable que le Code du travail. Dans tous les cas, reportez-vous à votre contrat de travail car s’il contient des règles plus favorables, ce sont ces dernières qui s’appliqueront. </p><p>Attention, d’autres règles non étendues peuvent potentiellement vous être applicables.</p>",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}

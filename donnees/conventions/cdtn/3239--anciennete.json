@@ -1,0 +1,28 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/3239-comment-determiner-lanciennete-du-salarie",
+ "recupere": "2026-12-11",
+ "date": "03/11/2023",
+ "idcc": "3239",
+ "type": "content",
+ "html": "<p>L'ancienneté est définie comme la durée de service auprès du même particulier employeur au titre du même contrat de travail. Elle commence à la date d'embauche et se termine à la rupture du contrat.</p><p><strong>Pour les assistants maternels</strong>, en cas de chevauchement de contrats relatifs à des enfants de la même famille :</p><ul><li><p>Un contrat de travail écrit doit être prévu pour chaque enfant accueilli ;</p></li><li><p>L’ancienneté reprise pour chaque nouveau contrat est celle du contrat de travail le plus ancien toujours en cours.</p></li></ul><p>Les périodes de <webcomponent-tooltip content=\"interruption%20temporaire%20des%20effets%20du%20contrat%20de%20travail.\">suspension du contrat de travail</webcomponent-tooltip> listées ci-après doivent être prises en compte pour calculer l'ancienneté du salarié : </p><ul><li><p><webcomponent-tooltip content=\"maladie%20contract%C3%A9e%20dans%20le%20cadre%20de%20l%E2%80%99activit%C3%A9%20professionnelle%20du%20salari%C3%A9.\">maladie professionnelle</webcomponent-tooltip>, </p></li><li><p>accident d’origine professionnelle, </p></li><li><p>accident de trajet, </p></li><li><p>chômage des <webcomponent-tooltip content=\"jour%20de%20f%C3%AAte%20pr%C3%A9vu%20par%20la%20loi%2C%20qui%20peut%20%C3%AAtre%20travaill%C3%A9%20ou%20non%20selon%20les%20r%C3%A8gles%20applicables\">jours fériés</webcomponent-tooltip> ordinaires, </p></li><li><p><webcomponent-tooltip content=\"jour%20de%20cong%C3%A9%20dont%20b%C3%A9n%C3%A9ficient%20le%20p%C3%A8re%20%2F%20la%20m%C3%A8re%20qui%20n%E2%80%99a%20pas%20accouch%C3%A9%20et%2C%20le%20cas%20%C3%A9ch%C3%A9ant%2C%20le%20ou%20la%20conjoint(e)%20ou%20concubin(e)%20de%20la%20m%C3%A8re.\">congé paternité</webcomponent-tooltip> et d’accueil de l’enfant, </p></li><li><p>congés payés, </p></li><li><p>absence pendant les heures de travail afin de se rendre aux examens médicaux obligatoires prévus par la loi dans le cadre du suivi de la grossesse, </p></li><li><p>congé de maternité, </p></li><li><p>congé d’adoption, </p></li><li><p><webcomponent-tooltip content=\"P%C3%A9riode%20pendant%20laquelle%20le%20salari%C3%A9%20peut%20interrompre%20totalement%20ou%20partiellement%20son%20activit%C3%A9%20professionnelle%20pour%20s%E2%80%99occuper%20de%20son%20enfant%2C%20apr%C3%A8s%20une%20naissance%20ou%20une%20adoption.%0AIl%20est%20ouvert%20au%20salari%C3%A9%20justifiant%20d%E2%80%99au%20moins%201%20an%20d%E2%80%99anciennet%C3%A9%20dans%20l%E2%80%99entreprise%20%C3%A0%20la%20date%20de%20naissance%20ou%20d%E2%80%99arriv%C3%A9e%20de%20l%E2%80%99enfant%2C%20et%20peut%20%C3%AAtre%20pris%20et%20renouvel%C3%A9%20jusqu%E2%80%99au%20troisi%C3%A8me%20anniversaire%20de%20l%E2%80%99enfant%20(ou%20dans%20un%20d%C3%A9lai%20de%203%20ans%20%C3%A0%20compter%20de%20son%20arriv%C3%A9e%20en%20cas%20d%E2%80%99adoption).\">congé parental</webcomponent-tooltip> d’éducation, </p></li><li><p>congé pour évènements familiaux, </p></li><li><p>congé pour la journée de la défense et de la citoyenneté, </p></li><li><p>congé pour assister à la cérémonie d'accueil dans la citoyenneté française, </p></li><li><p>congé de présence parentale.</p></li></ul>",
+ "references": [
+  {
+   "titre": "[Article 60] Texte de base » Socle commun » Partie IV Dispositions relatives au contrat de travail » Titre Ier Formation et exécution du contrat de travail » Chapitre IX Ancienneté » Article 60",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942169/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "[Article 116] Texte de base » Socle assistant maternel » Partie IV Dispositions relatives au contrat de travail » Titre Ier Formation et exécution du contrat de travail » Chapitre IX Ancienneté » Article 116",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942303/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "[Article 158] Texte de base » Socle salarié du particulier employeur » Partie IV Dispositions relatives au contrat de travail » Titre Ier Formation et exécution du contrat de travail » Chapitre IX Ancienneté » Article 158",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942423/?idConteneur=KALICONT000044594539"
+  }
+ ],
+ "titre": "Comment calculer l’ancienneté ? ",
+ "convention": "Particuliers employeurs et emploi à domicile",
+ "message": "<p>Ces informations sont issues de l’analyse des règles prévues par votre convention collective de branche étendue et par le Code du travail. Dans tous les cas, reportez vous à votre contrat de travail car s’il contient des règles plus favorables, ce sont ces dernières qui s’appliqueront.</p>",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}
