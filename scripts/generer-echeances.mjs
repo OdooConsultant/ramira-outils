@@ -4,7 +4,7 @@
 // Usage : node scripts/generer-echeances.mjs 2027
 // Copyright (C) 2026 Ramira · SPDX-License-Identifier: AGPL-3.0-only
 import { writeFileSync } from 'node:fs';
-import { reporter, nemeJourOuvreApres, ajouterJours, dernierJourDuMois } from '../src/commun/feries.js';
+import { reporter, nemeJourOuvreApres, ajouterJours, dernierJourDuMois } from '../src/commun/echeances.js';
 
 const A = Number(process.argv[2] || 2027);
 const VERIFIE = '11/12/2026';

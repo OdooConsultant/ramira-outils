@@ -1,7 +1,41 @@
 // Calendrier des échéances fiscales et sociales : tri des dates selon le profil de l'entreprise, fichier .ics, lien Google Agenda.
 // Les dates sont dans src/commun/echeances-<année>.js (sources citées, relues par le porteur). Sans DOM, testable sous node.
 // Copyright (C) 2026 Ramira · SPDX-License-Identifier: AGPL-3.0-only
-import { reporter, ajouterJours, dernierJourDuMois } from './feries.js';
+import { feriesLocaux, jourOuvreSuivant, cleDate, plus } from './jours-feries.js';
+
+// Report des échéances au jour ouvré suivant, avec les jours fériés de src/commun/jours-feries.js (calcul local, sans appel réseau).
+const NOMS_FERIES = {
+  jour_an: 'Jour de l’an', lundi_paques: 'Lundi de Pâques', fete_travail: 'Fête du travail', victoire: 'Victoire 1945',
+  ascension: 'Ascension', lundi_pentecote: 'Lundi de Pentecôte', fete_nationale: 'Fête nationale', assomption: 'Assomption',
+  toussaint: 'Toussaint', armistice: 'Armistice 1918', noel: 'Noël', vendredi_saint: 'Vendredi saint', saint_etienne: 'Saint-Étienne',
+};
+const enDate = (iso) => new Date(`${iso}T00:00:00Z`);
+const cacheFeries = new Map();
+const feriesDe = (zone) => (a) => {
+  const k = `${zone}:${a}`;
+  if (!cacheFeries.has(k)) cacheFeries.set(k, feriesLocaux(a, zone));
+  return cacheFeries.get(k);
+};
+
+// Premier jour ouvré à partir de la date (samedi, dimanche, jour férié : on avance). Renvoie la date et la raison du report.
+export function reporter(dateIso, zone = 'metropole') {
+  const d = enDate(dateIso);
+  const date = cleDate(jourOuvreSuivant(d, feriesDe(zone)));
+  if (date === dateIso) return { date, reporte: null };
+  const f = feriesDe(zone)(d.getUTCFullYear()).get(dateIso);
+  const raison = f ? (NOMS_FERIES[f.cle] ?? f.nom) : (d.getUTCDay() === 6 ? 'samedi' : 'dimanche');
+  return { date, reporte: { depuis: dateIso, raison } };
+}
+
+// n-ième jour ouvré après une date (exclue). Sert à la règle « 2e jour ouvré suivant le 1er mai ».
+export function nemeJourOuvreApres(dateIso, n, zone = 'metropole') {
+  let d = enDate(dateIso);
+  for (let i = 0; i < n; i++) d = jourOuvreSuivant(plus(d, 1), feriesDe(zone));
+  return cleDate(d);
+}
+
+export const ajouterJours = (dateIso, n) => cleDate(plus(enDate(dateIso), n));
+export const dernierJourDuMois = (a, m) => cleDate(new Date(Date.UTC(a, m, 0)));
 
 const SOURCE_IS = 'https://entreprendre.service-public.gouv.fr/vosdroits/F23575';
 
@@ -79,13 +113,15 @@ const compact = (iso) => iso.replace(/-/g, '');
 const horodatage = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
 
 // rappels : nombres de jours avant (ex. [15, 7, 1]) ; l'alarme sonne à 9 h le jour dit.
-export function fichierIcs(echeances, { rappels = [], cle = 'profil', maintenant = new Date() } = {}) {
+// mention : texte ajouté à chaque événement et à la description de l'agenda (mention « simulation »).
+export function fichierIcs(echeances, { rappels = [], cle = 'profil', maintenant = new Date(), mention = '' } = {}) {
   const l = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Ramira//Echeances fiscales et sociales//FR', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
     'X-WR-CALNAME:Échéances de l’entreprise', 'X-WR-TIMEZONE:Europe/Paris'];
+  if (mention) l.push(`X-WR-CALDESC:${echapIcs(mention)}`);
   for (const e of echeances) {
     l.push('BEGIN:VEVENT', `UID:${cle}-${e.id}-${compact(e.date)}@ramira.fr`, `DTSTAMP:${horodatage(maintenant)}`,
       `DTSTART;VALUE=DATE:${compact(e.date)}`, `DTEND;VALUE=DATE:${compact(ajouterJours(e.date, 1))}`,
-      `SUMMARY:${echapIcs(e.titre)}`, `DESCRIPTION:${echapIcs(`${e.detail}\nRègle : ${e.regle}\nSource : ${e.source}${e.reporte ? `\nDate reportée (${e.reporte}).` : ''}`)}`,
+      `SUMMARY:${echapIcs(e.titre)}`, `DESCRIPTION:${echapIcs(`${e.detail}\nRègle : ${e.regle}\nSource : ${e.source}${e.reporte ? `\nDate reportée (${e.reporte}).` : ''}${mention ? `\n\n${mention}` : ''}`)}`,
       `URL:${e.source}`, 'TRANSP:TRANSPARENT');
     for (const j of rappels) {
       l.push('BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${echapIcs(`Dans ${j} jour${j > 1 ? 's' : ''} : ${e.titre}`)}`, `TRIGGER:-PT${j * 24 - 9}H`, 'END:VALARM');

@@ -1,9 +1,9 @@
 // Calendrier des échéances : jours fériés, reports, listes par statut sur 2027, fichier .ics.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { paques, feries, reporter, nemeJourOuvreApres } from '../src/commun/feries.js';
+import { paques, feriesLocaux } from '../src/commun/jours-feries.js';
 import * as D from '../src/commun/echeances-2027.js';
-import { echeancesDe, echeancesCloture, fichierIcs, plier, lienGoogleAgenda, joursRestants } from '../src/commun/echeances.js';
+import { reporter, nemeJourOuvreApres, echeancesDe, echeancesCloture, fichierIcs, plier, lienGoogleAgenda, joursRestants } from '../src/commun/echeances.js';
 
 const an = (p) => echeancesDe(D, p, '2027-01-01', '2027-12-31');
 const ids = (l) => l.map((e) => e.id);
@@ -12,10 +12,10 @@ const base = { micro: 'trimestriel', tva: 'franchise', salaries: 'non', cloture:
 test('Pâques et jours fériés', () => {
   assert.equal(paques(2026).toISOString().slice(0, 10), '2026-04-05');
   assert.equal(paques(2027).toISOString().slice(0, 10), '2027-03-28');
-  const f = feries(2027);
+  const f = feriesLocaux(2027);
   assert.equal(f.size, 11);
   assert.ok(f.has('2027-05-17') && f.has('2027-05-06') && f.has('2027-03-29'));
-  assert.ok(feries(2027, 'alsace-moselle').has('2027-03-26'));
+  assert.ok(feriesLocaux(2027, 'alsace-moselle').has('2027-03-26'));
 });
 
 test('report : week-end, puis jour férié derrière un week-end', () => {

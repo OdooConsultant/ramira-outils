@@ -24,6 +24,19 @@ Outils gratuits qui tournent entièrement dans le navigateur : aucun envoi de fi
 | `compresser-image` | Compresses and resizes images. |
 | `generateur-qr-code` | QR codes in PNG or SVG. The code holds your text directly: it never expires. |
 
+## Public data tools (French State open APIs)
+
+Four tools read open data from the French State, listed on [data.gouv.fr](https://www.data.gouv.fr/). They call the official APIs directly from the browser (CORS, no key, no proxy). Only the search typed by the visitor is sent, to the State API, and only when they search. Data under Licence Ouverte 2.0 (Etalab); source and licence are shown in each tool.
+
+| Tool | API | Dataset |
+| --- | --- | --- |
+| `recherche-entreprise-siret` | [API Recherche d'entreprises](https://recherche-entreprises.api.gouv.fr) | [Base Sirene](https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret) (Luhn key checked locally first; NAF rév. 2 and NAF 2025 labels from Insee in `src/commun/naf.js` and `src/commun/naf2025.js`; headcount band; VAT number from the API or computed from the SIREN) |
+| `rappel-produit` | [data.economie.gouv.fr](https://data.economie.gouv.fr/explore/dataset/rappelconso-v2-gtin-espaces/) | [RappelConso V2](https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits) |
+| `code-postal-commune` | [API Découpage administratif](https://geo.api.gouv.fr) | [Base officielle des codes postaux](https://www.data.gouv.fr/datasets/base-officielle-des-codes-postaux), [Code officiel géographique](https://www.data.gouv.fr/datasets/code-officiel-geographique-1) |
+| `jours-ouvres` | [API Jours fériés](https://calendrier.api.gouv.fr/jours-feries/) | [Jours fériés en France](https://www.data.gouv.fr/datasets/jours-feries-en-france) (local computation if the API does not answer) |
+
+`node tests/essai-api.mjs` checks the four APIs for real (network needed; not part of `npm test`).
+
 ## Build
 
 ```sh

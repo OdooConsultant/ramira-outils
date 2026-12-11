@@ -2,7 +2,7 @@
 // Copyright (C) 2026 Ramira · SPDX-License-Identifier: AGPL-3.0-only
 import { lireTextes, creerT, el, vider } from '../commun/commun.js';
 import { monterOutilSaisie, carteResultat, ligneCopie } from '../commun/outil-saisie.js';
-import { sirenValide, tvaFrValide } from '../commun/facture.js';
+import { sirenValide, tvaFrValide, cleTva } from '../commun/facture.js';
 
 const t = creerT(lireTextes());
 const { corps, utilise } = monterOutilSaisie(document.querySelector('[data-outil]'), { cle: 'numero-tva-intracommunautaire', t });
@@ -10,8 +10,6 @@ const id = 'ro-tva';
 const champ = el('input', { id, class: 'ro-champ ro-champ-grand', autocomplete: 'off', spellcheck: 'false', placeholder: '732 829 320', maxlength: '40', autocapitalize: 'characters' });
 const sortie = el('div', { 'aria-live': 'polite' });
 corps.append(el('label', { for: id, class: 'ro-etiquette', texte: t('outil.label') }), champ, el('p', { class: 'ro-aide', texte: t('outil.aide') }), sortie);
-
-export const cleTva = (siren) => String((12 + 3 * (Number(siren) % 97)) % 97).padStart(2, '0');
 
 champ.addEventListener('input', () => {
   vider(sortie);
@@ -40,3 +38,7 @@ champ.addEventListener('input', () => {
     ligneCopie(t, t('outil.sans_espaces'), numero),
     ligneCopie(t, t('outil.avec_espaces'), `FR ${cleTva(siren)} ${siren.replace(/(\d{3})(?=\d)/g, '$1 ')}`));
 });
+
+// Lien venu de la fiche d'entreprise (#siren=…) : le numéro est repris tel quel, le calcul reste sur l'appareil.
+const venu = /^#siren=(\d{9})$/.exec(location.hash);
+if (venu) { champ.value = venu[1]; champ.dispatchEvent(new Event('input')); }
