@@ -47,3 +47,16 @@ export function codesAffiches(commune, cherche) {
 }
 
 export const nombreLisible = (n, langue = 'fr') => (n == null ? '' : n.toLocaleString(langue === 'fr' ? 'fr-FR' : 'en-GB'));
+
+// Département d'un code postal, sans appel (pour les outils qui ont seulement besoin du département : appels d'offres,
+// versement mobilité). Règle de La Poste : les 2 premiers chiffres, 3 pour l'outre-mer (97x, 98x).
+// Corse (20xxx) : 200 et 201 → 2A, 202 à 206 → 2B ; « sur: false » car quelques communes font exception.
+// Monaco (980xx) n'est pas un département. Pour un résultat certain, lire la commune avec urlCommunes().
+export function departementDuCodePostal(cp) {
+  const c = String(cp ?? '').replace(/\s/g, '');
+  if (!/^\d{5}$/.test(c) || c.startsWith('00')) return null;
+  if (c.startsWith('980')) return null;
+  if (/^9[78]/.test(c)) return { code: c.slice(0, 3), sur: true };
+  if (c.startsWith('20')) return { code: +c[2] <= 1 ? '2A' : '2B', sur: false };
+  return { code: c.slice(0, 2), sur: true };
+}

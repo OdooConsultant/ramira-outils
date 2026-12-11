@@ -84,3 +84,18 @@ export function anneesUtiles(debut, fin, max = 12) {
   for (let y = debut.getUTCFullYear(); y <= fin.getUTCFullYear() && a.length < max; y++) a.push(y);
   return a;
 }
+
+// Premier jour ouvré à partir d'une date (elle-même si elle est ouvrée). Sert aux échéances : une échéance qui tombe
+// un samedi, un dimanche ou un jour férié glisse au jour ouvré suivant. ouvrables : le samedi compte.
+export function jourOuvreSuivant(date, feriesDe, ouvrables = false) {
+  let d = date;
+  for (let i = 0; i < 15; i++) {
+    const js = d.getUTCDay();
+    if (js !== 0 && (ouvrables || js !== 6) && !feriesDe(d.getUTCFullYear()).get(cleDate(d))) return d;
+    d = plus(d, 1);
+  }
+  return d;
+}
+
+// Le lundi de Pentecôte est souvent la journée de solidarité : férié, mais il peut être travaillé (service-public.fr F2405).
+export const SOURCE_SOLIDARITE = 'https://www.service-public.fr/professionnels-entreprises/vosdroits/F2405';

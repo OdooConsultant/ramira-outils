@@ -26,7 +26,7 @@ Four tools read open data from the French State, listed on [data.gouv.fr](https:
 
 | Tool | API | Dataset |
 | --- | --- | --- |
-| `recherche-entreprise-siret` | [API Recherche d'entreprises](https://recherche-entreprises.api.gouv.fr) | [Base Sirene](https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret) (Luhn key checked locally first; NAF labels from Insee in `src/commun/naf.js`) |
+| `recherche-entreprise-siret` | [API Recherche d'entreprises](https://recherche-entreprises.api.gouv.fr) | [Base Sirene](https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret) (Luhn key checked locally first; NAF rév. 2 and NAF 2025 labels from Insee in `src/commun/naf.js` and `src/commun/naf2025.js`; headcount band; VAT number from the API or computed from the SIREN) |
 | `rappel-produit` | [data.economie.gouv.fr](https://data.economie.gouv.fr/explore/dataset/rappelconso-v2-gtin-espaces/) | [RappelConso V2](https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits) |
 | `code-postal-commune` | [API Découpage administratif](https://geo.api.gouv.fr) | [Base officielle des codes postaux](https://www.data.gouv.fr/datasets/base-officielle-des-codes-postaux), [Code officiel géographique](https://www.data.gouv.fr/datasets/code-officiel-geographique-1) |
 | `jours-ouvres` | [API Jours fériés](https://calendrier.api.gouv.fr/jours-feries/) | [Jours fériés en France](https://www.data.gouv.fr/datasets/jours-feries-en-france) (local computation if the API does not answer) |

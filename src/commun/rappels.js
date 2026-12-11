@@ -1,12 +1,19 @@
 // Rappels de produits : jeu RappelConso V2 (DGCCRF), API Opendatasoft de data.economie.gouv.fr, sans clé.
 // Logique reprise de l'appli « Rappels produits » (apps-mobiles, RecallRepository + Gtin du socle) : mêmes champs,
 // mêmes filtres, réponse refiltrée sur l'appareil pour un code-barres. Fonctions pures, testées sans réseau.
+// Règles de l'appli reprises ici : une réponse est toujours datée ; jamais « produit sûr », seulement « aucun rappel
+// publié » ; le lot décide (égalité stricte après nettoyage) ; sans lot, on ne conclut jamais « concerné ».
+// Jeu revérifié le 11/12/2026 : rappelconso-v2-gtin-espaces répond (200, CORS *), 10 catégories, lignes
+// d'identification « GTIN$lot$type de date$date de début$date de fin ».
 // Copyright (C) 2026 Ramira · SPDX-License-Identifier: AGPL-3.0-only
 import { cleGs1 } from './codebarres.js';
 import { requete } from './donnees-publiques.js';
 
 export const API_RAPPELS = 'https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records';
 export const PAR_PAGE = 20;
+// Appli « Rappels produits » (apps-mobiles/apps/rappels_produits) : liens de store à remplir quand elle sera publiée.
+// Vides, l'encadré « Suivez vos produits sur votre téléphone » ne s'affiche pas.
+export const APPLI_RAPPELS = { android: '', ios: '' };
 
 // Champs lus : seulement ceux que l'outil montre (réponse plus légère).
 export const CHAMPS = ['numero_fiche', 'id', 'libelle', 'marque_produit', 'modeles_ou_references', 'categorie_produit',
@@ -71,14 +78,48 @@ export function urlRappels({ where = '', limite = PAR_PAGE, decalage = 0 } = {})
 const texte = (v) => (v == null ? '' : String(v).trim());
 const phrase = (s) => { const x = texte(s); return x ? x[0].toUpperCase() + x.slice(1) : ''; };
 
-// identification_produits : une ligne par produit, « GTIN$lot$type de date$date$ » (champs vides possibles).
+// identification_produits : une ligne par produit, « GTIN$lot$type de date$date$date de fin » (champs vides possibles).
+// Deux dates = une plage (« du … au … »). Le type de date « non concerné » est retiré.
 export function lireIdentifiants(liste) {
   const l = Array.isArray(liste) ? liste : liste ? [liste] : [];
   return l.map((ligne) => {
-    const [gtin = '', lot = '', typeDate = '', date = ''] = String(ligne).split('$').map((x) => x.trim());
+    const [gtin = '', lot = '', typeDate = '', date = '', dateFin = ''] = String(ligne).split('$').map((x) => x.trim());
     const g = normaliserGtin(gtin);
-    return { gtin: gtinValide(g) ? g : '', brut: gtinValide(g) ? '' : gtin, lot, typeDate, date };
+    const type = /^non concern/i.test(typeDate) ? '' : typeDate;
+    return { gtin: gtinValide(g) ? g : '', brut: gtinValide(g) ? '' : gtin, lot, typeDate: type, date, dateFin: dateFin && dateFin !== date ? dateFin : '' };
   }).filter((x) => x.gtin || x.brut || x.lot || x.date);
+}
+
+/* ------------------------------------------------------------------ Lots */
+
+// Un lot se compare sans casse, sans espaces ni séparateurs, et sans le mot « lot » ou « n° » devant (comme l'appli).
+export function normaliserLot(s) {
+  return String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().trim()
+    .replace(/^(N[°O]\s*)?(LOTS?\b\s*:?\s*)?(N[°O]\s*:?\s*)?/, '')
+    .replace(/[\s\-_./:°]/g, '');
+}
+export const tousLesLots = (texte) => /^tous les lots$/i.test(String(texte ?? '').trim());
+// Le champ lot publié peut citer plusieurs lots : « 26211006 et 26211005 », « A / B », « r42  r43 ». On ne garde que des
+// morceaux entiers. Une plage (« 299 à 331 ») ou une phrase ne donne jamais « rappelé » : elle reste « à vérifier ».
+export function lotsPublies(texte) {
+  const s = String(texte ?? '').trim();
+  if (!s || tousLesLots(s)) return [];
+  return s.split(/\s*(?:[,;|]|\s\/\s|\s-\s|\set\s|\s{2,})\s*/i).map(normaliserLot).filter((x) => x.length >= 2);
+}
+
+// Verdict d'une vérification par code-barres, comme l'appli :
+// 'lot_rappele' (le lot tapé est cité, ou la fiche vise tous les lots), 'lot_a_verifier' (référence rappelée, lot
+// absent ou différent : on ne dit jamais « non concerné »), 'aucun_rappel' (jamais « sûr »).
+export function verdictCode(rappels, code, lot = '') {
+  const vises = rappels.filter((r) => couvreGtin(r, code));
+  if (!vises.length) return { verdict: 'aucun_rappel', rappels: [] };
+  const l = normaliserLot(lot);
+  const lignes = (r) => r.identifiants.filter((i) => !i.gtin || canonique(i.gtin) === canonique(code));
+  const tous = vises.filter((r) => lignes(r).some((i) => tousLesLots(i.lot)));
+  const exacts = l ? vises.filter((r) => lignes(r).some((i) => lotsPublies(i.lot).includes(l))) : [];
+  const touches = [...new Set([...exacts, ...tous])];
+  if (touches.length) return { verdict: 'lot_rappele', rappels: touches, tousLesLots: !exacts.length };
+  return { verdict: 'lot_a_verifier', rappels: vises, lotTape: Boolean(l) };
 }
 
 export function lireRappel(r) {

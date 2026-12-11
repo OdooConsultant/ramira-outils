@@ -10,8 +10,10 @@ const appel = async (url) => {
 };
 const essais = [
   ['entreprise SIREN', E.urlRecherche({ q: '934806480' }), (j) => E.lireReponse(j).entreprises[0]?.libelleActivite],
+  ['entreprise TVA + NAF 2025 + effectif', E.urlRecherche({ q: '552032534' }), (j) => { const e = E.lireReponse(j).entreprises[0]; return `${e.tva} (${e.tvaOrigine}), ${e.activite2025} ${e.libelleActivite2025}, ${e.libelleTranche}`; }],
   ['entreprise nom + lieu', E.urlRecherche({ q: 'boulangerie', actives: true, lieu: E.analyserLieu('79000') }), (j) => `${E.lireReponse(j).total} résultats`],
   ['rappels code-barres', R.urlRappels({ where: R.filtresGtin('3527480143494')[0], limite: 50 }), (j) => R.lireReponse(j).rappels.filter((x) => R.couvreGtin(x, '3527480143494')).length + ' fiche(s)'],
+  ['rappels code + lot (fiche 2026-11-0062)', R.urlRappels({ where: R.filtresGtin('3760190831057')[0], limite: 50 }), (j) => R.verdictCode(R.lireReponse(j).rappels, '3760190831057', '446079').verdict],
   ['rappels mots + catégorie', R.urlRappels({ where: R.combiner(R.filtresMots('fromage')[0], R.filtreCategorie('alimentation')) }), (j) => `${R.lireReponse(j).total} rappels`],
   ['rappels derniers', R.urlRappels({}), (j) => R.lireReponse(j).rappels[0]?.publie],
   ['communes CP', C.urlCommunes(C.analyserSaisie('79230')), (j) => C.lireCommunes(j).map((c) => c.nom).join(', ')],

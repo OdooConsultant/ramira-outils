@@ -88,7 +88,7 @@ test('rappels : lecture d’une fiche réelle', () => {
   assert.equal(r.titre, 'Tourte bouchée à la reine 600g');
   assert.deepEqual(r.conduites, ['Ne plus consommer', 'Rapporter le produit au point de vente']);
   assert.deepEqual(r.references, ['tourte 600g', 'tourte 300g']);
-  assert.deepEqual(r.identifiants[0], { gtin: '3527480143494', brut: '', lot: '108', typeDate: 'date limite de consommation', date: '2023-03-20' });
+  assert.deepEqual(r.identifiants[0], { gtin: '3527480143494', brut: '', lot: '108', typeDate: 'date limite de consommation', date: '2023-03-20', dateFin: '' });
   assert.equal(r.identifiants[1].lot, '6 3130348');
   assert.equal(R.couvreGtin(r, '03527480143494'), true);
   assert.equal(R.couvreGtin(r, '3527480143495'), false);
@@ -143,4 +143,72 @@ test('jours fériés : réponse de l’API, même résultat que le calcul local'
   assert.equal(parApi.ouvres, 253, '261 jours de semaine moins 8 fériés en semaine');
   assert.equal(F.cleDate(F.ajouter(new Date(Date.UTC(2027, 4, 7)), 1, () => api)), '2027-05-10', 'le 8 mai est un samedi');
   assert.deepEqual(F.anneesUtiles(new Date(Date.UTC(2026, 11, 1)), new Date(Date.UTC(2028, 0, 1))), [2026, 2027, 2028]);
+});
+
+test('entreprise : NAF 2025, tranche d’effectif, TVA publiée ou calculée (comme Truelle)', () => {
+  const e = E.lireEntreprise({ siren: '552032534', nom_complet: 'DANONE', nom_raison_sociale: 'DANONE', etat_administratif: 'A',
+    activite_principale: '70.10Z', activite_principale_naf25: '70.10Y', tranche_effectif_salarie: '42', annee_tranche_effectif_salarie: '2024',
+    tva: ['FR27552032534'], siege: { siret: '55203253400703', numero_voie: '59', type_voie: 'RUE', libelle_voie: 'LA FAYETTE', code_postal: '75009', libelle_commune: 'PARIS', etat_administratif: 'A', est_siege: true } });
+  assert.equal(e.libelleActivite2025, 'Activités des sièges sociaux');
+  assert.equal(e.libelleTranche, '1 000 à 1 999 salariés');
+  assert.equal(e.anneeTranche, '2024');
+  assert.deepEqual([e.tva, e.tvaOrigine], ['FR27552032534', 'api']);
+  assert.equal(E.blocCoordonnees(e), 'DANONE\n59 RUE LA FAYETTE\n75009 PARIS\nSIRET : 552 032 534 00703\nN° TVA : FR27552032534');
+  const ei = E.lireEntreprise({ siren: '934806480', nom_complet: 'RAHMOUNI MOHAMED (CONSULTANT WEB)', tranche_effectif_salarie: 'NN', tva: null });
+  assert.deepEqual([ei.tva, ei.tvaOrigine], ['FR72934806480', 'calcul'], 'même calcul que l’outil numéro de TVA');
+  assert.equal(ei.libelleTranche, 'Pas de salarié déclaré');
+  assert.equal(E.libelleNaf2025('73.30Y'), 'Activités de relations publiques et de communication');
+  assert.equal(E.naf2025EnVigueur('2026-12-31'), false);
+  assert.equal(E.naf2025EnVigueur('2027-01-01'), true);
+});
+
+test('entreprise : établissement demandé par SIRET, actif seulement si l’entreprise l’est aussi', () => {
+  const r = { siren: '552032534', etat_administratif: 'A', siege: { siret: '55203253400703', etat_administratif: 'A', est_siege: true },
+    matching_etablissements: [{ siret: '55203253400646', adresse: '17 BOULEVARD HAUSSMANN 75009 PARIS', code_postal: '75009', libelle_commune: 'PARIS', etat_administratif: 'F', date_fermeture: '2025-08-19' }] };
+  const e = E.lireEntreprise(r, '55203253400646');
+  assert.equal(e.cherche.siret, '55203253400646');
+  assert.equal(e.cherche.actif, false);
+  assert.deepEqual(e.cherche.parties, { voie: '17 BOULEVARD HAUSSMANN', codePostal: '75009', commune: 'PARIS' }, 'voie tirée de l’adresse d’un bloc');
+  const fermee = E.lireEntreprise({ ...r, etat_administratif: 'C' }, '55203253400703');
+  assert.equal(fermee.cherche.actif, false, 'établissement ouvert d’une entreprise cessée');
+  assert.equal(E.lireEntreprise(r).cherche, null);
+  assert.deepEqual(E.adresseEnParties({ numero_voie: '[ND]', libelle_voie: '[ND]', code_postal: '79000', libelle_commune: 'NIORT' }), { voie: '', codePostal: '79000', commune: 'NIORT' });
+});
+
+test('rappels : lots publiés et verdict par code-barres (comme l’appli)', () => {
+  assert.equal(R.normaliserLot(' Lot 42922 '), '42922');
+  assert.equal(R.normaliserLot('n° lot 27/11/2026'), '27112026');
+  assert.deepEqual(R.lotsPublies('26211006 et 26211005'), ['26211006', '26211005']);
+  assert.deepEqual(R.lotsPublies('1 16 04 25 / 1 29 04 25'), ['1160425', '1290425']);
+  assert.deepEqual(R.lotsPublies('tous les lots'), []);
+  const fiche = (lignes) => R.lireRappel({ libelle: 'x', identification_produits: lignes });
+  const a = fiche(['3760190831057$446079$date limite de consommation$2026-11-23$2026-11-26']);
+  assert.deepEqual([a.identifiants[0].date, a.identifiants[0].dateFin], ['2026-11-23', '2026-11-26']);
+  assert.equal(R.verdictCode([a], '3760190831057', '446 079').verdict, 'lot_rappele');
+  assert.equal(R.verdictCode([a], '3760190831057', '44607').verdict, 'lot_a_verifier', 'un début de lot ne suffit jamais');
+  const sansLot = R.verdictCode([a], '3760190831057');
+  assert.deepEqual([sansLot.verdict, sansLot.lotTape], ['lot_a_verifier', false], 'sans lot, jamais « concerné »');
+  assert.equal(R.verdictCode([a], '3527480143494', '446079').verdict, 'aucun_rappel');
+  const tous = R.verdictCode([fiche(['3770017360356$tous les lots$date de durabilité minimale$2028-11-19$'])], '3770017360356');
+  assert.deepEqual([tous.verdict, tous.tousLesLots], ['lot_rappele', true]);
+  const plage = fiche(['0202089000005$299 à 331 inclus$date limite de consommation$2026-10-26$2026-12-09']);
+  assert.equal(R.verdictCode([plage], '0202089000005', '300').verdict, 'lot_a_verifier', 'une plage reste à vérifier');
+  assert.equal(fiche(['$tous les lots$non concerné$$']).identifiants[0].typeDate, '');
+});
+
+test('communes : département d’un code postal sans appel', () => {
+  assert.deepEqual(C.departementDuCodePostal('79 230'), { code: '79', sur: true });
+  assert.deepEqual(C.departementDuCodePostal('97400'), { code: '974', sur: true });
+  assert.deepEqual(C.departementDuCodePostal('20000'), { code: '2A', sur: false });
+  assert.deepEqual(C.departementDuCodePostal('20200'), { code: '2B', sur: false });
+  assert.equal(C.departementDuCodePostal('98000'), null, 'Monaco');
+  assert.equal(C.departementDuCodePostal('7923'), null);
+});
+
+test('jours fériés : jour ouvré suivant (échéance qui glisse)', () => {
+  const fr = (y) => F.feriesLocaux(y, 'metropole');
+  assert.equal(F.cleDate(F.jourOuvreSuivant(new Date(Date.UTC(2027, 4, 1)), fr)), '2027-05-03', '1er mai 2027 un samedi');
+  assert.equal(F.cleDate(F.jourOuvreSuivant(new Date(Date.UTC(2027, 4, 17)), fr)), '2027-05-18', 'lundi de Pentecôte');
+  assert.equal(F.cleDate(F.jourOuvreSuivant(new Date(Date.UTC(2027, 4, 18)), fr)), '2027-05-18');
+  assert.equal(F.cleDate(F.jourOuvreSuivant(new Date(Date.UTC(2027, 4, 1)), fr, true)), '2027-05-03', 'samedi férié : le dimanche ne compte pas, ouvrable suivant le lundi');
 });

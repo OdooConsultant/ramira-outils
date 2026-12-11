@@ -115,6 +115,9 @@ export function tvaFrValide(v) {
   if (!/^\d{2}$/.test(m[1])) return true; // ancienne clé alphanumérique : non contrôlée
   return +m[1] === (12 + 3 * (+m[2] % 97)) % 97;
 }
+// Numéro de TVA intracommunautaire français calculé à partir du SIREN : clé = (12 + 3 × (SIREN mod 97)) mod 97.
+export const cleTva = (siren) => String((12 + 3 * (Number(siren) % 97)) % 97).padStart(2, '0');
+export const numeroTvaFr = (siren) => (sirenValide(String(siren)) ? `FR${cleTva(siren)}${siren}` : '');
 export function ibanValide(iban) {
   const s = iban.replace(/\s/g, '').toUpperCase();
   if (!/^[A-Z]{2}\d{2}[A-Z0-9]{10,30}$/.test(s)) return false;

@@ -7,7 +7,7 @@ import { lireTextes, creerT, el, vider, puces, mesure } from '../commun/commun.j
 import { monterOutilTexte, champTexte, listeControles } from '../commun/outil-texte.js';
 import { carteResultat } from '../commun/outil-saisie.js';
 import { lireJson, blocSource, LICENCE_OUVERTE } from '../commun/donnees-publiques.js';
-import { ZONES, feriesLocaux, urlFeries, lireFeriesApi, compter, ajouter, anneesUtiles, plus } from '../commun/jours-feries.js';
+import { ZONES, feriesLocaux, urlFeries, lireFeriesApi, compter, ajouter, anneesUtiles, plus, SOURCE_SOLIDARITE } from '../commun/jours-feries.js';
 
 const t = creerT(lireTextes());
 const { corps, utilise } = monterOutilTexte(document.querySelector('[data-outil]'), 'jours-ouvres');
@@ -60,7 +60,8 @@ corps.append(el('div', { class: 'ro-champ-bloc' }, el('label', { for: zoneId, cl
 const sortie = el('div', { 'aria-live': 'polite' });
 const etat = el('p', { class: 'ro-aide' });
 const detail = el('div');
-corps.append(sortie, etat, detail, el('p', { class: 'ro-aide', texte: t('outil.note') }),
+corps.append(sortie, etat, detail, el('p', { class: 'ro-aide' }, `${t('outil.note')} `,
+  el('a', { href: SOURCE_SOLIDARITE, target: '_blank', rel: 'noopener' }, t('outil.note_lien'))),
   blocSource(t, { jeux: [{ nom: t('outil.jeu'), url: 'https://www.data.gouv.fr/datasets/jours-feries-en-france' }], api: { nom: 'calendrier.api.gouv.fr', url: 'https://www.data.gouv.fr/dataservices/jours-feries' }, licence: LICENCE_OUVERTE }));
 
 let tour = 0;
