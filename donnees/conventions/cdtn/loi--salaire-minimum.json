@@ -1,0 +1,164 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/quel-est-le-salaire-minimum",
+ "recupere": "2026-12-11",
+ "date": "01/12/2026",
+ "idcc": "0000",
+ "type": "content",
+ "html": "<p>Si l'employeur et le salarié s’accordent librement sur le montant du salaire, ce montant doit<strong> absolument respecter les montants minimums</strong> prévus par la loi et les <webcomponent-tooltip content=\"texte%20conclu%20entre%20un%20ou%20plusieurs%20employeurs%20et%20les%20repr%C3%A9sentants%20des%20salari%C3%A9s%20pour%20fixer%20les%20r%C3%A8gles%20applicables%20aux%20relations%20de%20travail.\">accords collectifs</webcomponent-tooltip>.</p><p>Les <webcomponent-tooltip content=\"le%20salaire%20minimum%20est%20le%20montant%20de%20r%C3%A9mun%C3%A9ration%20en%20dessous%20duquel%20un%20salari%C3%A9%20ne%20peut%20pas%20%C3%AAtre%20pay%C3%A9.%20L%E2%80%99employeur%20doit%20respecter%20le%20montant%20minimum%20applicable%20au%20salari%C3%A9%2C%20qui%20peut%20%C3%AAtre%20fix%C3%A9%20par%20le%20Smic%2C%20la%20convention%20collective%2C%20un%20accord%20d%E2%80%99entreprise%20ou%20le%20contrat%20de%20travail.%20Lorsque%20plusieurs%20montants%20sont%20applicables%2C%20l%E2%80%99employeur%20doit%20verser%20au%20salari%C3%A9%20le%20montant%20le%20plus%20favorable.\">salaires minimums</webcomponent-tooltip> sont en effet fixés à différents niveaux :</p><ul><li><p><strong>au niveau national</strong>, <strong>et interprofessionnel</strong>, pour le <strong>SMIC</strong></p></li><li><p><strong>au niveau des branches</strong>, pour le salaire <strong>minimum conventionnel</strong></p></li><li><p>et <strong>au niveau des entreprises</strong>.</p></li></ul><div class=\"alert\"><p><strong>Important :</strong> Ces montants sont revalorisés périodiquement. Le <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip> tous les ans et&nbsp;les salaires conventionnels lors de négociations au niveau des <webcomponent-tooltip content=\"regroupement%20de%20plusieurs%20entreprises%20appartenant%20%C3%A0%20un%20m%C3%AAme%20secteur%20d%E2%80%99activit%C3%A9%20et%20relevant%20d%E2%80%99une%20convention%20collective.\">branches professionnelles</webcomponent-tooltip>.</p></div><details class=\"details\"><summary>Infographie : synthèse des règles à connaître</summary><div data-type=\"detailsContent\"><div class=\"infographic\" data-infographic-id=\"29e6d607-273b-468b-8a12-83120b1ccfca\" data-infographic=\"Synthèse_Infograhie_salaireminimum.svg\"><img src=\"https://cdtn-prod-public.s3.gra.io.cloud.ovh.net/draft/default/Synthèse_Infograhie_salaireminimum.svg\" height=\"auto\" width=\"500\"></div></div></details><details class=\"details\"><summary>Le SMIC</summary><div data-type=\"detailsContent\"><p>Le Smic désigne le <strong>salaire minimum interprofessionnel de croissance</strong>.</p><p>Il représente le <webcomponent-tooltip content=\"le%20salaire%20minimum%20est%20le%20montant%20de%20r%C3%A9mun%C3%A9ration%20en%20dessous%20duquel%20un%20salari%C3%A9%20ne%20peut%20pas%20%C3%AAtre%20pay%C3%A9.%20L%E2%80%99employeur%20doit%20respecter%20le%20montant%20minimum%20applicable%20au%20salari%C3%A9%2C%20qui%20peut%20%C3%AAtre%20fix%C3%A9%20par%20le%20Smic%2C%20la%20convention%20collective%2C%20un%20accord%20d%E2%80%99entreprise%20ou%20le%20contrat%20de%20travail.%20Lorsque%20plusieurs%20montants%20sont%20applicables%2C%20l%E2%80%99employeur%20doit%20verser%20au%20salari%C3%A9%20le%20montant%20le%20plus%20favorable.\">salaire minimum</webcomponent-tooltip> légal.</p><p>Actuellement, le <strong>Smic horaire</strong> brut est égal à <strong>12,51&nbsp;€.</strong></p><p>Pour savoir comment <a target=\"_blank\" href=\"https://code.travail.gouv.fr/fiche-service-public/smic-salaire-minimum-de-croissance?q=salaire%20minimum%20mayotte\">le Smic est revalorisé</a>, consultez cette fiche.</p><p>Un salarié doit être <strong>rémunéré au minimum au niveau du SMIC</strong>, en tenant compte du <strong>nombre d’heures de travail effectuées</strong>.</p><p>Pour un travail de <strong>35 heures par semaine</strong>, le salaire mensuel brut est de <strong>1&nbsp;897,35 €</strong>.</p><p>Le <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip> assure à tous les salariés un salaire horaire minimum, identique partout en France (hors <a target=\"_blank\" href=\"https://code.travail.gouv.fr/fiche-service-public/smic-salaire-minimum-de-croissance?q=salaire%20minimum%20mayotte\">Mayotte</a>).</p><p>Le Smic <strong>concerne tous les salariés du secteur privé </strong>(à l’exception des salariés du particulier-employeur), en CDI ou CDD, et s’applique que le salarié travaille à temps complet ou à temps partiel.</p><p>Sont en revanche exclus du bénéfice du <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip> les salariés dont l'horaire de travail n'est pas contrôlable (certains VRP par exemple).</p><div class=\"alert\"><p><strong>À noter&nbsp;:</strong> Le <webcomponent-tooltip content=\"le%20salaire%20minimum%20est%20le%20montant%20de%20r%C3%A9mun%C3%A9ration%20en%20dessous%20duquel%20un%20salari%C3%A9%20ne%20peut%20pas%20%C3%AAtre%20pay%C3%A9.%20L%E2%80%99employeur%20doit%20respecter%20le%20montant%20minimum%20applicable%20au%20salari%C3%A9%2C%20qui%20peut%20%C3%AAtre%20fix%C3%A9%20par%20le%20Smic%2C%20la%20convention%20collective%2C%20un%20accord%20d%E2%80%99entreprise%20ou%20le%20contrat%20de%20travail.%20Lorsque%20plusieurs%20montants%20sont%20applicables%2C%20l%E2%80%99employeur%20doit%20verser%20au%20salari%C3%A9%20le%20montant%20le%20plus%20favorable.\">salaire minimum</webcomponent-tooltip> <strong>peut être fixé en dessous</strong> du <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip> pour les <a target=\"_blank\" href=\"https://code.travail.gouv.fr/fiche-ministere-travail/le-smic?q=SMIC%20pour%20les%20jeunes%20de%20moins%20de%2018%20ans#a-qui-sapplique-le-smic\">jeunes de moins de 18 ans</a> (sauf s’il ont au moins 6 mois de pratique professionnelle dans la branche d’activité), <a target=\"_blank\" href=\"https://code.travail.gouv.fr/fiche-service-public/contrat-dapprentissage?q=contrat%20apprentissage\">les apprentis</a> et les jeunes en <a target=\"_blank\" href=\"https://code.travail.gouv.fr/fiche-ministere-travail/contrat-de-professionnalisation?q=contrat%20de%20professionnalisation\">contrat de professionnalisation</a>.</p></div><p>Le code du travail prévoit le&nbsp;paiement du salaire chaque mois, quel que soit le nombre de jours que comporte le mois. C’est donc <strong>chaque mois qu’il faut s’assurer que le SMIC est bien respecté</strong>.</p><p><strong>Important</strong>&nbsp;: Pour vérifier que le <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip> est respecté et donc, au minimum versé au salarié, il faut<strong><em> </em>examiner les sommes perçues par le salarié</strong> intégrant la base de calcul du <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip>, conformément au tableau ci-dessous.</p><p>Certaines sommes doivent être prises en compte et d’autres doivent être exclues pour effectuer la comparaison :</p><table style=\"min-width: 50px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p><strong>Éléments à inclure pour la vérification</strong></p></td><td colspan=\"1\" rowspan=\"1\"><p><strong>Éléments à exclure pour la vérification</strong></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><ul><li><p>le salaire de base (qui correspond à la rémunération perçue par le salarié en échange de son travail et qui est inscrite dans son contrat de travail)</p></li><li><p>les <webcomponent-tooltip content=\"Biens%2C%20produits%20ou%20services%20fournis%20par%20l%E2%80%99employeur%20%C3%A0%20ses%20salari%C3%A9s%20gratuitement%20ou%20%C3%A0%20un%20prix%20inf%C3%A9rieur%20%C3%A0%20leur%20valeur%20r%C3%A9elle%20et%20qui%20correspondent%20%C3%A0%20des%20d%C3%A9penses%20personnelles%20incombant%20normalement%20au%20salari%C3%A9.%20Exemples%20%3A%20logement%2C%20nourriture%20gratuits%20ou%20%C3%A0%20des%20prix%20pr%C3%A9f%C3%A9rentiels.\">avantages en nature</webcomponent-tooltip> (fourniture de la nourriture et du logement par exemple)</p></li><li><p>les commissions et pourboires</p></li><li><p>les <webcomponent-tooltip content=\"Somme%20vers%C3%A9e%20%C3%A0%20un%20salari%C3%A9%20ou%20%C3%A0%20un%20stagiaire%20en%20compl%C3%A9ment%20de%20sa%20r%C3%A9mun%C3%A9ration%20ou%20de%20son%20indemnit%C3%A9%2C%20en%20reconnaissance%20de%20son%20travail%2C%20de%20ses%20r%C3%A9sultats%20ou%20dans%20le%20cadre%20d%E2%80%99une%20obligation%20l%C3%A9gale.\">primes</webcomponent-tooltip> directement liées au travail et à la productivité du salarié (<webcomponent-tooltip content=\"Somme%20vers%C3%A9e%20%C3%A0%20un%20salari%C3%A9%20ou%20%C3%A0%20un%20stagiaire%20en%20compl%C3%A9ment%20de%20sa%20r%C3%A9mun%C3%A9ration%20ou%20de%20son%20indemnit%C3%A9%2C%20en%20reconnaissance%20de%20son%20travail%2C%20de%20ses%20r%C3%A9sultats%20ou%20dans%20le%20cadre%20d%E2%80%99une%20obligation%20l%C3%A9gale.\">primes</webcomponent-tooltip> sur rendement, <webcomponent-tooltip content=\"Somme%20vers%C3%A9e%20%C3%A0%20un%20salari%C3%A9%20ou%20%C3%A0%20un%20stagiaire%20en%20compl%C3%A9ment%20de%20sa%20r%C3%A9mun%C3%A9ration%20ou%20de%20son%20indemnit%C3%A9%2C%20en%20reconnaissance%20de%20son%20travail%2C%20de%20ses%20r%C3%A9sultats%20ou%20dans%20le%20cadre%20d%E2%80%99une%20obligation%20l%C3%A9gale.\">prime</webcomponent-tooltip> sur objectifs…)</p></li><li><p>les <webcomponent-tooltip content=\"Somme%20vers%C3%A9e%20%C3%A0%20un%20salari%C3%A9%20ou%20%C3%A0%20un%20stagiaire%20en%20compl%C3%A9ment%20de%20sa%20r%C3%A9mun%C3%A9ration%20ou%20de%20son%20indemnit%C3%A9%2C%20en%20reconnaissance%20de%20son%20travail%2C%20de%20ses%20r%C3%A9sultats%20ou%20dans%20le%20cadre%20d%E2%80%99une%20obligation%20l%C3%A9gale.\">primes</webcomponent-tooltip> de vacances, <webcomponent-tooltip content=\"Somme%20vers%C3%A9e%20%C3%A0%20un%20salari%C3%A9%20ou%20%C3%A0%20un%20stagiaire%20en%20compl%C3%A9ment%20de%20sa%20r%C3%A9mun%C3%A9ration%20ou%20de%20son%20indemnit%C3%A9%2C%20en%20reconnaissance%20de%20son%20travail%2C%20de%20ses%20r%C3%A9sultats%20ou%20dans%20le%20cadre%20d%E2%80%99une%20obligation%20l%C3%A9gale.\">primes</webcomponent-tooltip> de 13è mois (uniquement pour le mois où elles sont versées)</p></li></ul></td><td colspan=\"1\" rowspan=\"1\"><ul><li><p>les majorations pour heures supplémentaires</p></li><li><p>les remboursements de frais supportés par le salarié</p></li><li><p>les majorations pour travail <a target=\"_blank\" href=\"https://code.travail.gouv.fr/contribution/travail-du-dimanche-quelle-contrepartie\">le dimanche</a> ou <a target=\"_blank\" href=\"https://code.travail.gouv.fr/contribution/jours-feries-et-ponts-dans-le-secteur-prive\">les jours fériés</a></p></li><li><p>la <a target=\"_blank\" href=\"https://code.travail.gouv.fr/contribution/quand-le-salarie-a-t-il-droit-a-une-prime-danciennete-quel-est-son-montant\">prime d’ancienneté</a> et les autres <webcomponent-tooltip content=\"Somme%20vers%C3%A9e%20%C3%A0%20un%20salari%C3%A9%20ou%20%C3%A0%20un%20stagiaire%20en%20compl%C3%A9ment%20de%20sa%20r%C3%A9mun%C3%A9ration%20ou%20de%20son%20indemnit%C3%A9%2C%20en%20reconnaissance%20de%20son%20travail%2C%20de%20ses%20r%C3%A9sultats%20ou%20dans%20le%20cadre%20d%E2%80%99une%20obligation%20l%C3%A9gale.\">primes</webcomponent-tooltip>&nbsp; liées à d’autres éléments que la <webcomponent-tooltip content=\"Avantage%20ou%20droit%20accord%C3%A9%20au%20salari%C3%A9%20en%20%C3%A9change%20d%E2%80%99une%20obligation%20ou%20d%E2%80%99un%20travail%20effectu%C3%A9.%20Elle%20peut%20prendre%20la%20forme%20d%E2%80%99une%20r%C3%A9mun%C3%A9ration%2C%20d%E2%80%99un%20repos%20ou%20de%20tout%20autre%20avantage%20pr%C3%A9vu%20par%20la%20loi%2C%20un%20accord%20collectif%20ou%20le%20contrat%20de%20travail.\">contrepartie</webcomponent-tooltip> directe du travail du salarié (insalubrité, pénibilité…)</p></li><li><p>les sommes liées à la participation et à l’intéressement</p></li></ul></td></tr></tbody></table></div></details><details class=\"details\"><summary>Le salaire minimum conventionnel négocié dans les branches</summary><div data-type=\"detailsContent\"><p>Les <webcomponent-tooltip content=\"le%20salaire%20minimum%20est%20le%20montant%20de%20r%C3%A9mun%C3%A9ration%20en%20dessous%20duquel%20un%20salari%C3%A9%20ne%20peut%20pas%20%C3%AAtre%20pay%C3%A9.%20L%E2%80%99employeur%20doit%20respecter%20le%20montant%20minimum%20applicable%20au%20salari%C3%A9%2C%20qui%20peut%20%C3%AAtre%20fix%C3%A9%20par%20le%20Smic%2C%20la%20convention%20collective%2C%20un%20accord%20d%E2%80%99entreprise%20ou%20le%20contrat%20de%20travail.%20Lorsque%20plusieurs%20montants%20sont%20applicables%2C%20l%E2%80%99employeur%20doit%20verser%20au%20salari%C3%A9%20le%20montant%20le%20plus%20favorable.\">salaires minimums</webcomponent-tooltip> sont <strong>fixés par les conventions ou accords collectifs conclus entre les partenaires sociaux </strong>dans les <webcomponent-tooltip content=\"regroupement%20de%20plusieurs%20entreprises%20appartenant%20%C3%A0%20un%20m%C3%AAme%20secteur%20d%E2%80%99activit%C3%A9%20et%20relevant%20d%E2%80%99une%20convention%20collective.\">branches professionnelles</webcomponent-tooltip> (<em>exemple : la restauration ou la coiffure</em>).</p><p>La <webcomponent-tooltip-cc>convention collective</webcomponent-tooltip-cc> précise généralement quels éléments de rémunération doivent être pris en compte pour vérifier le <webcomponent-tooltip content=\"le%20salaire%20minimum%20est%20le%20montant%20de%20r%C3%A9mun%C3%A9ration%20en%20dessous%20duquel%20un%20salari%C3%A9%20ne%20peut%20pas%20%C3%AAtre%20pay%C3%A9.%20L%E2%80%99employeur%20doit%20respecter%20le%20montant%20minimum%20applicable%20au%20salari%C3%A9%2C%20qui%20peut%20%C3%AAtre%20fix%C3%A9%20par%20le%20Smic%2C%20la%20convention%20collective%2C%20un%20accord%20d%E2%80%99entreprise%20ou%20le%20contrat%20de%20travail.%20Lorsque%20plusieurs%20montants%20sont%20applicables%2C%20l%E2%80%99employeur%20doit%20verser%20au%20salari%C3%A9%20le%20montant%20le%20plus%20favorable.\">salaire minimum</webcomponent-tooltip> conventionnel. Si ce n'est pas le cas, on considère que ce sont les mêmes que pour le <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip> <em>(voir le tableau dans l'onglet au-dessus)</em>.</p><p>Le respect du <webcomponent-tooltip content=\"le%20salaire%20minimum%20est%20le%20montant%20de%20r%C3%A9mun%C3%A9ration%20en%20dessous%20duquel%20un%20salari%C3%A9%20ne%20peut%20pas%20%C3%AAtre%20pay%C3%A9.%20L%E2%80%99employeur%20doit%20respecter%20le%20montant%20minimum%20applicable%20au%20salari%C3%A9%2C%20qui%20peut%20%C3%AAtre%20fix%C3%A9%20par%20le%20Smic%2C%20la%20convention%20collective%2C%20un%20accord%20d%E2%80%99entreprise%20ou%20le%20contrat%20de%20travail.%20Lorsque%20plusieurs%20montants%20sont%20applicables%2C%20l%E2%80%99employeur%20doit%20verser%20au%20salari%C3%A9%20le%20montant%20le%20plus%20favorable.\">salaire minimum</webcomponent-tooltip> conventionnel doit être <strong>vérifié tous les mois, à chaque période de paie</strong>, sauf si la <webcomponent-tooltip-cc>convention collective</webcomponent-tooltip-cc> a uniquement fixé une rémunération annuelle garantie dont le respect est vérifié une fois par an.</p><span class=\"sub-title\"><strong>Où trouver le montant du salaire minimum ?</strong></span><p>Chaque <webcomponent-tooltip-cc>convention collective</webcomponent-tooltip-cc> dispose de son propre système pour fixer ces <webcomponent-tooltip content=\"le%20salaire%20minimum%20est%20le%20montant%20de%20r%C3%A9mun%C3%A9ration%20en%20dessous%20duquel%20un%20salari%C3%A9%20ne%20peut%20pas%20%C3%AAtre%20pay%C3%A9.%20L%E2%80%99employeur%20doit%20respecter%20le%20montant%20minimum%20applicable%20au%20salari%C3%A9%2C%20qui%20peut%20%C3%AAtre%20fix%C3%A9%20par%20le%20Smic%2C%20la%20convention%20collective%2C%20un%20accord%20d%E2%80%99entreprise%20ou%20le%20contrat%20de%20travail.%20Lorsque%20plusieurs%20montants%20sont%20applicables%2C%20l%E2%80%99employeur%20doit%20verser%20au%20salari%C3%A9%20le%20montant%20le%20plus%20favorable.\">salaires minimums</webcomponent-tooltip>.</p><p><strong>Le salaire minimum conventionnel représente</strong>, <strong>pour chaque salarié</strong>, <strong>le niveau en dessous duquel il ne peut être rémunéré</strong>, compte tenu de sa position dans la grille de classification des emplois prévue par la <webcomponent-tooltip-cc>convention collective</webcomponent-tooltip-cc>.</p><div class=\"alert\"><p><strong>À noter : </strong>La catégorie professionnelle du salarié et son coefficient figurent habituellement sur son contrat de travail et son <webcomponent-tooltip content=\"Document%20obligatoire%20%C3%A9tabli%20par%20l%E2%80%99employeur%20et%20remis%20au%20salari%C3%A9%20au%20moment%20du%20paiement%20du%20salaire%2C%20indiquant%20des%20informations%20comme%20la%20r%C3%A9mun%C3%A9ration%20du%20salari%C3%A9%2C%20le%20nombre%20d%E2%80%99heures%20travaill%C3%A9es%2C%20l%E2%80%99emploi%20du%20salari%C3%A9%20ainsi%20que%20sa%20position%20dans%20la%20classification%20conventionnelle.%20\">bulletin de paie</webcomponent-tooltip>.</p></div></div></details><details class=\"details\"><summary>Articulation du SMIC et du salaire minimum conventionnel</summary><div data-type=\"detailsContent\"><p>Il arrive que le <webcomponent-tooltip content=\"le%20salaire%20minimum%20est%20le%20montant%20de%20r%C3%A9mun%C3%A9ration%20en%20dessous%20duquel%20un%20salari%C3%A9%20ne%20peut%20pas%20%C3%AAtre%20pay%C3%A9.%20L%E2%80%99employeur%20doit%20respecter%20le%20montant%20minimum%20applicable%20au%20salari%C3%A9%2C%20qui%20peut%20%C3%AAtre%20fix%C3%A9%20par%20le%20Smic%2C%20la%20convention%20collective%2C%20un%20accord%20d%E2%80%99entreprise%20ou%20le%20contrat%20de%20travail.%20Lorsque%20plusieurs%20montants%20sont%20applicables%2C%20l%E2%80%99employeur%20doit%20verser%20au%20salari%C3%A9%20le%20montant%20le%20plus%20favorable.\">salaire minimum</webcomponent-tooltip> conventionnel soit en dessous du <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip>. Dans cette situation, le <webcomponent-tooltip content=\"le%20salaire%20minimum%20est%20le%20montant%20de%20r%C3%A9mun%C3%A9ration%20en%20dessous%20duquel%20un%20salari%C3%A9%20ne%20peut%20pas%20%C3%AAtre%20pay%C3%A9.%20L%E2%80%99employeur%20doit%20respecter%20le%20montant%20minimum%20applicable%20au%20salari%C3%A9%2C%20qui%20peut%20%C3%AAtre%20fix%C3%A9%20par%20le%20Smic%2C%20la%20convention%20collective%2C%20un%20accord%20d%E2%80%99entreprise%20ou%20le%20contrat%20de%20travail.%20Lorsque%20plusieurs%20montants%20sont%20applicables%2C%20l%E2%80%99employeur%20doit%20verser%20au%20salari%C3%A9%20le%20montant%20le%20plus%20favorable.\">salaire minimum</webcomponent-tooltip> conventionnel ne s’applique pas.</p><p>Ainsi, <strong>le salarié doit percevoir une rémunération minimale </strong>qui correspond<strong> :</strong></p><ul><li><p><strong>Soit au salaire minimum conventionnel</strong> (en fonction de sa catégorie professionnelle, son coefficient, niveau, etc.)</p></li><li><p><strong>Soit au SMIC</strong>, si le minimum conventionnel est inférieur.</p></li></ul><div class=\"alert\"><p><strong>À noter :</strong> Il est possible qu’<strong>aucune convention collective ne s’applique </strong>à une entreprise : dans ce cas, c’est le Code du travail qui s’applique seulement. Le salarié doit être rémunéré au minimum au niveau du <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip>.</p></div></div></details><details class=\"details\"><summary>Que se passe-t-il si l'employeur ne verse pas le salaire minimum ?</summary><div data-type=\"detailsContent\"><table style=\"min-width: 75px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p><strong>Non respect du <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip></strong></p></td><td colspan=\"1\" rowspan=\"1\"><p><strong>Non respect du <webcomponent-tooltip content=\"le%20salaire%20minimum%20est%20le%20montant%20de%20r%C3%A9mun%C3%A9ration%20en%20dessous%20duquel%20un%20salari%C3%A9%20ne%20peut%20pas%20%C3%AAtre%20pay%C3%A9.%20L%E2%80%99employeur%20doit%20respecter%20le%20montant%20minimum%20applicable%20au%20salari%C3%A9%2C%20qui%20peut%20%C3%AAtre%20fix%C3%A9%20par%20le%20Smic%2C%20la%20convention%20collective%2C%20un%20accord%20d%E2%80%99entreprise%20ou%20le%20contrat%20de%20travail.%20Lorsque%20plusieurs%20montants%20sont%20applicables%2C%20l%E2%80%99employeur%20doit%20verser%20au%20salari%C3%A9%20le%20montant%20le%20plus%20favorable.\">salaire minimum</webcomponent-tooltip> conventionnel (accord étendu)</strong></p></td></tr><tr><td colspan=\"1\" rowspan=\"3\"><p><strong>Sanctions possibles pour l’employeur</strong></p></td><td colspan=\"1\" rowspan=\"1\"><p>Versement d’un rappel de salaire au salarié afin de porter la rémunération au niveau du <webcomponent-tooltip content=\"salaire%20minimum%20l%C3%A9gal%20en%20France.\">SMIC</webcomponent-tooltip>&nbsp;</p></td><td colspan=\"1\" rowspan=\"1\"><p>Versement d’un rappel de salaire au salarié afin de porter la rémunération au niveau du minimum conventionnel</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Versement de <webcomponent-tooltip content=\"Somme%20d%E2%80%99argent%20vers%C3%A9e%20%C3%A0%20une%20personne%20en%20r%C3%A9paration%20d%E2%80%99un%20pr%C3%A9judice%20subi%20du%20fait%20d%E2%80%99une%20faute%2C%20d%E2%80%99un%20manquement%20ou%20d%E2%80%99un%20dommage.\">dommages et intérêts</webcomponent-tooltip> au salarié</p></td><td colspan=\"1\" rowspan=\"1\"><p>Versement de <webcomponent-tooltip content=\"Somme%20d%E2%80%99argent%20vers%C3%A9e%20%C3%A0%20une%20personne%20en%20r%C3%A9paration%20d%E2%80%99un%20pr%C3%A9judice%20subi%20du%20fait%20d%E2%80%99une%20faute%2C%20d%E2%80%99un%20manquement%20ou%20d%E2%80%99un%20dommage.\">dommages et intérêts</webcomponent-tooltip> au salarié</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Amende de 1 500€ ou</p><p>7 500€ si l’employeur est une société</p></td><td colspan=\"1\" rowspan=\"1\"><p>Amende de 750€ ou</p><p>3 750€ si l’employeur est une société</p></td></tr></tbody></table><p>L’employeur peut également être condamné à une amende prononcée par l’<strong>inspection du travail.</strong></p></div></details>",
+ "references": [
+  {
+   "titre": "Article L3231-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-1"
+  },
+  {
+   "titre": "Article L3231-2 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-2"
+  },
+  {
+   "titre": "Article L3231-3 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-3"
+  },
+  {
+   "titre": "Article L3231-4 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-4"
+  },
+  {
+   "titre": "Article L3231-5 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-5"
+  },
+  {
+   "titre": "Article L3231-7 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-7"
+  },
+  {
+   "titre": "Article L3231-8 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-8"
+  },
+  {
+   "titre": "Article L3231-9 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-9"
+  },
+  {
+   "titre": "Article L3231-10 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-10"
+  },
+  {
+   "titre": "Article L3231-12 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-12"
+  },
+  {
+   "titre": "Article L3242-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3242-1"
+  },
+  {
+   "titre": "Article R3233-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/r3233-1"
+  },
+  {
+   "titre": "Article D3231-14 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/d3231-14"
+  },
+  {
+   "titre": "Article D3231-13 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/d3231-13"
+  },
+  {
+   "titre": "Article D3231-12 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/d3231-12"
+  },
+  {
+   "titre": "Article D3231-11 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/d3231-11"
+  },
+  {
+   "titre": "Article D3231-10 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/d3231-10"
+  },
+  {
+   "titre": "Article D3231-9 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/d3231-9"
+  },
+  {
+   "titre": "Article D3231-6 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/d3231-6"
+  },
+  {
+   "titre": "Article D3231-5 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/d3231-5"
+  },
+  {
+   "titre": "Article D3231-3 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/d3231-3"
+  },
+  {
+   "titre": "Article R2263-3 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/r2263-3"
+  },
+  {
+   "titre": "Article R2261-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/r2261-1"
+  },
+  {
+   "titre": "Article L3231-11 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-11"
+  },
+  {
+   "titre": "Article L3231-6 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3231-6"
+  },
+  {
+   "titre": "Article R*3231-2-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/r3231-2-1"
+  },
+  {
+   "titre": "Article R*3231-2 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/r3231-2"
+  },
+  {
+   "titre": "Article L3123-5 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l3123-5"
+  },
+  {
+   "titre": "Article L2261-22 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l2261-22"
+  },
+  {
+   "titre": "Article L2253-3 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l2253-3"
+  },
+  {
+   "titre": "Article L2253-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l2253-1"
+  },
+  {
+   "titre": "Article L8115-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l8115-1"
+  },
+  {
+   "titre": "Article L8115-3 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l8115-3"
+  },
+  {
+   "titre": "Article R*3231-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/r3231-1"
+  },
+  {
+   "titre": "Article L2241-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l2241-1"
+  },
+  {
+   "titre": "Article D3231-2-2 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/d3231-2-2"
+  },
+  {
+   "titre": "Cour de Cassation, Chambre sociale, 29 janvier 2002, n° 99-44.842",
+   "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000007046796"
+  }
+ ],
+ "titre": "SMIC, grille de rémunération conventionnelle : quel doit être votre salaire minimum ?",
+ "convention": "",
+ "message": "",
+ "generique": true,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}

@@ -280,3 +280,59 @@ h2.ro-facture-num { font-size: 1.25rem; line-height: 1.25; overflow-wrap: anywhe
   .ro-feuille { aspect-ratio: auto; min-height: 420px; font-size: .78rem; }
 }
 @media (max-width: 420px) { .ro-modele-boutons { grid-template-columns: 1fr; } }
+/* « Ma convention collective en clair » (maquette validée le 11/12/2026). */
+.cc { display: flex; flex-direction: column; gap: 16px; }
+.cc h2 { font-size: 1.25rem; margin: 0 0 12px; }
+.cc h3 { font-size: 1.1rem; margin: 0 0 10px; }
+.cc-etapes { display: flex; gap: 8px; }
+.cc-etapes span { flex: 1; height: 6px; border-radius: 6px; background: #dde3f0; }
+.cc-etapes span.fait { background: var(--ro-vert); }
+.cc-carte { background: #fff; border: 1px solid var(--ro-bord); border-radius: 18px; padding: 20px; }
+.cc-centre { text-align: center; }
+.cc-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr)); gap: 10px; }
+.cc-situation, .cc-entreprise { font: inherit; font-size: 1rem; font-weight: 700; color: var(--ro-encre); text-align: start; display: flex; gap: 10px; align-items: center; padding: 14px; border: 2px solid var(--ro-bord); border-radius: 14px; background: #fff; cursor: pointer; transition: transform .15s, border-color .15s; }
+.cc-situation:hover, .cc-entreprise:hover { border-color: var(--ro-vert); transform: translateY(-2px); }
+.cc-situation[aria-pressed="true"] { border-color: var(--ro-vert); background: #effaf2; }
+.cc-ico { font-size: 1.7rem; line-height: 1; flex: none; }
+.cc-ligne { display: flex; gap: 8px; flex-wrap: wrap; }
+.cc-ligne .ro-champ { flex: 1; min-width: 220px; }
+.cc-entreprises { list-style: none; margin: 10px 0; padding: 0; display: grid; gap: 8px; }
+.cc-entreprise { width: 100%; font-weight: 400; }
+.cc-entreprise small, .cc-entreprise-carte small { color: var(--ro-sauge); }
+.cc-entreprise-carte { display: flex; gap: 12px; align-items: center; background: #effaf2; border-radius: 14px; padding: 14px 16px; margin-top: 10px; }
+.cc-q { display: block; font-weight: 700; margin: 14px 0 8px; padding: 0; }
+.cc-choix { border: 0; margin: 0; padding: 0; min-width: 0; }
+.cc-choix-ligne { display: flex; flex-wrap: wrap; gap: 8px; }
+.cc-choix-ligne button { font: inherit; font-size: .95rem; border: 2px solid var(--ro-bord); background: #fff; color: var(--ro-encre); border-radius: 999px; padding: 9px 16px; cursor: pointer; }
+.cc-choix-ligne button[aria-pressed="true"] { border-color: var(--ro-vert); background: var(--ro-vert); color: #fff; }
+.cc-deux { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; }
+.cc-resultat-zone { display: flex; flex-direction: column; gap: 14px; }
+.cc-resultat { text-align: center; }
+.cc-gros { font-size: clamp(2.2rem, 7vw, 3.8rem); font-weight: 800; color: var(--ro-vert); line-height: 1.05; margin: 8px 0; overflow-wrap: anywhere; }
+.cc-sous { color: var(--ro-sauge); }
+.cc-badge { display: inline-flex; gap: 6px; align-items: center; background: #e6f6ee; color: #0b6b3d; border-radius: 999px; padding: 8px 14px; font-weight: 700; margin-top: 12px; }
+.cc-badge-neutre { background: #f1f4f2; color: var(--ro-encre); font-weight: 600; }
+.cc-duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 18px; }
+.cc-frise { display: flex; align-items: flex-start; margin: 30px 0 8px; gap: 0; overflow-x: auto; }
+.cc-point { text-align: center; width: 140px; flex: none; }
+.cc-point b { display: block; font-size: .95rem; }
+.cc-point small { color: var(--ro-sauge); }
+.cc-rond { width: 20px; height: 20px; border-radius: 50%; background: var(--ro-vert); margin: 0 auto 8px; box-shadow: 0 0 0 6px #e6f6ee; }
+.cc-fin .cc-rond { background: #0f9d58; }
+.cc-trait { flex: 1; min-width: 60px; height: 6px; border-radius: 6px; margin-top: 7px; background: linear-gradient(90deg, var(--ro-vert), #0f9d58); position: relative; }
+.cc-trait span { position: absolute; top: -30px; left: 50%; transform: translateX(-50%); background: #fff; border-radius: 999px; padding: 2px 10px; font-size: .8rem; box-shadow: 0 2px 10px rgba(20, 30, 60, .1); white-space: nowrap; }
+.cc-infos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 10px; }
+.cc-info { background: var(--ro-papier); border-radius: 14px; padding: 12px; display: flex; gap: 10px; }
+.cc-exemple { border-inline-start: 5px solid var(--ro-vert); background: #effaf2; border-radius: 0 14px 14px 0; padding: 12px 16px; }
+.cc-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.cc-lettre { margin-top: 14px; text-align: start; display: flex; flex-direction: column; gap: 10px; }
+.cc-lettre-texte { white-space: pre-wrap; font: 15px/1.6 Georgia, serif; background: #fffdf7; border: 1px solid #eee3c4; border-radius: 12px; padding: 16px; margin: 0; }
+.cc-mot { border-bottom: 2px dotted var(--ro-vert); cursor: help; }
+.cc-sources ul { margin: 0; padding-inline-start: 1.2em; font-size: .92rem; }
+.cc-note { background: #fff7e8; border-radius: 12px; padding: 10px 14px; font-size: .92rem; }
+.cc-note p { margin: 0 0 6px; }
+.cc-details summary { cursor: pointer; font-weight: 800; }
+.cc-officiel { font-size: .95rem; line-height: 1.55; overflow-x: auto; }
+.cc-officiel table { border-collapse: collapse; margin: 8px 0; }
+.cc-officiel td, .cc-officiel th { border: 1px solid var(--ro-bord); padding: 6px 8px; vertical-align: top; }
+.cc-attente { text-align: center; padding: 12px; }

@@ -1,0 +1,48 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/3239-quest-ce-quune-rupture-conventionnelle",
+ "recupere": "2026-12-11",
+ "date": "27/02/2024",
+ "idcc": "3239",
+ "type": "content",
+ "html": "<span class=\"title\"><strong>Pour les assistants maternels du particulier employeur</strong></span><p>Le recours à <strong>la rupture conventionnelle n’est pas possible</strong>.</p><p>Le contrat de travail ne pourra être rompu que pour l’un des motifs suivants :</p><ul><li><p>Retrait de l’enfant par le particulier employeur ;</p></li><li><p>Décision de l'assistant maternel de ne plus garder un enfant (démission) ;</p></li><li><p>Suspension ou retrait de l’agrément de l’assistant maternel ;</p></li><li><p>Décès de l’assistant maternel ou de l’enfant accueilli ;</p></li><li><p>Départ à la retraite de l’assistant maternel ;</p></li><li><p>Cessation du contrat conclu pour une durée déterminée.</p></li></ul><span class=\"title\"><strong>Pour les autres salariés du particulier employeur</strong></span><p>Le recours à <strong>la rupture conventionnelle est possible</strong>, y compris lorsque le contrat de travail est suspendu (exemple : maladie du salarié).</p><p>La <webcomponent-tooltip-cc>convention collective</webcomponent-tooltip-cc> précise les conditions dans lesquelles la rupture conventionnelle devra être mise en œuvre.</p><p>D’une part, le particulier employeur et le salarié devront réaliser au moins un entretien qui se tiendra sur le lieu d’exécution du contrat de travail. Lors de cet entretien, ils devront convenir :</p><ul><li><p>de la date de rupture du contrat de travail ;</p></li><li><p>du montant de l’indemnité de rupture conventionnelle qui ne peut être inférieur au montant de l’indemnité de <webcomponent-tooltip content=\"rupture%20d%E2%80%99un%20contrat%20de%20travail%20%C3%A0%20dur%C3%A9e%20ind%C3%A9termin%C3%A9e%20%C3%A0%20l%E2%80%99initiative%20de%20l%E2%80%99employeur.\">licenciement</webcomponent-tooltip> prévue par la <webcomponent-tooltip-cc>convention collective</webcomponent-tooltip-cc> ;</p></li><li><p>des modalités de versement de l’indemnité de rupture conventionnelle (exemple : calendrier de paiement).</p></li></ul><p>Les deux parties ne pourront pas être accompagnées ou assistées durant cet entretien.</p><p>Au terme de leurs échanges, un formulaire de demande d'<webcomponent-tooltip content=\"Validation%20de%20la%20conformit%C3%A9%20d%E2%80%99un%20acte.\">homologation</webcomponent-tooltip> devra être complété en 3 exemplaires. Le particulier employeur et le salarié auront la possibilité de se rétracter dans un délai de 15 jours à compter de la signature du formulaire par les deux parties.</p><p>À l’expiration du délai et en l’absence de rétractation, un de ces exemplaires devra être transmis à la DREETS. La DREETS disposera d’un délai de 15 <webcomponent-tooltip content=\"jour%20de%20la%20semaine%2C%20%C3%A0%20l%E2%80%99exception%20du%20jour%20de%20repos%20hebdomadaire%20et%20des%20jours%20f%C3%A9ri%C3%A9s%20habituellement%20non%20travaill%C3%A9s%20dans%20l%E2%80%99entreprise.\">jours ouvrables</webcomponent-tooltip> à compter de la réception de la demande d’homologation pour instruire la demande.</p><p>La rupture du contrat de travail sera effective au plus tôt :</p><ul><li><p>le lendemain de la <webcomponent-tooltip content=\"formalit%C3%A9%20par%20laquelle%20un%20acte%20de%20proc%C3%A9dure%20ou%20une%20d%C3%A9cision%20est%20port%C3%A9%20%C3%A0%20la%20connaissance%20d%E2%80%99une%20personne.\">notification</webcomponent-tooltip> par la DREETS de l'<webcomponent-tooltip content=\"Validation%20de%20la%20conformit%C3%A9%20d%E2%80%99un%20acte.\">homologation</webcomponent-tooltip> de la rupture conventionnelle ;</p></li><li><p>ou, à défaut de <webcomponent-tooltip content=\"formalit%C3%A9%20par%20laquelle%20un%20acte%20de%20proc%C3%A9dure%20ou%20une%20d%C3%A9cision%20est%20port%C3%A9%20%C3%A0%20la%20connaissance%20d%E2%80%99une%20personne.\">notification</webcomponent-tooltip>, le lendemain de l’expiration du délai d’instruction de 15 jours.</p></li></ul>",
+ "references": [
+  {
+   "titre": "Article 118 de la convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942305/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Article 119 de la convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942307/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Article 161.3 de la convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942439/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Article 163.1 de la convention collective",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942458/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Article L7221-2 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l7221-2"
+  },
+  {
+   "titre": "Article L. 423-2 du code de l’action sociale et des familles.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006798026/"
+  },
+  {
+   "titre": "Cass. Soc. 29 juin 2011, n° 10-11.525.",
+   "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000024293159/"
+  },
+  {
+   "titre": "Cass. Soc., 31 mai 2012, n° 10-24.497.",
+   "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000025960035"
+  }
+ ],
+ "titre": "Rupture conventionnelle (particulier employeur) : quelle indemnité ? Quel délai ?",
+ "convention": "Particuliers employeurs et emploi à domicile",
+ "message": "<p>Ces informations sont issues de l’analyse des règles prévues par votre convention collective de branche étendue et par le Code du travail. Dans tous les cas, reportez vous à votre contrat de travail car s’il contient des règles plus favorables, ce sont ces dernières qui s’appliqueront.</p>",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}

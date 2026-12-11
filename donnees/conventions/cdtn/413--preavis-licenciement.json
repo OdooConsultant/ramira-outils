@@ -1,0 +1,68 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/413-quelle-est-la-duree-de-preavis-en-cas-de-licenciement",
+ "recupere": "2026-12-11",
+ "date": "07/08/2026",
+ "idcc": "0413",
+ "type": "cdt",
+ "html": "",
+ "references": [
+  {
+   "titre": "Article 16",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000005863125/?idConteneur=KALICONT000005635407"
+  },
+  {
+   "titre": "Annexe n° 6 Dispositions spéciales aux cadres, article 9",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000022837394/?idConteneur=KALICONT000005635407"
+  },
+  {
+   "titre": "Article L1234-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-1"
+  },
+  {
+   "titre": "Article L1234-2 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-2"
+  },
+  {
+   "titre": "Article L1234-3 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-3"
+  },
+  {
+   "titre": "Article L1234-4 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-4"
+  },
+  {
+   "titre": "Article L1234-5 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-5"
+  },
+  {
+   "titre": "Article L1234-6 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-6"
+  },
+  {
+   "titre": "Article L1234-7 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-7"
+  },
+  {
+   "titre": "Article L1234-8 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-8"
+  },
+  {
+   "titre": "Article L1234-15 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-15"
+  },
+  {
+   "titre": "Article L1234-16 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-16"
+  },
+  {
+   "titre": "Article L5213-9 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l5213-9"
+  }
+ ],
+ "titre": "Préavis de licenciement : quelle durée selon l’ancienneté et le statut ?",
+ "convention": "Handicapés : établissements et services pour les personnes inadaptées et handicapées",
+ "message": "<p>Ces informations sont issues du Code du travail car les dispositions de votre convention collective n’ont pas été étendues. Ces dernières ne s'appliquent qu'aux entreprises adhérentes à l’une des organisations signataires de l'accord. Dans ce contexte, nous ne sommes pas en mesure d'identifier si elles s'appliquent ou non au sein de votre entreprise. Vous pouvez toutefois consulter votre convention collective <a href=\"https://www.legifrance.gouv.fr/affichIDCC.do?idConvention=KALICONT000005635407\" target=\"_blank\">ici</a> dans le cas où elles s'appliquent à votre situation.</p>",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": true
+}

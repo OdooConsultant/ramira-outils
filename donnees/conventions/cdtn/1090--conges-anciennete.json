@@ -1,0 +1,20 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/1090-conges-supplementaires-pour-anciennete",
+ "recupere": "2026-12-11",
+ "date": "01/03/2026",
+ "idcc": "1090",
+ "type": "content",
+ "html": "<p>Une <webcomponent-tooltip content=\"accord%20collectif%20n%C3%A9goci%C3%A9%20entre%20les%20organisations%20repr%C3%A9sentant%20les%20employeurs%20et%20les%20salari%C3%A9s%20d%E2%80%99un%20m%C3%AAme%20secteur%20d%E2%80%99activit%C3%A9.%20Il%20fixe%20des%20r%C3%A8gles%20applicables%20aux%20entreprises%20exer%C3%A7ant%20une%20m%C3%AAme%20activit%C3%A9%20professionnelle%20et%20relevant%20de%20la%20m%C3%AAme%20branche.\">convention de branche</webcomponent-tooltip> peut accorder, en plus des congés annuels, le bénéfice de jours de congés supplémentaires en raison de <a target=\"_blank\" href=\"https://code.travail.gouv.fr/contribution/comment-determiner-lanciennete-du-salarie\">l’ancienneté</a> du salarié. Ces jours sont acquis lorsque la durée d’ancienneté prévue par la <webcomponent-tooltip content=\"accord%20collectif%20n%C3%A9goci%C3%A9%20entre%20les%20organisations%20repr%C3%A9sentant%20les%20employeurs%20et%20les%20salari%C3%A9s%20d%E2%80%99un%20m%C3%AAme%20secteur%20d%E2%80%99activit%C3%A9.%20Il%20fixe%20des%20r%C3%A8gles%20applicables%20aux%20entreprises%20exer%C3%A7ant%20une%20m%C3%AAme%20activit%C3%A9%20professionnelle%20et%20relevant%20de%20la%20m%C3%AAme%20branche.\">convention de branche</webcomponent-tooltip> est atteinte.</p><p>La <webcomponent-tooltip-cc>Convention Collective</webcomponent-tooltip-cc> nationale du commerce et de la réparation automobile prévoit pour les salariés l’attribution d’un nombre de jours de congés supplémentaires en fonction des seuils d’ancienneté suivants, acquis en cas de service continu ou discontinu dans la même entreprise.</p><table style=\"min-width: 50px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Ancienneté&nbsp;acquise </p></td><td colspan=\"1\" rowspan=\"1\"><p>Jours de congés supplémentaires&nbsp;</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>à partir de 20 ans&nbsp;</p></td><td colspan=\"1\" rowspan=\"1\"><p>1 <webcomponent-tooltip content=\"jour%20de%20la%20semaine%2C%20%C3%A0%20l%E2%80%99exception%20du%20jour%20de%20repos%20hebdomadaire%20et%20des%20jours%20f%C3%A9ri%C3%A9s%20habituellement%20non%20travaill%C3%A9s%20dans%20l%E2%80%99entreprise.\">jour ouvrable</webcomponent-tooltip></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>à partir de 25 ans&nbsp;</p></td><td colspan=\"1\" rowspan=\"1\"><p>2 jours&nbsp;ouvrables</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>à partir de 30 ans&nbsp;</p></td><td colspan=\"1\" rowspan=\"1\"><p>3 jours&nbsp;ouvrables</p></td></tr></tbody></table>",
+ "references": [
+  {
+   "titre": "Congés supplémentaires pour ancienneté",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000038237461/?idConteneur=KALICONT000005635191"
+  }
+ ],
+ "titre": "Congés pour ancienneté : combien de jours en plus ?",
+ "convention": "Services de l'automobile (Commerce et réparation de l'automobile, du cycle et du motocycle, activités connexes, contrôle technique automobile, formation des conducteurs)",
+ "message": "",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}

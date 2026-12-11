@@ -1,0 +1,36 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/3239-heures-supplementaires",
+ "recupere": "2026-12-11",
+ "date": "08/01/2026",
+ "idcc": "3239",
+ "type": "content",
+ "html": "<p>Les heures supplémentaires sont les heures de <webcomponent-tooltip content=\"temps%20pendant%20lequel%20le%20salari%C3%A9%20est%20%C3%A0%20la%20disposition%20de%20son%20employeur%2C%20se%20conforme%20%C3%A0%20ses%20directives%20et%20ne%20peut%20pas%20vaquer%20librement%20%C3%A0%20des%20occupations%20personnelles.\">travail effectif</webcomponent-tooltip> accomplies <strong>au-delà de 40 heures</strong> par semaine par le salarié du particulier employeur travaillant à temps plein et <strong>au-delà de 45 heures</strong> par semaine pour l’assistant(e) maternel(le).&nbsp;</p><p>La <strong>convention collective du secteur des particuliers employeurs et de l’emploi à domicile </strong>prévoit les <webcomponent-tooltip content=\"Avantage%20ou%20un%20droit%20accord%C3%A9%20au%20salari%C3%A9%20en%20%C3%A9change%20d%E2%80%99une%20obligation%20ou%20d%E2%80%99un%20travail%20effectu%C3%A9.%20Elle%20peut%20prendre%20la%20forme%20d%E2%80%99une%20r%C3%A9mun%C3%A9ration%2C%20d%E2%80%99un%20repos%20ou%20de%20tout%20autre%20avantage%20pr%C3%A9vu%20par%20la%20loi%2C%20un%20accord%20collectif%20ou%20le%20contrat%20de%20travail.\">contreparties</webcomponent-tooltip> suivantes.</p><details class=\"details\"><summary><strong>Assistant(e) maternel(le)&nbsp;</strong></summary><div data-type=\"detailsContent\"><p>Le particulier employeur et l’assistant(e) maternel(le) fixent, dans le contrat de travail, le taux de majoration des heures supplémentaires. Ce<strong> taux ne peut pas être inférieur à 10 %.</strong></p><p>&nbsp;A défaut de disposition contractuelle, les heures supplémentaires sont majorées de la manière suivante :&nbsp;</p><table><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p><strong>Heures effectuées</strong></p></td><td colspan=\"2\" rowspan=\"1\"><p><strong>Majoration de salaire&nbsp;</strong></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><strong>À partir de la 45ème à la 48ème heure incluse&nbsp;</strong></p></td><td colspan=\"2\" rowspan=\"1\"><p>10 % de majoration de salaire&nbsp;</p></td></tr><tr><td colspan=\"3\" rowspan=\"1\"><p><strong><em>À noter </em></strong>: La durée maximale de travail est fixée à 48 heures de travail hebdomadaire. Elle est calculée sur une moyenne de 4 mois.</p></td></tr></tbody></table></div></details><details class=\"details\"><summary><strong>Salarié du particulier employeur&nbsp;</strong></summary><div data-type=\"detailsContent\"><p>Le contrat de travail détermine si les heures supplémentaires ouvrent droit à une majoration salariale ou à un <webcomponent-tooltip content=\"Temps%20de%20repos%20accord%C3%A9%20au%20salari%C3%A9%20en%20compensation%20d%E2%80%99heures%20de%20travail%20effectu%C3%A9es%20au-del%C3%A0%20de%20la%20dur%C3%A9e%20l%C3%A9gale%20ou%20conventionnelle%20du%20travail%2C%20dans%20les%20conditions%20pr%C3%A9vues%20par%20la%20loi%20ou%20les%20accords%20collectifs.\">repos compensateur</webcomponent-tooltip> majoré dans les mêmes proportions, comme suit :</p><table><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"2\" rowspan=\"1\"><p><strong>Majoration de salaire&nbsp;</strong></p></td><td colspan=\"1\" rowspan=\"3\"><p></p><p></p><p><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OU</strong></p></td><td colspan=\"2\" rowspan=\"1\"><p><strong><webcomponent-tooltip content=\"Temps%20de%20repos%20accord%C3%A9%20au%20salari%C3%A9%20en%20compensation%20d%E2%80%99heures%20de%20travail%20effectu%C3%A9es%20au-del%C3%A0%20de%20la%20dur%C3%A9e%20l%C3%A9gale%20ou%20conventionnelle%20du%20travail%2C%20dans%20les%20conditions%20pr%C3%A9vues%20par%20la%20loi%20ou%20les%20accords%20collectifs.\">Repos compensateur</webcomponent-tooltip> de remplacement&nbsp;</strong></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><strong>À partir de la 40ème à la 48ème heure incluse</strong></p></td><td colspan=\"2\" rowspan=\"1\"><p>25 % de majoration de salaire&nbsp;</p></td><td colspan=\"2\" rowspan=\"1\"><p>1 h 15 minutes de <webcomponent-tooltip content=\"Temps%20de%20repos%20accord%C3%A9%20au%20salari%C3%A9%20en%20compensation%20d%E2%80%99heures%20de%20travail%20effectu%C3%A9es%20au-del%C3%A0%20de%20la%20dur%C3%A9e%20l%C3%A9gale%20ou%20conventionnelle%20du%20travail%2C%20dans%20les%20conditions%20pr%C3%A9vues%20par%20la%20loi%20ou%20les%20accords%20collectifs.\">repos compensateur</webcomponent-tooltip> de remplacement</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><strong>À partir de la 48ème à la 50ème heure incluse&nbsp;</strong></p></td><td colspan=\"2\" rowspan=\"1\"><p>50 % de majoration de salaire&nbsp;</p></td><td colspan=\"2\" rowspan=\"1\"><p>1 h 30 minutes de <webcomponent-tooltip content=\"Temps%20de%20repos%20accord%C3%A9%20au%20salari%C3%A9%20en%20compensation%20d%E2%80%99heures%20de%20travail%20effectu%C3%A9es%20au-del%C3%A0%20de%20la%20dur%C3%A9e%20l%C3%A9gale%20ou%20conventionnelle%20du%20travail%2C%20dans%20les%20conditions%20pr%C3%A9vues%20par%20la%20loi%20ou%20les%20accords%20collectifs.\">repos compensateur</webcomponent-tooltip> de remplacement</p></td></tr></tbody></table><p>Le salarié dispose d’un délai de <strong>12 mois </strong>pour prendre des jours de récupération qui peuvent être cumulés en accord avec l’employeur.</p></div></details>",
+ "references": [
+  {
+   "titre": "Durée du travail assistant(e) maternel(le)",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942252/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Majoration de salaire pour assistant(e) maternel(le)",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942293/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Durée du travail salarié du particulier employeur",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942352/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Majoration de salaire et repos compensateur salarié du particulier employeur",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000043942391/?idConteneur=KALICONT000044594539"
+  },
+  {
+   "titre": "Article L7221-2 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l7221-2"
+  }
+ ],
+ "titre": "Heures supplémentaires : quelles majorations de salaire ? Repos compensateur ?",
+ "convention": "Particuliers employeurs et emploi à domicile",
+ "message": "<p>Ces informations sont issues de l’analyse des règles prévues par votre convention collective de branche étendue et par le Code du travail. Dans tous les cas, reportez vous à votre contrat de travail car s’il contient des règles plus favorables, ce sont ces dernières qui s’appliqueront.</p>",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}

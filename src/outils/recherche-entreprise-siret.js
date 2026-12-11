@@ -5,6 +5,7 @@
 // Copyright (C) 2026 Ramira · SPDX-License-Identifier: AGPL-3.0-only
 import { lireTextes, creerT, el, vider, caseACocher, mesure } from '../commun/commun.js';
 import { monterOutilSaisie, carteResultat } from '../commun/outil-saisie.js';
+import { CONVENTIONS as CONVENTIONS_DETAILLEES } from '../../scripts/conventions/liste.mjs';
 import { lireJson, blocSource, LICENCE_OUVERTE, dateLisible } from '../commun/donnees-publiques.js';
 import { analyserSaisie, analyserLieu, urlRecherche, lireReponse, groupes, siretLisible, lienAnnuaire, blocCoordonnees, naf2025EnVigueur } from '../commun/entreprise.js';
 
@@ -58,6 +59,9 @@ function boutonCopie(libelle, donner) {
 
 const nafLisible = (code, libelle) => (code ? `${code}${libelle ? ` · ${libelle}` : ''}` : '');
 
+// Conventions de l'établissement cherché, sinon du siège, sinon de l'entreprise.
+const idccs = (e) => (e.cherche?.conventions?.length ? e.cherche.conventions : e.siege?.conventions?.length ? e.siege.conventions : e.conventions || []);
+
 function carteEntreprise(e) {
   const etat = e.actif
     ? el('span', { class: 'ro-badge ro-vert', texte: t('outil.active') })
@@ -83,7 +87,14 @@ function carteEntreprise(e) {
       ligne(t('outil.effectif'), effectif),
       ligne(t('outil.tva'), tva),
       ligne(t('outil.creation'), dateLisible(e.creation, langue)),
-      ligne(t('outil.etablissements'), e.nbEtablissements ? t('outil.nb_etab', { n: e.nbEtablissements, ouverts: e.nbOuverts }) : '')));
+      ligne(t('outil.etablissements'), e.nbEtablissements ? t('outil.nb_etab', { n: e.nbEtablissements, ouverts: e.nbOuverts }) : ''),
+      ligne(t('outil.convention'), idccs(e).map((i) => `IDCC ${i}`).join(', '))));
+  // Lien vers « Ma convention collective en clair » (page de la convention si elle est détaillée, sinon l'accueil).
+  if (liens['convention-collective'] && idccs(e).length) {
+    const i = idccs(e)[0];
+    const page = CONVENTIONS_DETAILLEES.find((x) => x.idcc === i);
+    carte.append(el('p', { class: 'ro-aide' }, el('a', { href: page ? `/convention-collective/${page.slug}/` : '/convention-collective/' }, t(page ? 'outil.convention_voir' : 'outil.convention_outil', { nom: page?.nom ?? '' }))));
+  }
   if (siretDemande && !c && e.siren === siretDemande.slice(0, 9)) carte.append(el('p', { class: 'ro-aide', texte: t('outil.etab_absent', { siret: siretLisible(siretDemande) }) }));
   if (e.tvaOrigine === 'calcul') carte.append(el('p', { class: 'ro-aide', texte: t('outil.tva_calcule_aide') }));
   if (e.diffusionPartielle) carte.append(el('p', { class: 'ro-aide', texte: t('outil.diffusion_partielle') }));

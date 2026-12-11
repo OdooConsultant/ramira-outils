@@ -1,0 +1,60 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/quelle-est-la-duree-de-preavis-en-cas-de-licenciement",
+ "recupere": "2026-12-11",
+ "date": "07/08/2026",
+ "idcc": "0000",
+ "type": "fiche-sp",
+ "html": "",
+ "references": [
+  {
+   "titre": "Article L1234-1 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-1"
+  },
+  {
+   "titre": "Article L1234-2 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-2"
+  },
+  {
+   "titre": "Article L1234-3 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-3"
+  },
+  {
+   "titre": "Article L1234-4 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-4"
+  },
+  {
+   "titre": "Article L1234-5 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-5"
+  },
+  {
+   "titre": "Article L1234-6 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-6"
+  },
+  {
+   "titre": "Article L1234-7 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-7"
+  },
+  {
+   "titre": "Article L1234-8 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-8"
+  },
+  {
+   "titre": "Article L1234-15 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-15"
+  },
+  {
+   "titre": "Article L1234-16 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1234-16"
+  },
+  {
+   "titre": "Article L5213-9 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l5213-9"
+  }
+ ],
+ "titre": "Préavis de licenciement : quelle durée selon l’ancienneté et le statut ?",
+ "convention": "",
+ "message": "<p>Les informations présentes sur cette page sont issues du Code du travail.</p>\n<p>\n  D’autres textes ou votre contrat de travail peuvent également prévoir des\n  règles spécifiques sur ce sujet qui s’appliqueront à condition d’être au moins\n  aussi favorables que le Code du travail.\n</p>\n<p>Plusieurs cas de figure peuvent se présenter :</p>\n<ul>\n  <li>\n    si seul un accord d’entreprise (ou de groupe ou d’établissement) traite de\n    ce sujet : c’est ce texte qui s’appliquera ;\n  </li>\n  <li>\n    si seule une convention de branche traite de ce sujet : c’est ce texte qui\n    s’appliquera ;\n  </li>\n  <li>\n    si à la fois une convention de branche et un accord d’entreprise traitent de\n    ce sujet : c’est l’accord d’entreprise qui s’appliquera ;\n  </li>\n</ul>\n<p>\n  Attention, d’autres règles non étendues peuvent potentiellement vous être\n  applicables.\n</p>\n",
+ "generique": true,
+ "sansCodeDuTravail": false,
+ "ficheSP": true
+}

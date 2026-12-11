@@ -1,0 +1,32 @@
+{
+ "url": "https://code.travail.gouv.fr/contribution/1090-comment-determiner-lanciennete-du-salarie",
+ "recupere": "2026-12-11",
+ "date": "15/03/2024",
+ "idcc": "1090",
+ "type": "content",
+ "html": "<p>Pour les avantages prévus par la <webcomponent-tooltip-cc>convention collective</webcomponent-tooltip-cc>, sauf exception (calcul de l'indemnité de <webcomponent-tooltip content=\"rupture%20d%E2%80%99un%20contrat%20de%20travail%20%C3%A0%20dur%C3%A9e%20ind%C3%A9termin%C3%A9e%20%C3%A0%20l%E2%80%99initiative%20de%20l%E2%80%99employeur.\">licenciement</webcomponent-tooltip>, …), le calcul de l'ancienneté tient compte des périodes suivantes :</p><ul><li><p>Le <strong>temps de présence du salarié dans les différents établissements de l'entreprise</strong> en vertu du contrat de travail en cours ;</p></li><li><p>Les <strong>périodes de suspension du contra</strong>t de travail, <strong>à l'exception</strong> :</p><ul><li><p>des interruptions pour maladie ou accident de la vie courante et accident de trajet, prises en compte dans une limite de 6 mois ;</p></li><li><p>du <webcomponent-tooltip content=\"P%C3%A9riode%20pendant%20laquelle%20le%20salari%C3%A9%20peut%20interrompre%20totalement%20ou%20partiellement%20son%20activit%C3%A9%20professionnelle%20pour%20s%E2%80%99occuper%20de%20son%20enfant%2C%20apr%C3%A8s%20une%20naissance%20ou%20une%20adoption.%0AIl%20est%20ouvert%20au%20salari%C3%A9%20justifiant%20d%E2%80%99au%20moins%201%20an%20d%E2%80%99anciennet%C3%A9%20dans%20l%E2%80%99entreprise%20%C3%A0%20la%20date%20de%20naissance%20ou%20d%E2%80%99arriv%C3%A9e%20de%20l%E2%80%99enfant%2C%20et%20peut%20%C3%AAtre%20pris%20et%20renouvel%C3%A9%20jusqu%E2%80%99au%20troisi%C3%A8me%20anniversaire%20de%20l%E2%80%99enfant%20(ou%20dans%20un%20d%C3%A9lai%20de%203%20ans%20%C3%A0%20compter%20de%20son%20arriv%C3%A9e%20en%20cas%20d%E2%80%99adoption).\">congé parental</webcomponent-tooltip> d'éducation à temps plein, pris en compte pour moitié ;</p></li></ul></li><li><p>Le <strong>stage de plus de 2 mois</strong>. Si le stagiaire a été embauché dans l'entreprise à l'issue d'un stage d'une durée supérieure à 2 mois, consécutifs ou non, réalisés au cours de la même année scolaire ou universitaire, la durée de ce stage est prise en compte dans le calcul de l'ancienneté ;</p></li><li><p>La <strong>durée des contrats de travail antérieurs</strong> ayant lié le salarié à l'entreprise.</p><p></p><p><strong>À noter : </strong>Une reprise d’ancienneté peut par exception avoir lieu. En effet, le point de départ de l’entrée dans l’entreprise est ainsi avancé dans les cas suivants :</p><p>- lorsque le salarié a été embauché à la suite d’un contrat en apprentissage, la durée du contrat est prise en compte dans le calcul de l’ancienneté</p><p>- lorsqu’à la fin du CDD le salarié est embauché en CDI, la durée du CDD est prise en compte dans le calcul de l’ancienneté&nbsp;</p><p>- lorsqu’à la suite d’un <webcomponent-tooltip content=\"changement%20de%20l%E2%80%99employeur%20suite%20%C3%A0%20une%20fusion%2C%20vente%2C%20scission%2C%20succession%20suite%20au%20d%C3%A9c%C3%A8s%20de%20l%E2%80%99employeur%2C%20etc.\">transfert d’entreprise</webcomponent-tooltip>, le contrat du salarié est transféré, la durée de ce dernier est prise en compte dans le calcul de l’ancienneté&nbsp;</p><p>- lorsque la situation juridique de l’employeur (par succession, vente ou fusion) est modifiée : tous les contrats de travail en cours subsistent dans la nouvelle entreprise.</p></li></ul>",
+ "references": [
+  {
+   "titre": "Article 1.13",
+   "url": "https://legifrance.gouv.fr/conv_coll/id/KALIARTI000037958848/?idConteneur=KALICONT000005635191"
+  },
+  {
+   "titre": "Article L6222-16 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l6222-16"
+  },
+  {
+   "titre": "Article L1243-11 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1243-11"
+  },
+  {
+   "titre": "Article L1224-3 du code du travail",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l1224-3"
+  }
+ ],
+ "titre": "Comment calculer l’ancienneté ? ",
+ "convention": "Services de l'automobile (Commerce et réparation de l'automobile, du cycle et du motocycle, activités connexes, contrôle technique automobile, formation des conducteurs)",
+ "message": "<p>Ces informations sont issues de l’analyse des règles prévues par votre convention collective de branche étendue et par le Code du travail. Elles s’appliqueront sauf si une convention ou un accord d’entreprise (ou de groupe, ou d’établissement) existant dans votre entreprise prévoit également des règles sur le même sujet. En effet, dans ce cas, cette convention ou accord s’appliquera, qu’il soit plus ou moins favorable que la convention de branche, sous réserve d’être au moins aussi favorable que le Code du travail. Dans tous les cas, reportez-vous à votre contrat de travail car s’il contient des règles plus favorables, ce sont ces dernières qui s’appliqueront. </p><p>Attention, d’autres règles non étendues peuvent potentiellement vous être applicables.</p>",
+ "generique": false,
+ "sansCodeDuTravail": false,
+ "ficheSP": false
+}
